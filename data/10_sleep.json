@@ -1678,5 +1678,1475 @@
     "examTip": "Augmentation را با شروع زودتر علائم، شدت بیشتر و گسترش به سایر اندام‌ها بشناسید.",
     "examTrap": "Rotigotine را بدون خطر Augmentation تلقی نکنید؛ توصیه‌های جدید AASM مصرف روتین Dopamine agonistها را محدود می‌کند.",
     "source": "AASM Clinical Practice Guideline for RLS and PLMD, 2025; ICSD-3-TR."
+  },
+  {
+    "id": "SD-081",
+    "stem": "در بیمار مشکوک به Narcolepsy type 1، کدام مقدار CSF Hypocretin-1 به‌عنوان معیار تشخیصی کمبود هیپوکرتین پذیرفته می‌شود؟",
+    "options": [
+      "≤110 pg/mL یا کمتر از یک‌سوم مقدار مرجع آزمایشگاه",
+      "بیش از 300 pg/mL",
+      "100 تا 200 pg/mL به‌عنوان محدوده طبیعی",
+      "اندازه‌گیری CSF Hypocretin هیچ ارزش تشخیصی ندارد."
+    ],
+    "correctIndex": 0,
+    "explanation": "در Narcolepsy type 1، غلظت CSF Hypocretin-1 برابر یا کمتر از 110 pg/mL (با روش مرجع استاندارد) یا کمتر از یک‌سوم میانگین مقادیر طبیعی همان آزمایشگاه، معیار تشخیصی محسوب می‌شود.",
+    "optionExplanations": [
+      "صحیح است؛ این آستانه تشخیصی پذیرفته‌شده برای کمبود Hypocretin-1 است.",
+      "این مقدار پایین محسوب نمی‌شود و با کمبود Hypocretin سازگار نیست.",
+      "این محدوده معیار کمبود شدید Hypocretin نیست.",
+      "CSF Hypocretin در موارد منتخب، به‌ویژه در شک به Narcolepsy type 1، ارزش تشخیصی دارد."
+    ],
+    "examTip": "آستانه کلاسیک CSF Hypocretin-1 برای Narcolepsy type 1 برابر ≤110 pg/mL است.",
+    "examTrap": "عدد 110 را با آستانه‌های MSLT یا AHI اشتباه نکنید.",
+    "source": "ICSD-3-TR; AASM guidance on central disorders of hypersomnolence."
+  },
+  {
+    "id": "SD-082",
+    "stem": "پسر ۱۶ ساله در دوره‌هایی چند روزه تا چند هفته‌ای، روزانه ۱۸ تا ۲۰ ساعت می‌خوابد و هنگام بیداری پرخوری و تغییر رفتار دارد. بین حملات عملکرد و معماری خواب او تقریباً طبیعی است. محتمل‌ترین تشخیص چیست؟",
+    "options": [
+      "Somnambulism",
+      "Kleine-Levin syndrome",
+      "Encephalitis",
+      "Klüver-Bucy syndrome"
+    ],
+    "correctIndex": 1,
+    "explanation": "Kleine-Levin syndrome یک اختلال نادر با حملات عودکننده Hypersomnia است که اغلب در نوجوانان پسر شروع می‌شود و ممکن است با Hyperphagia، تغییرات شناختی و رفتاری همراه باشد. بین حملات بیمار ممکن است تقریباً به وضعیت پایه بازگردد.",
+    "optionExplanations": [
+      "Somnambulism یک Parasomnia از NREM است و خواب طولانی دوره‌ای ایجاد نمی‌کند.",
+      "صحیح است؛ دوره‌های پرخوابی همراه با Hyperphagia در نوجوان، الگوی کلاسیک Kleine-Levin syndrome است.",
+      "Encephalitis معمولاً با شواهد بالینی یا پاراکلینیکی التهاب CNS همراه است و سیر دوره‌ای کاملاً برگشت‌پذیر تیپیک نیست.",
+      "Klüver-Bucy syndrome با علائمی مانند Hyperorality، Hypersexuality و تغییرات رفتاری ناشی از ضایعه دوطرفه تمپورال همراه است."
+    ],
+    "examTip": "در Kleine-Levin syndrome، خواب‌آلودگی شدید دوره‌ای و Hyperphagia را در نوجوان به خاطر بسپارید.",
+    "examTrap": "پرخوابی مداوم و روزانه با حملات دوره‌ای Kleine-Levin یکسان نیست.",
+    "source": "ICSD-3-TR; Principles and Practice of Sleep Medicine."
+  },
+  {
+    "id": "SD-083",
+    "stem": "مرد ۵۰ ساله مبتلا به Parkinson disease هنگام خواب حرکات خشن و رفتارهای متناسب با رؤیا دارد و گاهی همسرش را زخمی می‌کند. کدام عبارت درباره این اختلال نادرست است؟",
+    "options": [
+      "این اختلال در ارتباط با خواب REM رخ می‌دهد.",
+      "این اختلال معمولاً منشأ صرعی ندارد.",
+      "این اختلال با بیماری Parkinson ارتباط دارد.",
+      "داروهای ضدافسردگی سه‌حلقه‌ای درمان استاندارد و ترجیحی آن هستند."
+    ],
+    "correctIndex": 3,
+    "explanation": "شرح حال به نفع REM sleep behavior disorder (RBD) است. در RBD آتونی طبیعی REM از بین می‌رود و بیمار رؤیاهای خود را اجرا می‌کند. ارتباط قوی با بیماری‌های آلفا-سینوکلئینوپاتی مانند Parkinson disease وجود دارد. درمان‌های پیشنهادی AASM شامل immediate-release melatonin یا clonazepam به‌صورت مشروط هستند؛ داروهای سه‌حلقه‌ای درمان استاندارد نیستند و برخی داروهای ضدافسردگی می‌توانند RBD را تشدید کنند.",
+    "optionExplanations": [
+      "RBD در مرحله REM رخ می‌دهد و با افزایش تون عضلانی در REM مشخص می‌شود.",
+      "رفتارهای رؤیاگونه در RBD معمولاً غیرصرعی هستند؛ بااین‌حال در موارد آتیپیک باید تشخیص افتراقی صرع مطرح شود.",
+      "RBD می‌تواند سال‌ها پیش از بروز علائم حرکتی Parkinson disease ظاهر شود.",
+      "صحیح است؛ TCAها درمان ترجیحی RBD نیستند و ممکن است در برخی بیماران علائم را تشدید کنند."
+    ],
+    "examTip": "در RBD، ایمن‌سازی محیط خواب و سپس انتخاب melatonin یا clonazepam بر اساس سن، خطر سقوط و اختلال تنفسی اهمیت دارد.",
+    "examTrap": "هر حرکت شبانه در بیمار Parkinson را نباید به RBD نسبت داد؛ تشخیص قطعی با Video-PSG و اثبات REM sleep without atonia است.",
+    "source": "Howell M, et al. Management of REM sleep behavior disorder: AASM clinical practice guideline. J Clin Sleep Med. 2023;19:759-768."
+  },
+  {
+    "id": "SD-084",
+    "stem": "در بیمار مبتلا به Restless legs syndrome (RLS)، کدام دارو به‌دلیل اثر آنتی‌هیستامینی می‌تواند علائم را تشدید کند؟",
+    "options": [
+      "Levodopa",
+      "Promethazine",
+      "Pramipexole",
+      "Methadone"
+    ],
+    "correctIndex": 1,
+    "explanation": "داروهای آنتی‌هیستامینرژیک، سروتونرژیک و آنتی‌دوپامینرژیک از عوامل تشدیدکننده RLS هستند. Promethazine یک آنتی‌هیستامین نسل اول با اثرات خواب‌آور است و می‌تواند علائم را بدتر کند.",
+    "optionExplanations": [
+      "Levodopa می‌تواند RLS را کاهش دهد، اما مصرف مزمن آن به‌علت خطر Augmentation توصیه روتین نمی‌شود.",
+      "صحیح است؛ Promethazine با اثر آنتی‌هیستامینی می‌تواند RLS را تشدید کند.",
+      "Pramipexole ممکن است علائم را کوتاه‌مدت کاهش دهد، اما به‌علت Augmentation و عوارض رفتاری برای مصرف روتین طولانی‌مدت توصیه نمی‌شود.",
+      "Methadone در موارد شدید و مقاوم منتخب ممکن است تحت نظارت تخصصی استفاده شود و درمان خط اول نیست."
+    ],
+    "examTip": "در RLS ابتدا عوامل تشدیدکننده از جمله آنتی‌هیستامین‌ها، داروهای سروتونرژیک و آنتی‌دوپامینرژیک را حذف یا اصلاح کنید.",
+    "examTrap": "خواب‌آور بودن یک آنتی‌هیستامین به معنی درمان RLS نیست.",
+    "source": "Winkelman JW, et al. Treatment of restless legs syndrome and periodic limb movement disorder: AASM clinical practice guideline. J Clin Sleep Med. 2025;21:137-152."
+  },
+  {
+    "id": "SD-085",
+    "stem": "مرد ۶۰ ساله احساس ناخوشایند عمقی در پاها دارد که هنگام استراحت و عصرها تشدید و با حرکت موقتاً بهتر می‌شود. از میان گزینه‌های زیر کدام دارو ممکن است در برخی بیماران خواب را بهبود دهد، هرچند درمان خط اول امروزی RLS نیست؟",
+    "options": [
+      "Clonazepam",
+      "Perphenazine",
+      "Buspirone",
+      "Clonidine"
+    ],
+    "correctIndex": 0,
+    "explanation": "شرح حال با RLS سازگار است. Clonazepam ممکن است در برخی بیماران کیفیت خواب را بهبود دهد، اما شواهد کافی برای درمان علائم حسی اصلی RLS ندارد و در راهنمای جدید AASM درمان توصیه‌شده روتین محسوب نمی‌شود. Gabapentin، Gabapentin enacarbil و Pregabalin از درمان‌های توصیه‌شده هستند.",
+    "optionExplanations": [
+      "صحیح است؛ Clonazepam ممکن است خواب را بهبود دهد، ولی درمان خط اول RLS نیست.",
+      "Perphenazine یک داروی آنتی‌دوپامینرژیک است و می‌تواند RLS را تشدید کند.",
+      "Buspirone درمان اثبات‌شده RLS نیست.",
+      "Clonidine درمان استاندارد RLS نیست."
+    ],
+    "examTip": "درمان دارویی خط اول امروزی RLS در بسیاری از بزرگسالان شامل Gabapentinoids است؛ وضعیت آهن نیز باید بررسی شود.",
+    "examTrap": "Clonazepam را با درمان مؤثر پاتوفیزیولوژیک RLS اشتباه نگیرید.",
+    "source": "Winkelman JW, et al. Treatment of restless legs syndrome and periodic limb movement disorder: AASM clinical practice guideline. J Clin Sleep Med. 2025;21:137-152."
+  },
+  {
+    "id": "SD-086",
+    "stem": "کدام مرحله خواب معمولاً دشوارترین مرحله برای بیدار کردن فرد از آن است؟",
+    "options": [
+      "N2 با Sleep spindle و K-complex",
+      "N3 با امواج آهسته Delta",
+      "REM با حرکات سریع چشم",
+      "N1 با حرکات آهسته چشم"
+    ],
+    "correctIndex": 1,
+    "explanation": "N3 یا Slow-wave sleep با امواج دلتا با دامنه بالا و فرکانس پایین مشخص می‌شود. آستانه بیدارشدن در این مرحله بالاست و بیدار کردن فرد دشوارتر است؛ بیداری ناگهانی از N3 می‌تواند با Sleep inertia و گیجی همراه باشد.",
+    "optionExplanations": [
+      "N2 با Sleep spindle و K-complex مشخص می‌شود، اما عمیق‌ترین مرحله خواب نیست.",
+      "صحیح است؛ N3 عمیق‌ترین مرحله NREM و دارای بالاترین آستانه بیداری است.",
+      "REM با حرکات سریع چشم، رؤیاهای زنده و آتونی عضلانی همراه است.",
+      "N1 مرحله گذار از بیداری به خواب و سطحی‌ترین مرحله خواب است."
+    ],
+    "examTip": "N3 = Delta waves، خواب عمیق و دشواری بیدار شدن.",
+    "examTrap": "Sleep spindle و K-complex نشانگر N2 هستند، نه N3.",
+    "source": "Kryger MH, Roth T, Dement WC, eds. Principles and Practice of Sleep Medicine. 7th ed."
+  },
+  {
+    "id": "SD-087",
+    "stem": "مرد ۶۲ ساله در نیمه دوم شب با فریاد و حرکات دفاعی خشن از خواب همراه با یادآوری رؤیای حمله سگ‌ها بیدار می‌شود. کدام عامل می‌تواند این اختلال را تشدید کند؟",
+    "options": [
+      "Duloxetine",
+      "ضایعه منفرد تالاموس به‌عنوان علت معمول",
+      "بیماری‌های Tauopathy بیش از Synucleinopathy",
+      "اختلال کانال‌های سدیمی"
+    ],
+    "correctIndex": 0,
+    "explanation": "این تابلوی بالینی به نفع RBD است. داروهای سروتونرژیک و نورآدرنرژیک از جمله برخی SSRIها و SNRIها مانند Duloxetine می‌توانند RBD را ایجاد یا تشدید کنند. RBD همچنین با Synucleinopathyها مانند Parkinson disease و Dementia with Lewy bodies ارتباط دارد.",
+    "optionExplanations": [
+      "صحیح است؛ Duloxetine به‌عنوان SNRI ممکن است RBD را تشدید کند.",
+      "ضایعات تالاموس علت معمول RBD نیستند.",
+      "RBD ارتباط شناخته‌شده‌تری با Synucleinopathyها دارد تا Tauopathyها به‌طور کلی.",
+      "اختلال کانال سدیمی مکانیسم شناخته‌شده RBD نیست."
+    ],
+    "examTip": "در بیمار جوان‌تر مبتلا به RBD، داروهای ضدافسردگی سروتونرژیک را مرور کنید.",
+    "examTrap": "RBD با کاهش آتونی REM تعریف می‌شود، نه با یک اختلال کانال یونی.",
+    "source": "Howell M, et al. Management of REM sleep behavior disorder: AASM clinical practice guideline. J Clin Sleep Med. 2023;19:759-768."
+  },
+  {
+    "id": "SD-088",
+    "stem": "خانم باردار در سه‌ماهه دوم، احساس ناخوشایند در پاها هنگام استراحت دارد که شب‌ها بدتر و با حرکت بهتر می‌شود. کدام یافته آزمایشگاهی در ارزیابی او اهمیت ویژه دارد؟",
+    "options": [
+      "کاهش Copper",
+      "کاهش Zinc",
+      "کاهش ذخایر Iron و Ferritin",
+      "کاهش Magnesium"
+    ],
+    "correctIndex": 2,
+    "explanation": "شرح حال به نفع RLS در بارداری است. کمبود آهن و پایین بودن Ferritin از عوامل مهم مرتبط با RLS هستند؛ در تمام بیماران مبتلا به RLS بالینی باید Iron studies شامل Ferritin و Transferrin saturation بررسی شود. در بارداری انتخاب درمان باید با توجه به ایمنی مادر و جنین انجام شود.",
+    "optionExplanations": [
+      "Copper deficiency علت معمول RLS نیست.",
+      "Zinc deficiency معیار اصلی ارزیابی RLS نیست.",
+      "صحیح است؛ Ferritin و Transferrin saturation برای بررسی وضعیت آهن اهمیت دارند.",
+      "Magnesium deficiency علت تشخیصی استاندارد RLS نیست."
+    ],
+    "examTip": "در RLS، Ferritin را حتی در صورت طبیعی بودن CBC بررسی کنید؛ آستانه‌های درمان آهن با جمعیت عمومی متفاوت‌اند.",
+    "examTrap": "فریتین طبیعی در محدوده آزمایشگاه لزوماً به معنی کفایت ذخایر آهن برای بیمار RLS نیست.",
+    "source": "Winkelman JW, et al. Treatment of restless legs syndrome and periodic limb movement disorder: AASM clinical practice guideline. J Clin Sleep Med. 2025;21:137-152."
+  },
+  {
+    "id": "SD-089",
+    "stem": "پسر ۱۲ ساله ماهانه دو تا سه بار در نیمه اول شب از تخت خارج می‌شود، راه می‌رود و صبح چیزی به یاد نمی‌آورد. در صورت نبود علائم هشدار یا آسیب، کدام اقدام مناسب‌تر است؟",
+    "options": [
+      "بررسی روتین با PSG برای همه بیماران",
+      "تشخیص Parasomnia مرحله REM",
+      "اطمینان‌بخشی، ایمن‌سازی محیط و اصلاح کم‌خوابی",
+      "درمان روتین با Temazepam"
+    ],
+    "correctIndex": 2,
+    "explanation": "شرح حال با Sleepwalking یا Somnambulism سازگار است؛ این اختلال معمولاً از N3 در یک‌سوم اول شب رخ می‌دهد و با آمنزی همراه است. در کودک با الگوی تیپیک و بدون آسیب یا شک به تشنج، PSG روتین لازم نیست. اولویت با ایمنی محیط، خواب کافی و درمان عوامل محرک است.",
+    "optionExplanations": [
+      "PSG برای همه موارد تیپیک Sleepwalking لازم نیست؛ در موارد آتیپیک، آسیب‌رسان یا شک به تشنج مطرح می‌شود.",
+      "Somnambulism یک NREM disorder of arousal است، نه Parasomnia مرحله REM.",
+      "صحیح است؛ اقدامات ایمنی و بهداشت خواب درمان اولیه‌اند.",
+      "بنزودیازپین‌ها فقط در موارد شدید و منتخب با نظر متخصص مطرح می‌شوند و درمان روتین کودک نیستند."
+    ],
+    "examTip": "Sleepwalking معمولاً از N3 و در اوایل شب رخ می‌دهد؛ بیمار غالباً رویداد را به یاد نمی‌آورد.",
+    "examTrap": "وجود رفتارهای پیچیده شبانه به‌تنهایی اندیکاسیون PSG نیست؛ آتیپی، آسیب یا شک به تشنج مهم است.",
+    "source": "Kryger MH, Roth T, Dement WC, eds. Principles and Practice of Sleep Medicine. 7th ed."
+  },
+  {
+    "id": "SD-090",
+    "stem": "بیمار مبتلا به Heart failure با Cheyne-Stokes respiration و Central sleep apnea مراجعه کرده است. کدام عبارت درباره درمان دارویی او درست‌تر است؟",
+    "options": [
+      "Protriptyline درمان استاندارد و خط اول امروزی است.",
+      "Nortriptyline درمان قطعی CSA در نارسایی قلبی است.",
+      "SSRIها درمان اختصاصی CSA هستند.",
+      "هیچ‌یک از این داروها درمان استاندارد امروزی CSA در Heart failure نیستند."
+    ],
+    "correctIndex": 3,
+    "explanation": "درمان Central sleep apnea در Heart failure بر بهینه‌سازی نارسایی قلبی و انتخاب مداخله تنفسی متناسب با وضعیت بیمار متکی است. Protriptyline در منابع قدیمی بررسی شده، اما درمان استاندارد امروزی محسوب نمی‌شود. Adaptive servo-ventilation در بیماران با HFrEF و LVEF پایین می‌تواند خطرناک باشد و تصمیم درمانی باید تخصصی باشد.",
+    "optionExplanations": [
+      "Protriptyline درمان روتین یا خط اول CSA نیست.",
+      "Nortriptyline درمان قطعی CSA محسوب نمی‌شود.",
+      "SSRIها درمان اختصاصی CSA نیستند.",
+      "صحیح است؛ گزینه‌های ذکرشده درمان استاندارد CSA مرتبط با Heart failure نیستند."
+    ],
+    "examTip": "در CSA همراه HFrEF، درمان نارسایی قلبی و ارزیابی دقیق LVEF پیش از انتخاب حمایت تنفسی اهمیت دارد.",
+    "examTrap": "Adaptive servo-ventilation را در HFrEF با LVEF ≤45% به‌صورت روتین به‌کار نبرید.",
+    "source": "AASM clinical practice guidance for central sleep apnea; SERVE-HF trial; Principles and Practice of Sleep Medicine."
+  },
+  {
+    "id": "SD-091",
+    "stem": "کدام بیماری در مقایسه با سه گزینه دیگر، علت کلاسیک و مستقیم‌تری برای خواب‌آلودگی روزانه محسوب نمی‌شود؟",
+    "options": [
+      "Cushing syndrome",
+      "Addison disease",
+      "Hypothyroidism",
+      "Diabetes mellitus بدون عارضه"
+    ],
+    "correctIndex": 3,
+    "explanation": "اختلالات غددی مانند Hypothyroidism و نارسایی آدرنال می‌توانند با خستگی و خواب‌آلودگی همراه باشند؛ Cushing syndrome نیز از طریق اختلال خواب، چاقی و OSA می‌تواند خواب‌آلودگی ایجاد کند. Diabetes mellitus بدون عارضه یا اختلال خواب همراه، علت مستقیم و اختصاصی Hypersomnia نیست؛ با این حال کنترل نامناسب قند، نوروپاتی، nocturia و OSA می‌توانند خواب را مختل کنند.",
+    "optionExplanations": [
+      "Cushing syndrome با افزایش خطر OSA و اختلال خواب همراه است.",
+      "Addison disease می‌تواند با خستگی شدید و خواب‌آلودگی همراه باشد.",
+      "Hypothyroidism از علل شناخته‌شده خواب‌آلودگی و خستگی است.",
+      "صحیح‌ترین پاسخ در چارچوب سؤال است؛ دیابت بدون عارضه علت مستقیم اختصاصی Hypersomnia نیست."
+    ],
+    "examTip": "در ارزیابی EDS، اختلالات غددی، داروها، OSA، کمبود خواب و اختلالات مرکزی خواب را بررسی کنید.",
+    "examTrap": "این سؤال مطلق نیست: دیابت نیز از طریق عوارض و بیماری‌های همراه می‌تواند خواب‌آلودگی ایجاد کند.",
+    "source": "Kryger MH, Roth T, Dement WC, eds. Principles and Practice of Sleep Medicine. 7th ed."
+  },
+  {
+    "id": "SD-092",
+    "stem": "مرد ۲۵ ساله دچار حملات کوتاه، تکرارشونده و حرکات پیچیده اندام‌ها در خواب است. حملات قبلاً با Carbamazepine کاهش یافته‌اند. کدام یافته EEG در Sleep-related hypermotor epilepsy محتمل‌تر است؟",
+    "options": [
+      "تخلیه صرعی فوکال تمپورال چپ در همه حملات",
+      "Generalized 4–6 Hz polyspike-and-wave",
+      "EEG سطحی ممکن است طبیعی یا دارای یافته‌های غیراختصاصی باشد.",
+      "Generalized 2 Hz polyspike-and-wave"
+    ],
+    "correctIndex": 2,
+    "explanation": "Sleep-related hypermotor epilepsy می‌تواند با حملات کوتاه، کلیشه‌ای و خوشه‌ای حرکتی در خواب تظاهر کند. EEG scalp ممکن است طبیعی یا غیراختصاصی باشد؛ بنابراین EEG روتین طبیعی بیماری را رد نمی‌کند و در موارد منتخب Video-EEG طولانی‌مدت لازم است.",
+    "optionExplanations": [
+      "تخلیه تمپورال چپ یافته الزامی یا تیپیک همه بیماران نیست.",
+      "این الگو به برخی صرع‌های ژنرالیزه مربوط است و ویژگی تشخیصی این سندرم نیست.",
+      "صحیح است؛ EEG سطحی ممکن است طبیعی یا غیراختصاصی باشد.",
+      "این الگو یافته معمول Sleep-related hypermotor epilepsy نیست."
+    ],
+    "examTip": "حملات بسیار کوتاه، کلیشه‌ای، متعدد و خوشه‌ای در خواب به نفع Sleep-related hypermotor epilepsy هستند.",
+    "examTrap": "EEG روتین طبیعی، صرع مرتبط با خواب را رد نمی‌کند.",
+    "source": "Kryger MH, Roth T, Dement WC, eds. Principles and Practice of Sleep Medicine. 7th ed."
+  },
+  {
+    "id": "SD-093",
+    "stem": "دختر ۱۲ ساله در یک‌سوم اول شب با وحشت، فریاد و آمنزی از خواب برمی‌خیزد. اگر EEG هم‌زمان با حمله ثبت شود، کدام فعالیت زمینه‌ای بیشترین تطابق را با مرحله منشأ این حمله دارد؟",
+    "options": [
+      "امواج آهسته Delta با دامنه بالا، سازگار با N3",
+      "Sleep spindle و K-complex به‌عنوان شاخص اختصاصی N3",
+      "Posterior occipital sharp transients",
+      "فعالیت Alpha پایدار بیداری"
+    ],
+    "correctIndex": 0,
+    "explanation": "Sleep terror از NREM disorders of arousal است و معمولاً از N3 رخ می‌دهد. در N3، امواج Delta با دامنه بالا و فرکانس پایین غالب‌اند. ثبت EEG در هنگام حمله ممکن است با آرتیفکت حرکتی مختل شود، اما مرحله زمینه‌ای خواب N3 است.",
+    "optionExplanations": [
+      "صحیح است؛ N3 با فعالیت آهسته Delta مشخص می‌شود.",
+      "Sleep spindle و K-complex نشانگر N2 هستند، نه N3.",
+      "Posterior occipital sharp transients یافته اختصاصی Sleep terror نیستند.",
+      "Alpha پایدار با بیداری آرام و چشم بسته مرتبط است."
+    ],
+    "examTip": "Sleep terror و Sleepwalking عمدتاً از N3 در اوایل شب منشأ می‌گیرند.",
+    "examTrap": "وجود رؤیای ترسناک به‌تنهایی به معنی Nightmare نیست؛ آمنزی و زمان وقوع کمک‌کننده‌اند.",
+    "source": "Kryger MH, Roth T, Dement WC, eds. Principles and Practice of Sleep Medicine. 7th ed."
+  },
+  {
+    "id": "SD-094",
+    "stem": "مرد ۶۰ ساله مبتلا به Parkinson disease هنگام رؤیا دیدن حرکات آسیب‌رسان انجام می‌دهد. برای کنترل RBD، کدام گزینه از نظر راهنمای امروزی AASM مناسب‌تر است؟",
+    "options": [
+      "Risperidone",
+      "Donepezil به‌عنوان درمان قطعی برای همه بیماران",
+      "Sertraline",
+      "Immediate-release melatonin"
+    ],
+    "correctIndex": 3,
+    "explanation": "AASM استفاده از immediate-release melatonin یا clonazepam را برای RBD بزرگسالان به‌صورت توصیه مشروط مطرح می‌کند. در سالمند مبتلا به Parkinson disease، خطر خواب‌آلودگی، اختلال تعادل، سقوط و تشدید اختلال تنفسی با clonazepam باید در نظر گرفته شود؛ بنابراین melatonin اغلب انتخاب عملی ایمن‌تری است.",
+    "optionExplanations": [
+      "Risperidone درمان RBD نیست و ممکن است علائم حرکتی Parkinson را بدتر کند.",
+      "Donepezil درمان قطعی و عمومی RBD نیست؛ در برخی بیماران درمان‌های کولینرژیک منتخب بررسی شده‌اند.",
+      "Sertraline می‌تواند RBD را تشدید کند.",
+      "صحیح است؛ immediate-release melatonin یکی از درمان‌های پیشنهادی AASM است."
+    ],
+    "examTip": "در سالمند مبتلا به RBD، ایمن‌سازی اتاق خواب و melatonin را در نظر بگیرید؛ clonazepam نیازمند احتیاط است.",
+    "examTrap": "Melatonin و clonazepam هر دو توصیه مشروط دارند؛ انتخاب بر اساس comorbidity و عوارض است.",
+    "source": "Howell M, et al. Management of REM sleep behavior disorder: AASM clinical practice guideline. J Clin Sleep Med. 2023;19:759-768."
+  },
+  {
+    "id": "SD-095",
+    "stem": "در بیمار دارای خواب‌آلودگی روزانه و Cataplexy، کدام یافته در MSLT شبانه‌روزی استاندارد از Narcolepsy حمایت می‌کند؟",
+    "options": [
+      "Mean sleep latency ≤8 minutes و حداقل دو SOREMP",
+      "Mean sleep latency بیش از 15 دقیقه و بدون SOREMP",
+      "AHI بیش از 15 در PSG",
+      "Sleep efficiency کمتر از 60٪ به‌تنهایی"
+    ],
+    "correctIndex": 0,
+    "explanation": "در زمینه بالینی مناسب، میانگین Sleep latency برابر یا کمتر از 8 دقیقه همراه با حداقل دو Sleep-onset REM periods در MSLT از Narcolepsy حمایت می‌کند. یک SOREMP در PSG شبانه می‌تواند در شمارش معیارهای SOREMP لحاظ شود.",
+    "optionExplanations": [
+      "صحیح است؛ این الگوی MSLT از معیارهای تشخیصی Narcolepsy است.",
+      "این یافته‌ها از Narcolepsy حمایت نمی‌کنند.",
+      "AHI بالا به نفع OSA است و می‌تواند خواب‌آلودگی را توضیح دهد.",
+      "Sleep efficiency پایین به‌تنهایی معیار Narcolepsy نیست."
+    ],
+    "examTip": "MSLT: mean sleep latency ≤8 min و ≥2 SOREMP در زمینه بالینی مناسب.",
+    "examTrap": "کم‌خوابی، OSA درمان‌نشده، اختلال Circadian و داروهای مؤثر بر REM می‌توانند MSLT را مخدوش کنند.",
+    "source": "ICSD-3-TR; AASM guidance on central disorders of hypersomnolence."
+  },
+  {
+    "id": "SD-096",
+    "stem": "در بیمار مبتلا به Parkinson disease و RBD، کدام گزینه درباره داروها با شواهد و توصیه‌های امروزی سازگارتر است؟",
+    "options": [
+      "Bupropion بیش از تمام ضدافسردگی‌های سروتونرژیک RBD را تشدید می‌کند.",
+      "عود پس از درمان مناسب در دقیقاً نیمی از بیماران رخ می‌دهد.",
+      "Melatonin هیچ جایگاهی در درمان RBD ندارد.",
+      "در بیمار منتخب مبتلا به Parkinson disease و اختلال شناختی خفیف، Rivastigmine transdermal می‌تواند به‌صورت مشروط در نظر گرفته شود."
+    ],
+    "correctIndex": 3,
+    "explanation": "راهنمای AASM استفاده از transdermal rivastigmine را برای RBD ثانویه به Parkinson disease در بزرگسالان به‌صورت توصیه مشروط مطرح می‌کند، به‌ویژه در زمینه اختلال شناختی خفیف. Immediate-release melatonin و clonazepam نیز گزینه‌های مشروط‌اند. نسبت دادن یک نرخ ثابت عود یا رتبه‌بندی قطعی داروهای ضدافسردگی صحیح نیست.",
+    "optionExplanations": [
+      "Bupropion معمولاً از داروهای سروتونرژیک کمتر با RBD مرتبط است؛ گزاره مطلق نادرست است.",
+      "عود یک نسبت ثابت و قطعی برای همه بیماران ندارد.",
+      "Melatonin از گزینه‌های توصیه‌شده مشروط AASM است.",
+      "صحیح است؛ Rivastigmine transdermal در RBD همراه Parkinson disease گزینه‌ای مشروط است."
+    ],
+    "examTip": "در RBD همراه Parkinson disease و MCI، Rivastigmine transdermal را به‌عنوان گزینه منتخب به خاطر بسپارید.",
+    "examTrap": "شواهد درمانی RBD عمدتاً توصیه‌های conditional هستند؛ آن‌ها را با توصیه قوی اشتباه نگیرید.",
+    "source": "Howell M, et al. Management of REM sleep behavior disorder: AASM clinical practice guideline. J Clin Sleep Med. 2023;19:759-768."
+  },
+  {
+    "id": "SD-097",
+    "stem": "کودک ۷ ساله حملات چندثانیه‌ای افتادگی فک، دیزآرتری و شل‌شدن زانوها هنگام خنده دارد و سابقه خواب‌آلودگی روزانه نیز دارد. کدام درمان می‌تواند هم خواب‌آلودگی و هم Cataplexy را در Narcolepsy type 1 کنترل کند؟",
+    "options": [
+      "Sodium valproate",
+      "Carbamazepine",
+      "Methylphenidate به‌تنهایی برای Cataplexy",
+      "Sodium oxybate"
+    ],
+    "correctIndex": 3,
+    "explanation": "شرح حال با Narcolepsy type 1 همراه Cataplexy سازگار است. Sodium oxybate می‌تواند هم Excessive daytime sleepiness و هم Cataplexy را کاهش دهد و برای برخی کودکان از سن ۷ سالگی در برخی حوزه‌های نظارتی تأیید شده است؛ تجویز آن نیازمند نظارت تخصصی و رعایت هشدارهای ایمنی است.",
+    "optionExplanations": [
+      "Valproate درمان استاندارد Narcolepsy یا Cataplexy نیست.",
+      "Carbamazepine درمان Cataplexy نیست.",
+      "Methylphenidate ممکن است خواب‌آلودگی را کاهش دهد، اما درمان اختصاصی Cataplexy نیست.",
+      "صحیح است؛ Sodium oxybate بر EDS و Cataplexy اثر دارد."
+    ],
+    "examTip": "در Narcolepsy type 1، تفکیک درمان EDS از Cataplexy مهم است؛ Oxybate می‌تواند هر دو را بهبود دهد.",
+    "examTrap": "هر افتادن ناگهانی کودک تشنج نیست؛ افتادن مرتبط با خنده و حفظ آگاهی به نفع Cataplexy است.",
+    "source": "Kryger MH, Roth T, Dement WC, eds. Principles and Practice of Sleep Medicine. 7th ed."
+  },
+  {
+    "id": "SD-098",
+    "stem": "کودکی با Primary monosymptomatic nocturnal enuresis و معاینه طبیعی مراجعه کرده است. در برخی بیماران منتخب که درمان رفتاری و هشداردهنده کافی نبوده، کدام دارو ممکن است مؤثر باشد، هرچند به‌علت عوارض امروزه انتخاب اول نیست؟",
+    "options": [
+      "Oxcarbazepine",
+      "Clonazepam",
+      "Imipramine",
+      "Oxybutynin در همه بیماران به‌عنوان خط اول"
+    ],
+    "correctIndex": 2,
+    "explanation": "Imipramine می‌تواند در برخی موارد شب‌ادراری مؤثر باشد، اما به‌دلیل خطر سمیت قلبی و مسمومیت در Overdose، درمان خط اول محسوب نمی‌شود. Desmopressin و enuresis alarm بر اساس الگوی بیمار از گزینه‌های رایج‌تر هستند. یافته EEG مطرح‌شده در سؤال منبعی برای تشخیص صرع نیست.",
+    "optionExplanations": [
+      "Oxcarbazepine درمان استاندارد شب‌ادراری ساده نیست.",
+      "Clonazepam درمان شب‌ادراری اولیه نیست.",
+      "صحیح است؛ Imipramine در موارد منتخب قابل استفاده است، اما به‌علت عوارض باید با احتیاط باشد.",
+      "Oxybutynin بیشتر در موارد همراه با علائم مثانه بیش‌فعال مطرح است و درمان خط اول همه بیماران نیست."
+    ],
+    "examTip": "در شب‌ادراری، ابتدا Primary/secondary و monosymptomatic/non-monosymptomatic را تفکیک کنید.",
+    "examTrap": "Imipramine به‌دلیل خطر سمیت قلبی و کشندگی در Overdose برای مصرف بی‌احتیاط مناسب نیست.",
+    "source": "International Children's Continence Society recommendations; standard pediatric urology references."
+  },
+  {
+    "id": "SD-099",
+    "stem": "خانم ۳۵ ساله مبتلا به Narcolepsy برای کنترل خواب‌آلودگی روزانه بررسی می‌شود. در آزمایش‌ها افزایش قابل توجه آنزیم‌های کبدی وجود دارد. کدام دارو به‌دلیل خطر شناخته‌شده سمیت کبدی نباید انتخاب شود؟",
+    "options": [
+      "Modafinil",
+      "Pemoline",
+      "Methylphenidate",
+      "Sodium oxybate"
+    ],
+    "correctIndex": 1,
+    "explanation": "Pemoline با سمیت شدید کبدی و موارد نارسایی کبدی همراه بوده و در بسیاری از کشورها از بازار خارج شده است. در بیماری با افزایش آنزیم‌های کبدی، این دارو به‌ویژه نامناسب است.",
+    "optionExplanations": [
+      "Modafinil ممکن است نیازمند توجه به وضعیت کبدی و تداخلات دارویی باشد، اما سمیت شدید کبدی مشخصه اصلی آن مانند Pemoline نیست.",
+      "صحیح است؛ Pemoline با سمیت کبدی جدی مرتبط است و دیگر درمان معمول Narcolepsy نیست.",
+      "Methylphenidate می‌تواند عوارض قلبی‌عروقی و روان‌پزشکی داشته باشد، اما سمیت کبدی شدید مشخصه اصلی آن نیست.",
+      "Sodium oxybate متابولیسم و هشدارهای خاص خود را دارد، اما Pemoline داروی کلاسیک مرتبط با hepatotoxicity است."
+    ],
+    "examTip": "Pemoline را به‌عنوان داروی قدیمی Narcolepsy با هشدار hepatotoxicity به خاطر بسپارید.",
+    "examTrap": "این سؤال درباره داروی تاریخی است؛ Pemoline گزینه درمانی روزمره امروزی نیست.",
+    "source": "FDA historical safety communications; Principles and Practice of Sleep Medicine."
+  },
+  {
+    "id": "SD-100",
+    "stem": "در بیماری با اجرای رؤیا و حرکات آسیب‌رسان در نیمه دوم شب، کدام یافته PSG برای تأیید RBD ضروری‌تر است؟",
+    "options": [
+      "Sleep spindles در N2",
+      "REM sleep without atonia در Chin/limb EMG",
+      "امواج Delta غالب در N3",
+      "افزایش AHI در تمام مراحل خواب"
+    ],
+    "correctIndex": 1,
+    "explanation": "تشخیص قطعی RBD به اثبات REM sleep without atonia در PSG نیاز دارد؛ افزایش تون عضلانی در REM در Chin EMG و معمولاً EMG اندام‌ها ثبت می‌شود.",
+    "optionExplanations": [
+      "Sleep spindle شاخص N2 است و RBD را تأیید نمی‌کند.",
+      "صحیح است؛ REM sleep without atonia یافته فیزیولوژیک کلیدی برای تشخیص RBD است.",
+      "Delta غالب ویژگی N3 است.",
+      "AHI بالا نشان‌دهنده اختلال تنفسی خواب است، نه RBD."
+    ],
+    "examTip": "RBD = clinical dream enactment + PSG evidence of REM sleep without atonia.",
+    "examTrap": "شرح حال به‌تنهایی برای تأیید فیزیولوژیک RBD کافی نیست؛ Video-PSG اهمیت دارد.",
+    "source": "Howell M, et al. Management of REM sleep behavior disorder: AASM clinical practice guideline. J Clin Sleep Med. 2023;19:759-768."
+  },
+  {
+    "id": "SD-101",
+    "stem": "بیمار با احساس ناخوشایند در پاها که عصرها و هنگام استراحت تشدید و با حرکت بهتر می‌شود مراجعه کرده است. کدام بررسی آزمایشگاهی در ارزیابی اولیه RLS ضروری‌تر است؟",
+    "options": [
+      "Nerve conduction study اندام تحتانی",
+      "Serum ferritin و Transferrin saturation",
+      "آزمایش‌های روماتولوژیک گسترده",
+      "Lumbosacral MRI"
+    ],
+    "correctIndex": 1,
+    "explanation": "در RLS بالینی، بررسی وضعیت آهن با Ferritin و Transferrin saturation توصیه می‌شود؛ کمبود آهن حتی بدون کم‌خونی می‌تواند در پاتوژنز و شدت علائم نقش داشته باشد. بررسی الکترودیاگنوستیک یا تصویربرداری فقط در صورت شک به تشخیص افتراقی مطرح است.",
+    "optionExplanations": [
+      "Nerve conduction study برای تشخیص RLS معمولاً لازم نیست، مگر شک به نوروپاتی وجود داشته باشد.",
+      "صحیح است؛ Iron studies در همه بیماران دارای RLS بالینی اهمیت دارند.",
+      "آزمایش‌های روماتولوژیک بدون نشانه بالینی اختصاصی ضرورت ندارند.",
+      "MRI ستون کمری برای RLS تیپیک اندیکاسیون روتین ندارد."
+    ],
+    "examTip": "در RLS، Ferritin و Transferrin saturation را درخواست کنید؛ فقط به CBC اکتفا نکنید.",
+    "examTrap": "RLS یک تشخیص بالینی است و تست تشخیصی اختصاصی PSG یا EMG برای آن لازم نیست.",
+    "source": "Winkelman JW, et al. Treatment of restless legs syndrome and periodic limb movement disorder: AASM clinical practice guideline. J Clin Sleep Med. 2025;21:137-152."
+  },
+  {
+    "id": "SD-102",
+    "stem": "بیمار مبتلا به RLS پس از ۱۶ ماه مصرف داروی دوپامینرژیک، شروع علائم زودتر از قبل، شدت بیشتر و گسترش علائم به اندام‌های دیگر را گزارش می‌کند. کدام دارو در گزینه‌ها بیشترین ارتباط را با Augmentation دارد؟",
+    "options": [
+      "Levodopa",
+      "Pramipexole",
+      "Oxycodone",
+      "Pregabalin"
+    ],
+    "correctIndex": 0,
+    "explanation": "Augmentation عارضه شناخته‌شده درمان دوپامینرژیک RLS است و به‌ویژه با Levodopa و نیز Dopamine agonists رخ می‌دهد. در بین گزینه‌ها Levodopa خطر بالایی دارد. درمان طولانی‌مدت با Dopamine agonists نیز به‌دلیل Augmentation و عوارض رفتاری دیگر درمان روتین خط اول محسوب نمی‌شود.",
+    "optionExplanations": [
+      "صحیح است؛ Levodopa به‌ویژه در مصرف مزمن با خطر بالای Augmentation همراه است.",
+      "Pramipexole نیز می‌تواند Augmentation ایجاد کند، اما Levodopa از نظر خطر کلاسیک بالاتر است.",
+      "Oxycodone در موارد شدید و مقاوم منتخب استفاده می‌شود و Augmentation دوپامینرژیک ایجاد نمی‌کند.",
+      "Pregabalin از درمان‌های توصیه‌شده RLS است و خطر Augmentation آن بسیار کمتر است."
+    ],
+    "examTip": "Augmentation یعنی شروع زودتر، شدت بیشتر، دوره نهفتگی کوتاه‌تر و گسترش علائم؛ با افزایش دوز Dopaminergic drug آن را درمان نکنید.",
+    "examTrap": "Rebound پس از کاهش دارو با Augmentation یکسان نیست.",
+    "source": "Winkelman JW, et al. Treatment of restless legs syndrome and periodic limb movement disorder: AASM clinical practice guideline. J Clin Sleep Med. 2025;21:137-152."
+  },
+  {
+    "id": "SD-103",
+    "stem": "در بیمار مبتلا به RLS، مصرف کدام دارو ممکن است علائم را تشدید کند؟",
+    "options": [
+      "Ropinirole",
+      "Sertraline",
+      "Oxycodone",
+      "Clonazepam"
+    ],
+    "correctIndex": 1,
+    "explanation": "داروهای سروتونرژیک از جمله SSRIها مانند Sertraline می‌توانند RLS را تشدید کنند. در راهنمای AASM توصیه شده است ابتدا عوامل تشدیدکننده از جمله داروهای serotonergic، antihistaminergic و antidopaminergic اصلاح شوند.",
+    "optionExplanations": [
+      "Ropinirole ممکن است علائم را کوتاه‌مدت کاهش دهد، هرچند برای مصرف روتین طولانی‌مدت به‌علت Augmentation توصیه نمی‌شود.",
+      "صحیح است؛ Sertraline می‌تواند RLS را تشدید کند.",
+      "Oxycodone در موارد شدید و مقاوم منتخب ممکن است درمان باشد، نه عامل معمول تشدید RLS.",
+      "Clonazepam درمان خط اول نیست، اما عامل کلاسیک تشدیدکننده RLS محسوب نمی‌شود."
+    ],
+    "examTip": "در RLS داروهای serotonergic، antihistaminergic و antidopaminergic را مرور کنید.",
+    "examTrap": "اینکه Dopamine agonist در گذشته درمان RLS بوده، به معنی توصیه آن برای درمان روتین طولانی‌مدت امروز نیست.",
+    "source": "Winkelman JW, et al. Treatment of restless legs syndrome and periodic limb movement disorder: AASM clinical practice guideline. J Clin Sleep Med. 2025;21:137-152."
+  },
+  {
+    "id": "SD-104",
+    "stem": "خانمی با علائم تیپیک RLS، معاینه عصبی طبیعی و بدون نشانه نوروپاتی مراجعه کرده است. انجام کدام بررسی ضرورت کمتری دارد؟",
+    "options": [
+      "Serum ferritin",
+      "Serum creatinine",
+      "Serum electrolytes بر اساس زمینه بالینی",
+      "Electrodiagnostic testing"
+    ],
+    "correctIndex": 3,
+    "explanation": "تشخیص RLS بالینی است. بررسی Ferritin و ارزیابی بیماری کلیوی یا عوامل متابولیک بر اساس شرح حال اهمیت دارد. EMG/NCS برای بیمار با علائم تیپیک و معاینه طبیعی به‌طور روتین لازم نیست و فقط در صورت شک به نوروپاتی یا رادیکولوپاتی درخواست می‌شود.",
+    "optionExplanations": [
+      "Ferritin برای بررسی ذخایر آهن توصیه می‌شود.",
+      "Creatinine در صورت احتمال بیماری مزمن کلیه یا ESRD اهمیت دارد.",
+      "بررسی الکترولیت‌ها در صورت زمینه بالینی یا دارویی مناسب است.",
+      "صحیح است؛ Electrodiagnostic testing در RLS تیپیک اندیکاسیون روتین ندارد."
+    ],
+    "examTip": "RLS را با معیارهای بالینی تشخیص دهید؛ EMG/NCS تست تأییدی RLS نیست.",
+    "examTrap": "Periodic limb movements در PSG با RLS یکی نیستند و وجودشان به‌تنهایی تشخیص RLS را ثابت نمی‌کند.",
+    "source": "Winkelman JW, et al. Treatment of restless legs syndrome and periodic limb movement disorder: AASM clinical practice guideline. J Clin Sleep Med. 2025;21:137-152."
+  },
+  {
+    "id": "SD-105",
+    "stem": "بیمار مبتلا به Narcolepsy type 1 پس از شروع داروی کنترل خواب‌آلودگی دچار علائم روان‌پریشی شده است. کدام دارو از گزینه‌ها می‌تواند چنین عارضه‌ای ایجاد کند؟",
+    "options": [
+      "Dextroamphetamine",
+      "Sodium oxybate",
+      "Clomipramine",
+      "Venlafaxine"
+    ],
+    "correctIndex": 0,
+    "explanation": "داروهای محرک سمپاتومیمتیک از جمله Amphetamineها می‌توانند در برخی بیماران باعث اضطراب، بی‌خوابی، تحریک‌پذیری و در مواردی Psychosis شوند. در صورت بروز علائم روان‌پریشی، دوز و ضرورت ادامه دارو باید فوراً بازبینی شود.",
+    "optionExplanations": [
+      "صحیح است؛ Dextroamphetamine می‌تواند عوارض روان‌پریشی ایجاد کند.",
+      "Sodium oxybate می‌تواند عوارض CNS و در برخی شرایط علائم روان‌پزشکی داشته باشد، اما محرک کلاسیک مرتبط با Psychosis در این گزینه‌ها Amphetamine است.",
+      "Clomipramine برای Cataplexy استفاده شده و عارضه معمول آن Psychosis نیست.",
+      "Venlafaxine برای Cataplexy استفاده می‌شود و عارضه کلاسیک Psychosis در این گزینه‌ها نیست."
+    ],
+    "examTip": "در بیمار Narcolepsy، محرک‌ها را از نظر عوارض روان‌پزشکی و قلبی‌عروقی پایش کنید.",
+    "examTrap": "علائم روان‌پریشی جدید را صرفاً به خود Narcolepsy نسبت ندهید؛ دارو و مواد مصرفی را بررسی کنید.",
+    "source": "FDA prescribing information; Principles and Practice of Sleep Medicine."
+  },
+  {
+    "id": "SD-106",
+    "stem": "کدام اختلال خواب عمدتاً در مرحله REM رخ می‌دهد؟",
+    "options": [
+      "Nightmare disorder",
+      "Sleepwalking",
+      "Sleep terror",
+      "Confusional arousal"
+    ],
+    "correctIndex": 0,
+    "explanation": "Nightmareها رؤیاهای ناخوشایند و واضحی هستند که معمولاً در REM رخ می‌دهند و بیمار پس از بیداری محتوای آن‌ها را به یاد می‌آورد. Sleepwalking، Sleep terror و Confusional arousal از NREM disorders of arousal هستند.",
+    "optionExplanations": [
+      "صحیح است؛ Nightmareها غالباً در REM و بیشتر در نیمه دوم شب رخ می‌دهند.",
+      "Sleepwalking معمولاً از N3 در یک‌سوم اول شب رخ می‌دهد.",
+      "Sleep terror از N3 و با آمنزی و برانگیختگی خودکار شدید همراه است.",
+      "Confusional arousal یک NREM disorder of arousal است."
+    ],
+    "examTip": "Nightmare = REM + یادآوری رؤیا؛ Sleep terror = N3 + آمنزی.",
+    "examTrap": "ترس شبانه با یادآوری رؤیای واضح را از Sleep terror افتراق دهید.",
+    "source": "Kryger MH, Roth T, Dement WC, eds. Principles and Practice of Sleep Medicine. 7th ed."
+  },
+  {
+    "id": "SD-107",
+    "stem": "مرد ۳۸ ساله هنگام دراز کشیدن در شب دچار احساس پارستزی و بی‌قراری پاها می‌شود که با راه رفتن بهتر می‌شود. کدام توصیه برای او مناسب نیست؟",
+    "options": [
+      "بررسی عوامل بالینی مؤید RLS و وضعیت آهن",
+      "درخواست EMG در صورت شک به نوروپاتی",
+      "بررسی بیماری‌های همراه بر اساس شرح حال",
+      "شروع خودسرانه داروی ضدافسردگی برای درمان علائم پاها"
+    ],
+    "correctIndex": 3,
+    "explanation": "شرح حال با RLS سازگار است. ارزیابی بالینی، Iron studies و حذف عوامل تشدیدکننده اهمیت دارد. داروهای سروتونرژیک می‌توانند علائم RLS را بدتر کنند؛ بنابراین تجویز ضدافسردگی صرفاً برای درمان این علائم مناسب نیست.",
+    "optionExplanations": [
+      "ارزیابی بالینی معیارهای RLS و بررسی آهن مناسب است.",
+      "EMG فقط در صورت شک به تشخیص افتراقی مانند نوروپاتی لازم است.",
+      "بیماری کلیوی، بارداری و داروهای تشدیدکننده باید بر اساس شرح حال بررسی شوند.",
+      "صحیح است؛ ضدافسردگی‌ها درمان RLS نیستند و برخی از آن‌ها می‌توانند علائم را تشدید کنند."
+    ],
+    "examTip": "در RLS، ابتدا عوامل تشدیدکننده و وضعیت آهن را اصلاح کنید؛ سپس درمان دارویی متناسب انتخاب شود.",
+    "examTrap": "بهبود خلق یا خواب با یک دارو به معنی درمان خود RLS نیست.",
+    "source": "Winkelman JW, et al. Treatment of restless legs syndrome and periodic limb movement disorder: AASM clinical practice guideline. J Clin Sleep Med. 2025;21:137-152."
+  },
+  {
+    "id": "SD-108",
+    "stem": "مرد ۷۵ ساله مبتلا به Parkinson disease دچار حرکات آسیب‌رسان و اجرای رؤیا در خواب است. کدام رویکرد درمانی مناسب‌تر است؟",
+    "options": [
+      "ایمن‌سازی محیط خواب و استفاده از immediate-release melatonin؛ clonazepam در صورت انتخاب با احتیاط",
+      "کاهش روتین Levodopa بدون بررسی ارتباط زمانی علائم",
+      "افزودن Amantadine به‌عنوان درمان استاندارد RBD",
+      "افزودن Sertraline"
+    ],
+    "correctIndex": 0,
+    "explanation": "در RBD همراه Parkinson disease، ایمن‌سازی محیط خواب ضروری است. AASM استفاده از immediate-release melatonin یا clonazepam را به‌صورت مشروط پیشنهاد می‌کند. در سالمند، melatonin اغلب به‌دلیل خطر کمتر اختلال تعادل، سقوط و تشدید OSA نسبت به clonazepam ترجیح عملی دارد. داروهای ضدافسردگی سروتونرژیک ممکن است RBD را تشدید کنند.",
+    "optionExplanations": [
+      "صحیح است؛ ایمن‌سازی و melatonin رویکرد مناسبی است و clonazepam باید با احتیاط مصرف شود.",
+      "کاهش Levodopa درمان استاندارد RBD نیست و ممکن است علائم حرکتی را بدتر کند.",
+      "Amantadine درمان توصیه‌شده RBD نیست.",
+      "Sertraline می‌تواند RBD را تشدید کند."
+    ],
+    "examTip": "در RBD، ایمن‌سازی محیط خواب برای پیشگیری از آسیب، بخش اصلی درمان است.",
+    "examTrap": "در بیمار سالمند، خطر سقوط و OSA را هنگام انتخاب clonazepam جدی بگیرید.",
+    "source": "Howell M, et al. Management of REM sleep behavior disorder: AASM clinical practice guideline. J Clin Sleep Med. 2023;19:759-768."
+  },
+  {
+    "id": "SD-109",
+    "stem": "خانم ۲۴ ساله حملات گذرای رفتار نامتناسب و فراموشی دارد و هنگام خنده دچار افتادگی چندثانیه‌ای فک می‌شود. خواب‌آلودگی روزانه و دوبینی گذرا نیز گزارش می‌کند. کدام تشخیص محتمل‌تر است؟",
+    "options": [
+      "Transient global amnesia",
+      "Focal impaired-awareness seizure",
+      "Psychogenic nonepileptic seizure",
+      "Narcolepsy type 1 with cataplexy"
+    ],
+    "correctIndex": 3,
+    "explanation": "افتادگی ناگهانی فک با خنده، همراه با خواب‌آلودگی روزانه، به نفع Cataplexy و Narcolepsy type 1 است. حملات رفتاری و فراموشی می‌توانند با پدیده‌های گذار خواب-بیداری یا رفتارهای خودکار (Automatic behaviors) در Narcolepsy اشتباه شوند؛ با این حال تشخیص حملات غیرمعمول نیازمند بررسی افتراقی است.",
+    "optionExplanations": [
+      "Transient global amnesia معمولاً چند ساعت اختلال حافظه جدید ایجاد می‌کند و با Cataplexy مرتبط نیست.",
+      "Focal seizure در تشخیص افتراقی حملات فراموشی مطرح است، اما Cataplexy تیپیک نیست.",
+      "PNES با Cataplexy ناشی از خنده توضیح داده نمی‌شود.",
+      "صحیح است؛ Cataplexy در زمینه EDS به‌شدت به نفع Narcolepsy type 1 است."
+    ],
+    "examTip": "Cataplexy با هیجان، به‌ویژه خنده، تحریک می‌شود و معمولاً آگاهی حفظ می‌شود.",
+    "examTrap": "هر حمله فراموشی را به Narcolepsy نسبت ندهید؛ EEG و ارزیابی تشنج در صورت شک بالینی لازم است.",
+    "source": "Kryger MH, Roth T, Dement WC, eds. Principles and Practice of Sleep Medicine. 7th ed."
+  },
+  {
+    "id": "SD-110",
+    "stem": "در کودک مبتلا به Sleep terror تیپیک، بدون آسیب به خود یا دیگران و بدون شواهد تشنج، مناسب‌ترین اقدام اولیه چیست؟",
+    "options": [
+      "بیدار کردن اجباری کودک در هر حمله",
+      "اطمینان‌بخشی به والدین، ایمن‌سازی محیط و اصلاح کم‌خوابی",
+      "شروع روتین Carbamazepine",
+      "درمان همگانی با Benzodiazepine"
+    ],
+    "correctIndex": 1,
+    "explanation": "در Sleep terror تیپیک کودکان، درمان اولیه شامل آموزش و اطمینان‌بخشی به خانواده، پیشگیری از آسیب، خواب کافی و اصلاح عوامل محرک مانند محرومیت از خواب است. درمان دارویی فقط در موارد شدید و منتخب مطرح می‌شود.",
+    "optionExplanations": [
+      "بیدار کردن اجباری معمولاً دشوار است و توصیه روتین محسوب نمی‌شود.",
+      "صحیح است؛ ایمنی و اصلاح محرک‌ها درمان اولیه هستند.",
+      "Carbamazepine درمان Sleep terror نیست.",
+      "Benzodiazepine برای همه کودکان لازم نیست و فقط در موارد خاص با نظر متخصص مطرح می‌شود."
+    ],
+    "examTip": "در NREM parasomnia کودکان، ابتدا ایمنی، خواب کافی و اطمینان‌بخشی.",
+    "examTrap": "Sleep terror تیپیک را با تشنج شبانه اشتباه نگیرید؛ در موارد آتیپیک بررسی بیشتر لازم است.",
+    "source": "Kryger MH, Roth T, Dement WC, eds. Principles and Practice of Sleep Medicine. 7th ed."
+  },
+  {
+    "id": "SD-111",
+    "stem": "بیمار مبتلا به Parkinson disease و RBD به clonazepam تحمل ندارد. در صورت وجود اختلال شناختی خفیف، کدام درمان دارویی را می‌توان بر اساس راهنمای AASM در نظر گرفت؟",
+    "options": [
+      "Transdermal rivastigmine",
+      "Amantadine",
+      "Pramipexole",
+      "Zolpidem"
+    ],
+    "correctIndex": 0,
+    "explanation": "راهنمای AASM استفاده از transdermal rivastigmine را برای RBD ثانویه به Parkinson disease در بزرگسالان به‌صورت توصیه مشروط مطرح می‌کند. این گزینه به‌ویژه در بیماران منتخب دارای اختلال شناختی خفیف قابل بررسی است. Amantadine، Pramipexole و Zolpidem درمان استاندارد RBD نیستند.",
+    "optionExplanations": [
+      "صحیح است؛ Rivastigmine transdermal در RBD همراه Parkinson disease و MCI گزینه‌ای مشروط است.",
+      "Amantadine درمان استاندارد RBD نیست.",
+      "Pramipexole ممکن است در برخی بیماران RBD بررسی شود، اما گزینه اصلی این سناریو نیست و توصیه AASM برای PD-associated RBD شامل rivastigmine است.",
+      "Zolpidem درمان توصیه‌شده RBD نیست و می‌تواند رفتارهای پیچیده خواب ایجاد کند."
+    ],
+    "examTip": "در RBD همراه Parkinson disease و MCI، Rivastigmine transdermal را به خاطر بسپارید.",
+    "examTrap": "Donepezil و Rivastigmine را از نظر شواهد و مسیر تجویز یکسان فرض نکنید.",
+    "source": "Howell M, et al. Management of REM sleep behavior disorder: AASM clinical practice guideline. J Clin Sleep Med. 2023;19:759-768."
+  },
+  {
+    "id": "SD-112",
+    "stem": "Restless legs syndrome با کدام وضعیت ارتباط شناخته‌شده دارد و ممکن است در ارزیابی آن آشکار شود؟",
+    "options": [
+      "Uremic polyneuropathy به‌عنوان تنها علت",
+      "Iron deficiency",
+      "Parkinson disease به‌عنوان پیامد اجتناب‌ناپذیر",
+      "Hyperthyroidism"
+    ],
+    "correctIndex": 1,
+    "explanation": "کمبود آهن از ارتباط‌های مهم و قابل اصلاح RLS است. Ferritin پایین می‌تواند حتی در نبود کم‌خونی وجود داشته باشد. RLS به معنی پیش‌درآمد قطعی Parkinson disease نیست و باید بیماری‌های همراه بر اساس شرح حال بررسی شوند.",
+    "optionExplanations": [
+      "Uremic neuropathy می‌تواند علائم مشابه ایجاد کند، اما تنها علت یا ارتباط اصلی RLS نیست.",
+      "صحیح است؛ Iron deficiency و کاهش ذخایر آهن از عوامل مهم RLS هستند.",
+      "RLS به‌طور اجتناب‌ناپذیر به Parkinson disease منتهی نمی‌شود.",
+      "Hyperthyroidism علت کلاسیک RLS نیست."
+    ],
+    "examTip": "در بیمار RLS، Iron studies شامل Ferritin و Transferrin saturation را درخواست کنید.",
+    "examTrap": "ارتباط آماری یا هم‌زمانی RLS با Parkinson disease به معنی رابطه پیش‌درآمدی قطعی نیست.",
+    "source": "Winkelman JW, et al. Treatment of restless legs syndrome and periodic limb movement disorder: AASM clinical practice guideline. J Clin Sleep Med. 2025;21:137-152."
+  },
+  {
+    "id": "SD-113",
+    "stem": "کدام ویژگی به افتراق Sleep paralysis از Cataplexy کمک می‌کند؟",
+    "options": [
+      "Sleep paralysis معمولاً هنگام شروع خواب یا بیدارشدن رخ می‌دهد؛ Cataplexy با هیجان در بیداری تحریک می‌شود.",
+      "هر دو فقط در مرحله N3 رخ می‌دهند.",
+      "Cataplexy همیشه با از دست رفتن هوشیاری همراه است.",
+      "Sleep paralysis فقط هنگام خنده رخ می‌دهد."
+    ],
+    "correctIndex": 0,
+    "explanation": "Sleep paralysis ناتوانی گذرای حرکت هنگام گذار خواب-بیداری است، در حالی که Cataplexy کاهش ناگهانی تون عضلانی در بیداری و اغلب در پاسخ به هیجان، به‌ویژه خنده، است؛ آگاهی معمولاً در Cataplexy حفظ می‌شود.",
+    "optionExplanations": [
+      "صحیح است؛ زمان وقوع و محرک بالینی به افتراق کمک می‌کنند.",
+      "هیچ‌یک از این دو پدیده اختصاصی N3 نیستند.",
+      "در Cataplexy آگاهی معمولاً حفظ می‌شود.",
+      "Sleep paralysis با گذار خواب-بیداری مرتبط است، نه صرفاً خنده."
+    ],
+    "examTip": "Sleep paralysis = sleep-wake transition; Cataplexy = emotion-triggered weakness during wakefulness.",
+    "examTrap": "هر دو می‌توانند در Narcolepsy رخ دهند، اما زمان و محرک آن‌ها متفاوت است.",
+    "source": "Kryger MH, Roth T, Dement WC, eds. Principles and Practice of Sleep Medicine. 7th ed."
+  },
+  {
+    "id": "SD-114",
+    "stem": "پس از آسیب شدید مغزی، به‌ویژه در صورت درگیری نواحی هیپوتالاموس و مسیرهای Hypocretin، کدام اختلال مرکزی خواب ممکن است ایجاد شود؟",
+    "options": [
+      "کاهش اختصاصی N1 و N2 به‌عنوان تنها پیامد",
+      "Narcolepsy-like hypersomnolence و گاهی Cataplexy",
+      "Sleep paralysis مقاوم در همه بیماران",
+      "افزایش حرکات ریتمیک اندام‌ها به‌عنوان پیامد اختصاصی"
+    ],
+    "correctIndex": 1,
+    "explanation": "آسیب تروماتیک مغز می‌تواند با Hypersomnia، اختلالات ریتم شبانه‌روزی و در برخی بیماران با Narcolepsy ثانویه همراه باشد. درگیری هیپوتالاموس یا مسیرهای Hypocretin می‌تواند در پاتوژنز نقش داشته باشد؛ با این حال این پیامد در همه بیماران رخ نمی‌دهد.",
+    "optionExplanations": [
+      "کاهش اختصاصی N1 و N2 پیامد تشخیصی مشخص و عمومی TBI نیست.",
+      "صحیح است؛ Narcolepsy ثانویه یا Hypersomnia مرکزی ممکن است پس از TBI شدید رخ دهد.",
+      "Sleep paralysis مقاوم پیامد معمول یا همگانی TBI نیست.",
+      "افزایش حرکات ریتمیک اندام‌ها پیامد اختصاصی آسیب شدید مغزی نیست."
+    ],
+    "examTip": "پس از TBI، خواب‌آلودگی روزانه را فقط به خستگی نسبت ندهید؛ اختلالات مرکزی خواب و ریتم شبانه‌روزی را ارزیابی کنید.",
+    "examTrap": "وجود خواب‌آلودگی پس از TBI به‌تنهایی تشخیص Narcolepsy را ثابت نمی‌کند.",
+    "source": "Kryger MH, Roth T, Dement WC, eds. Principles and Practice of Sleep Medicine. 7th ed."
+  },
+  {
+    "id": "SD-115",
+    "stem": "کدام عبارت درباره Sleep terror صحیح است؟",
+    "options": [
+      "این اختلال عمدتاً در بزرگسالان رخ می‌دهد.",
+      "این اختلال در REM رخ می‌دهد.",
+      "همراهی آن با Sleepwalking غیرممکن است.",
+      "همراهی با Sleepwalking ممکن است و هر دو از NREM disorders of arousal هستند."
+    ],
+    "correctIndex": 3,
+    "explanation": "Sleep terror و Sleepwalking هر دو از NREM disorders of arousal هستند و می‌توانند در یک فرد یا یک شب همراه شوند. این اختلالات معمولاً از N3 و در اوایل شب رخ می‌دهند و در کودکان شایع‌ترند.",
+    "optionExplanations": [
+      "Sleep terror در کودکان شایع‌تر از بزرگسالان است.",
+      "Sleep terror از N3 و NREM رخ می‌دهد، نه REM.",
+      "Sleepwalking می‌تواند هم‌زمان یا در همان بیمار دیده شود.",
+      "صحیح است؛ هر دو NREM disorders of arousal هستند و همراهی ممکن است."
+    ],
+    "examTip": "Sleep terror و Sleepwalking هر دو از N3 منشأ می‌گیرند و امکان همراهی دارند.",
+    "examTrap": "وجود Sleepwalking هم‌زمان با Sleep terror غیرممکن نیست.",
+    "source": "Kryger MH, Roth T, Dement WC, eds. Principles and Practice of Sleep Medicine. 7th ed."
+  },
+  {
+    "id": "SD-116",
+    "stem": "در برخی کودکان مبتلا به Primary nocturnal enuresis، در EEG یا PSG چه تغییری ممکن است پیش از دفع ادرار مشاهده شود؟",
+    "options": [
+      "Bursts of rhythmic Delta activity",
+      "دستجات اختصاصی موج کند غیرریتمیک پس از بیداری",
+      "الگوی شبه‌صرعی الزامی هنگام دفع ادرار",
+      "افزایش Beta rhythm بلافاصله پس از دفع"
+    ],
+    "correctIndex": 0,
+    "explanation": "در برخی مطالعات فیزیولوژیک شب‌ادراری، تغییرات فعالیت آهسته و افزایش Delta پیش از رویداد گزارش شده است؛ این یافته‌ها به‌تنهایی تشخیص صرع را مطرح نمی‌کنند و برای تشخیص معمول شب‌ادراری کاربرد روتین ندارند.",
+    "optionExplanations": [
+      "صحیح است؛ در برخی توصیف‌های PSG، bursts of rhythmic Delta پیش از رویداد گزارش شده است.",
+      "این عبارت یافته کلاسیک توصیف‌شده نیست.",
+      "شب‌ادراری معمولاً یک پدیده صرعی نیست و EEG شبه‌صرعی الزامی ندارد.",
+      "افزایش Beta پس از دفع یافته شاخص و ثابت‌شده‌ای نیست."
+    ],
+    "examTip": "شب‌ادراری ساده را با صرع شبانه اشتباه نگیرید؛ EEG روتین در کودک سالم اندیکاسیون ندارد.",
+    "examTrap": "یک یافته EEG توصیفی و غیراختصاصی، به‌تنهایی بیماری صرعی را ثابت نمی‌کند.",
+    "source": "Kryger MH, Roth T, Dement WC, eds. Principles and Practice of Sleep Medicine. 7th ed."
+  },
+  {
+    "id": "SD-117",
+    "stem": "خانم ۴۳ ساله با احساس ناخوشایند و نیاز به حرکت دادن پاها هنگام استراحت مراجعه کرده است. از میان داروهای مصرفی، کدام دارو به‌عنوان عامل تشدیدکننده RLS محتمل‌تر است؟",
+    "options": [
+      "Zolpidem",
+      "Propranolol",
+      "Gabapentin",
+      "Cyproheptadine"
+    ],
+    "correctIndex": 3,
+    "explanation": "Cyproheptadine یک آنتی‌هیستامین با اثر آنتی‌سروتونرژیک است و داروهای آنتی‌هیستامینی می‌توانند RLS را تشدید کنند. Gabapentin از درمان‌های توصیه‌شده RLS است. Propranolol ممکن است در برخی بیماران خواب یا علائم را تحت تأثیر قرار دهد، اما Cyproheptadine عامل واضح‌تر این گزینه‌هاست.",
+    "optionExplanations": [
+      "Zolpidem درمان RLS نیست، اما عامل کلاسیک تشدیدکننده آن در این گزینه‌ها محسوب نمی‌شود.",
+      "Propranolol در برخی گزارش‌ها با علائم خواب ارتباط دارد، اما اثر آن به اندازه آنتی‌هیستامین‌ها روشن نیست.",
+      "Gabapentin از درمان‌های توصیه‌شده RLS است.",
+      "صحیح است؛ Cyproheptadine به‌دلیل اثر آنتی‌هیستامینی می‌تواند علائم RLS را تشدید کند."
+    ],
+    "examTip": "در مرور داروهای بیمار RLS، آنتی‌هیستامین‌های نسل اول را فراموش نکنید.",
+    "examTrap": "داروهای خواب‌آور الزاماً RLS را درمان نمی‌کنند؛ بعضی آنتی‌هیستامین‌ها علائم را بدتر می‌کنند.",
+    "source": "Winkelman JW, et al. Treatment of restless legs syndrome and periodic limb movement disorder: AASM clinical practice guideline. J Clin Sleep Med. 2025;21:137-152."
+  },
+  {
+    "id": "SD-118",
+    "stem": "در EEG فرد بیدار و آرام با چشم‌های بسته، کدام ریتم غالب در نواحی پس‌سری دیده می‌شود و با باز کردن چشم‌ها تضعیف می‌گردد؟",
+    "options": [
+      "Beta rhythm",
+      "Alpha rhythm",
+      "Theta rhythm",
+      "Delta rhythm"
+    ],
+    "correctIndex": 1,
+    "explanation": "Alpha rhythm با فرکانس حدود 8 تا 13 Hz در بیداری آرام و چشم بسته، به‌ویژه در نواحی پس‌سری، دیده می‌شود و با باز کردن چشم یا افزایش توجه کاهش می‌یابد (alpha blocking).",
+    "optionExplanations": [
+      "Beta معمولاً با بیداری فعال و توجه مرتبط است.",
+      "صحیح است؛ Alpha rhythm شاخص بیداری آرام با چشم بسته است.",
+      "Theta در خواب‌آلودگی و N1 و نیز در برخی شرایط کودکان دیده می‌شود.",
+      "Delta با خواب عمیق N3 ارتباط دارد."
+    ],
+    "examTip": "Alpha = relaxed wakefulness, eyes closed; eye opening موجب alpha blocking می‌شود.",
+    "examTrap": "Alpha را با خواب N1 اشتباه نکنید.",
+    "source": "Kryger MH, Roth T, Dement WC, eds. Principles and Practice of Sleep Medicine. 7th ed."
+  },
+  {
+    "id": "SD-119",
+    "stem": "کدام الگوی EEG در بیداری فعال، توجه و فعالیت ذهنی با چشم باز برجسته‌تر است؟",
+    "options": [
+      "Delta",
+      "Theta",
+      "Beta",
+      "Sleep spindle"
+    ],
+    "correctIndex": 2,
+    "explanation": "Beta activity معمولاً فرکانس بالاتر و دامنه پایین‌تری دارد و در بیداری فعال، توجه و پردازش شناختی برجسته‌تر است.",
+    "optionExplanations": [
+      "Delta نشانگر خواب عمیق N3 است.",
+      "Theta در خواب‌آلودگی و N1 شایع‌تر است.",
+      "صحیح است؛ Beta با بیداری فعال و توجه ارتباط دارد.",
+      "Sleep spindle شاخص مرحله N2 است."
+    ],
+    "examTip": "Beta = alert wakefulness; Alpha = relaxed wakefulness.",
+    "examTrap": "Sleep spindle یک الگوی گذرای N2 است، نه ریتم بیداری.",
+    "source": "Kryger MH, Roth T, Dement WC, eds. Principles and Practice of Sleep Medicine. 7th ed."
+  },
+  {
+    "id": "SD-120",
+    "stem": "کدام الگوی EEG بیشتر با مرحله N1 خواب ارتباط دارد؟",
+    "options": [
+      "Theta activity با کاهش Alpha",
+      "Delta activity غالب",
+      "Sleep spindle و K-complex",
+      "Sawtooth waves همراه آتونی"
+    ],
+    "correctIndex": 0,
+    "explanation": "N1 مرحله گذار از بیداری به خواب است و با کاهش Alpha و افزایش فعالیت Theta مشخص می‌شود. حرکات آهسته چشم نیز ممکن است دیده شوند.",
+    "optionExplanations": [
+      "صحیح است؛ N1 با Theta و کاهش Alpha مشخص می‌شود.",
+      "Delta غالب ویژگی N3 است.",
+      "Sleep spindle و K-complex معیارهای N2 هستند.",
+      "Sawtooth waves و آتونی عضلانی در REM دیده می‌شوند."
+    ],
+    "examTip": "N1 = transition stage، کاهش Alpha و افزایش Theta.",
+    "examTrap": "N1 را با N2 که دارای Sleep spindle و K-complex است اشتباه نکنید.",
+    "source": "Kryger MH, Roth T, Dement WC, eds. Principles and Practice of Sleep Medicine. 7th ed."
+  },
+  {
+    "id": "SD-121",
+    "stem": "وجود Sleep spindle و K-complex در EEG برای تعیین کدام مرحله خواب اهمیت تشخیصی دارد؟",
+    "options": [
+      "N1",
+      "N2",
+      "N3",
+      "REM"
+    ],
+    "correctIndex": 1,
+    "explanation": "Sleep spindleها (معمولاً 11 تا 16 Hz) و K-complexها از شاخص‌های اصلی تشخیص N2 هستند. این امواج در EEG استاندارد خواب اهمیت زیادی در مرحله‌بندی دارند.",
+    "optionExplanations": [
+      "N1 با کاهش Alpha و افزایش Theta مشخص می‌شود.",
+      "صحیح است؛ Sleep spindle و K-complex شاخص‌های N2 هستند.",
+      "N3 با امواج آهسته Delta غالب تعریف می‌شود.",
+      "REM با EEG کم‌دامنه و مختلط، حرکات سریع چشم و آتونی مشخص می‌شود."
+    ],
+    "examTip": "N2 = Sleep spindles + K-complexes.",
+    "examTrap": "وجود K-complex به‌تنهایی به معنی N3 نیست.",
+    "source": "Kryger MH, Roth T, Dement WC, eds. Principles and Practice of Sleep Medicine. 7th ed."
+  },
+  {
+    "id": "SD-122",
+    "stem": "برای تعریف مرحله N3 در معیارهای مرحله‌بندی خواب، کدام یافته EEG اهمیت دارد؟",
+    "options": [
+      "وجود حداقل ۲۰٪ امواج 0.5–2 Hz با دامنه بالا در یک اپوک",
+      "وجود Sleep spindle در تمام اپوک",
+      "حرکات سریع چشم همراه آتونی",
+      "Alpha rhythm غالب"
+    ],
+    "correctIndex": 0,
+    "explanation": "N3 با امواج آهسته Delta با فرکانس حدود 0.5 تا 2 Hz و دامنه بالا مشخص می‌شود؛ در معیارهای استاندارد، سهم مشخصی از اپوک باید با امواج آهسته واجد معیار پوشیده شده باشد.",
+    "optionExplanations": [
+      "صحیح است؛ معیار مرحله N3 بر اساس درصدی از امواج آهسته با دامنه بالا تعریف می‌شود.",
+      "Sleep spindle شاخص N2 است.",
+      "حرکات سریع چشم و آتونی مشخصه REM هستند.",
+      "Alpha rhythm با بیداری آرام مرتبط است."
+    ],
+    "examTip": "N3 = slow-wave sleep؛ Delta با دامنه بالا.",
+    "examTrap": "N3 در طبقه‌بندی جدید جایگزین مراحل قدیمی 3 و 4 شده است.",
+    "source": "Kryger MH, Roth T, Dement WC, eds. Principles and Practice of Sleep Medicine. 7th ed."
+  },
+  {
+    "id": "SD-123",
+    "stem": "کدام ترکیب یافته‌ها بیشترین تطابق را با REM sleep دارد؟",
+    "options": [
+      "Delta غالب، تون عضلانی بالا و نبود حرکات چشم",
+      "Sleep spindle، K-complex و تون عضلانی طبیعی",
+      "EEG کم‌دامنه و مختلط، حرکات سریع چشم و آتونی عضلات اسکلتی",
+      "Alpha پایدار و حرکات آهسته چشم"
+    ],
+    "correctIndex": 2,
+    "explanation": "REM با EEG کم‌دامنه و فرکانس مختلط، حرکات سریع چشم و آتونی عضلات اسکلتی مشخص می‌شود. دیافراگم فعال می‌ماند و ممکن است تغییرات خودکار و رؤیاهای زنده رخ دهد.",
+    "optionExplanations": [
+      "Delta غالب و تون عضلانی بالا با N3 سازگارتر است.",
+      "Sleep spindle و K-complex مشخصه N2 هستند.",
+      "صحیح است؛ این سه‌گانه ویژگی‌های اصلی REM هستند.",
+      "Alpha پایدار و حرکات آهسته چشم بیشتر با بیداری آرام یا گذار به خواب ارتباط دارند."
+    ],
+    "examTip": "REM = rapid eye movements + EEG mixed frequency + skeletal muscle atonia.",
+    "examTrap": "آتونی REM به معنی فلج دیافراگم نیست؛ تنفس خودکار ادامه دارد.",
+    "source": "Kryger MH, Roth T, Dement WC, eds. Principles and Practice of Sleep Medicine. 7th ed."
+  },
+  {
+    "id": "SD-124",
+    "stem": "در یک بزرگسال سالم، کدام مرحله خواب بیشترین درصد کل زمان خواب شبانه را تشکیل می‌دهد؟",
+    "options": [
+      "N1",
+      "N2",
+      "N3",
+      "REM"
+    ],
+    "correctIndex": 1,
+    "explanation": "N2 معمولاً حدود 45 تا 55 درصد کل خواب بزرگسالان را تشکیل می‌دهد و بیشترین سهم معماری خواب را دارد. سهم N3 و REM با سن و عوامل دیگر تغییر می‌کند.",
+    "optionExplanations": [
+      "N1 معمولاً کمترین سهم خواب را دارد.",
+      "صحیح است؛ N2 بیشترین سهم خواب بزرگسال را تشکیل می‌دهد.",
+      "N3 در بزرگسال سالم سهم کمتری دارد و با افزایش سن کاهش می‌یابد.",
+      "REM معمولاً حدود 20 تا 25 درصد خواب شبانه است."
+    ],
+    "examTip": "N2 is the largest sleep stage in adults.",
+    "examTrap": "درصد مراحل خواب با سن، داروها و بیماری‌ها تغییر می‌کند.",
+    "source": "Kryger MH, Roth T, Dement WC, eds. Principles and Practice of Sleep Medicine. 7th ed."
+  },
+  {
+    "id": "SD-125",
+    "stem": "در فرد بالغ سالم، کدام الگو درباره توزیع N3 و REM در طول شب صحیح‌تر است؟",
+    "options": [
+      "N3 در نیمه اول شب بیشتر و REM در نیمه دوم طولانی‌تر است.",
+      "REM فقط در چرخه اول شب رخ می‌دهد.",
+      "N3 فقط در نیمه دوم شب رخ می‌دهد.",
+      "مدت هر چرخه خواب در تمام شب دقیقاً ثابت است."
+    ],
+    "correctIndex": 0,
+    "explanation": "در ابتدای شب سهم N3 بیشتر است و با پیشرفت شب کاهش می‌یابد. دوره‌های REM در چرخه‌های بعدی طولانی‌تر می‌شوند و در نیمه دوم شب سهم بیشتری دارند.",
+    "optionExplanations": [
+      "صحیح است؛ N3 در اوایل شب و REM در نیمه دوم شب غالب‌تر است.",
+      "REM در چندین چرخه شبانه رخ می‌دهد.",
+      "N3 بیشتر در نیمه اول شب دیده می‌شود.",
+      "چرخه‌های خواب معمولاً حدود 90 تا 110 دقیقه‌اند، اما مدت آن‌ها دقیقاً ثابت نیست."
+    ],
+    "examTip": "Early night = more N3; late night = longer REM periods.",
+    "examTrap": "REM را فقط به ساعات نزدیک صبح محدود نکنید؛ در طول شب چندین بار رخ می‌دهد.",
+    "source": "Kryger MH, Roth T, Dement WC, eds. Principles and Practice of Sleep Medicine. 7th ed."
+  },
+  {
+    "id": "SD-126",
+    "stem": "در یک بزرگسال سالم، یک چرخه کامل خواب معمولاً چه مدت طول می‌کشد؟",
+    "options": [
+      "۲۰ تا ۳۰ دقیقه",
+      "۴۵ تا ۶۰ دقیقه",
+      "حدود ۹۰ تا ۱۱۰ دقیقه",
+      "۳ تا ۴ ساعت"
+    ],
+    "correctIndex": 2,
+    "explanation": "چرخه‌های NREM و REM در بزرگسالان معمولاً حدود 90 تا 110 دقیقه طول می‌کشند و در طول شب چندین بار تکرار می‌شوند؛ مدت چرخه‌ها می‌تواند متغیر باشد.",
+    "optionExplanations": [
+      "این مدت برای یک چرخه کامل بسیار کوتاه است.",
+      "این مدت معمولاً کمتر از یک چرخه کامل است.",
+      "صحیح است؛ چرخه خواب بزرگسال حدود 90 تا 110 دقیقه است.",
+      "این مدت بیش از یک چرخه معمول خواب است."
+    ],
+    "examTip": "یک شب معمولاً شامل حدود 4 تا 6 چرخه NREM-REM است.",
+    "examTrap": "چرخه خواب را عدد ثابت و غیرقابل تغییر تلقی نکنید.",
+    "source": "Kryger MH, Roth T, Dement WC, eds. Principles and Practice of Sleep Medicine. 7th ed."
+  },
+  {
+    "id": "SD-127",
+    "stem": "کدام هسته هیپوتالاموس با ترشح GABA و Galanin، نقش مهمی در آغاز و حفظ خواب دارد؟",
+    "options": [
+      "Tuberomammillary nucleus",
+      "Ventrolateral preoptic nucleus (VLPO)",
+      "Locus coeruleus",
+      "Dorsal raphe nucleus"
+    ],
+    "correctIndex": 1,
+    "explanation": "نورون‌های خواب‌زای VLPO در هیپوتالاموس قدامی با ترشح GABA و Galanin مراکز بیداری‌زا مانند TMN، Locus coeruleus و Raphe nuclei را مهار می‌کنند.",
+    "optionExplanations": [
+      "TMN منبع نورون‌های هیستامینرژیک بیداری‌زا است.",
+      "صحیح است؛ VLPO با مهار مراکز بیداری به شروع خواب کمک می‌کند.",
+      "Locus coeruleus نورون‌های نورآدرنرژیک بیداری‌زا دارد.",
+      "Dorsal raphe دارای نورون‌های سروتونرژیک مرتبط با بیداری است."
+    ],
+    "examTip": "VLPO = sleep-promoting; TMN/LC/Raphe = wake-promoting nuclei.",
+    "examTrap": "Tuberomammillary nucleus و VLPO عملکردهای متضاد در تنظیم خواب-بیداری دارند.",
+    "source": "Kryger MH, Roth T, Dement WC, eds. Principles and Practice of Sleep Medicine. 7th ed."
+  },
+  {
+    "id": "SD-128",
+    "stem": "نورون‌های تولیدکننده Orexin/Hypocretin عمدتاً در کدام ناحیه قرار دارند؟",
+    "options": [
+      "Lateral hypothalamus",
+      "Suprachiasmatic nucleus",
+      "Ventrolateral preoptic nucleus",
+      "Medial geniculate body"
+    ],
+    "correctIndex": 0,
+    "explanation": "نورون‌های Orexin/Hypocretin در Lateral hypothalamus قرار دارند و با تحریک چندین سامانه بیداری‌زا، پایداری بیداری را حفظ می‌کنند. از دست رفتن این نورون‌ها با Narcolepsy type 1 ارتباط دارد.",
+    "optionExplanations": [
+      "صحیح است؛ Orexin neurons در Lateral hypothalamus قرار دارند.",
+      "Suprachiasmatic nucleus ساعت زیستی اصلی بدن است.",
+      "VLPO یک ناحیه خواب‌زا است.",
+      "Medial geniculate body بخشی از مسیر شنوایی است."
+    ],
+    "examTip": "Orexin = lateral hypothalamus = stabilization of wakefulness.",
+    "examTrap": "Orexin را با Melatonin یا SCN اشتباه نکنید.",
+    "source": "Kryger MH, Roth T, Dement WC, eds. Principles and Practice of Sleep Medicine. 7th ed."
+  },
+  {
+    "id": "SD-129",
+    "stem": "مرکز اصلی تنظیم ریتم شبانه‌روزی (Circadian pacemaker) در مغز کدام است؟",
+    "options": [
+      "Arcuate nucleus",
+      "Suprachiasmatic nucleus",
+      "Mammillary body",
+      "Subthalamic nucleus"
+    ],
+    "correctIndex": 1,
+    "explanation": "Suprachiasmatic nucleus (SCN) در هیپوتالاموس قدامی ساعت زیستی اصلی است. نور از طریق Retinohypothalamic tract به SCN می‌رسد و زمان‌بندی ریتم‌های شبانه‌روزی را با چرخه روشنایی-تاریکی هماهنگ می‌کند.",
+    "optionExplanations": [
+      "Arcuate nucleus در تنظیم اشتها و عملکردهای نورواندوکرین نقش دارد.",
+      "صحیح است؛ SCN ساعت شبانه‌روزی اصلی است.",
+      "Mammillary body در مدارهای حافظه نقش دارد.",
+      "Subthalamic nucleus در مدارهای حرکتی نقش دارد."
+    ],
+    "examTip": "SCN = master circadian clock؛ ورودی اصلی آن نور شبکیه است.",
+    "examTrap": "SCN را با Pineal gland که Melatonin ترشح می‌کند اشتباه نکنید.",
+    "source": "Kryger MH, Roth T, Dement WC, eds. Principles and Practice of Sleep Medicine. 7th ed."
+  },
+  {
+    "id": "SD-130",
+    "stem": "ترشح Melatonin از Pineal gland در فرد سالم معمولاً تحت چه شرایطی افزایش می‌یابد؟",
+    "options": [
+      "نور شدید صبحگاهی",
+      "تاریکی و کاهش تحریک نوری شبکیه",
+      "افزایش دمای مرکزی بدن در ظهر",
+      "فعال شدن نورون‌های هیستامینرژیک TMN"
+    ],
+    "correctIndex": 1,
+    "explanation": "ترشح Melatonin در تاریکی افزایش می‌یابد و از طریق مسیر شبکیه- SCN- مسیر سمپاتیک به Pineal gland تنظیم می‌شود. نور شبانه، به‌ویژه نور آبی، ترشح آن را مهار می‌کند.",
+    "optionExplanations": [
+      "نور صبحگاهی معمولاً Melatonin را سرکوب می‌کند.",
+      "صحیح است؛ تاریکی محرک افزایش ترشح Melatonin است.",
+      "افزایش دمای ظهر محرک اصلی ترشح Melatonin نیست.",
+      "TMN سامانه هیستامینرژیک بیداری‌زا است و محرک مستقیم ترشح Melatonin نیست."
+    ],
+    "examTip": "Melatonin rises in darkness and signals biological night.",
+    "examTrap": "Melatonin یک خواب‌آور عمومی نیست؛ نقش اصلی آن تنظیم زمان‌بندی Circadian است.",
+    "source": "Kryger MH, Roth T, Dement WC, eds. Principles and Practice of Sleep Medicine. 7th ed."
+  },
+  {
+    "id": "SD-131",
+    "stem": "کدام عامل بیشتر با فرایند هموستاتیک خواب (Process S) ارتباط دارد؟",
+    "options": [
+      "تجمع Adenosine در زمان بیداری طولانی",
+      "ترشح Cortisol فقط در نیمه شب",
+      "افزایش Orexin هنگام خواب عمیق",
+      "فعال شدن SCN مستقل از نور"
+    ],
+    "correctIndex": 0,
+    "explanation": "Process S یا فشار هموستاتیک خواب با مدت بیداری افزایش می‌یابد و Adenosine یکی از مولکول‌های دخیل در آن است. خواب این فشار را کاهش می‌دهد؛ کافئین با مهار گیرنده‌های Adenosine اثر بیدارکننده دارد.",
+    "optionExplanations": [
+      "صحیح است؛ تجمع Adenosine در بیداری طولانی به افزایش فشار خواب کمک می‌کند.",
+      "Cortisol ریتم شبانه‌روزی دارد و عامل اصلی Process S نیست.",
+      "Orexin در بیداری فعال است و در خواب کاهش می‌یابد.",
+      "SCN مولفه Circadian یا Process C را تنظیم می‌کند، نه Process S."
+    ],
+    "examTip": "Process S = homeostatic sleep pressure; Process C = circadian timing.",
+    "examTrap": "Adenosine و Melatonin را یکی ندانید؛ اولی با فشار خواب و دومی با زمان‌بندی زیستی مرتبط است.",
+    "source": "Kryger MH, Roth T, Dement WC, eds. Principles and Practice of Sleep Medicine. 7th ed."
+  },
+  {
+    "id": "SD-132",
+    "stem": "در Polysomnography استاندارد، کدام مجموعه کانال‌ها برای مرحله‌بندی خواب و بررسی اختلالات تنفسی ضروری‌تر است؟",
+    "options": [
+      "EEG، EOG، Chin EMG، جریان هوا، تلاش تنفسی و Oximetry",
+      "فقط ECG و Pulse oximetry",
+      "فقط EEG و Nerve conduction study",
+      "فقط Video و سطح هوشیاری"
+    ],
+    "correctIndex": 0,
+    "explanation": "PSG استاندارد چندکاناله شامل EEG برای مرحله‌بندی، EOG برای حرکات چشم، EMG چانه برای تون عضلانی، جریان هوا، تلاش تنفسی قفسه سینه و شکم، Oximetry و ECG است. در صورت شک به RBD، EMG اندام‌ها و Video نیز اهمیت دارند.",
+    "optionExplanations": [
+      "صحیح است؛ این مجموعه هسته اصلی PSG تشخیصی است.",
+      "ECG و Oximetry به‌تنهایی برای مرحله‌بندی خواب و تشخیص همه اختلالات کافی نیستند.",
+      "Nerve conduction study جزو کانال‌های استاندارد PSG نیست.",
+      "Video به‌تنهایی برای مرحله‌بندی و تشخیص اختلالات تنفسی کافی نیست."
+    ],
+    "examTip": "PSG = EEG + EOG + EMG + airflow + respiratory effort + oximetry + ECG.",
+    "examTrap": "Home sleep apnea testing معمولاً همه کانال‌های PSG و امکان مرحله‌بندی خواب را ندارد.",
+    "source": "Kryger MH, Roth T, Dement WC, eds. Principles and Practice of Sleep Medicine. 7th ed."
+  },
+  {
+    "id": "SD-133",
+    "stem": "شاخص Apnea-Hypopnea Index (AHI) در ارزیابی OSA چه چیزی را نشان می‌دهد؟",
+    "options": [
+      "تعداد بیداری‌های EEG در ساعت خواب",
+      "تعداد Apnea و Hypopnea در هر ساعت خواب",
+      "درصد زمان خواب در REM",
+      "میانگین اشباع اکسیژن خون در طول شب"
+    ],
+    "correctIndex": 1,
+    "explanation": "AHI تعداد رویدادهای Apnea و Hypopnea را به ازای هر ساعت خواب محاسبه می‌کند و برای طبقه‌بندی شدت OSA به‌کار می‌رود. در بزرگسالان معمولاً 5–14.9 خفیف، 15–29.9 متوسط و ≥30 شدید تلقی می‌شود، با توجه به زمینه بالینی و معیارهای مورد استفاده.",
+    "optionExplanations": [
+      "Arousal index شاخص بیداری‌های EEG است و با AHI متفاوت است.",
+      "صحیح است؛ AHI تعداد رویدادهای تنفسی در هر ساعت خواب است.",
+      "درصد REM با AHI سنجیده نمی‌شود.",
+      "میانگین SpO2 شاخص جداگانه‌ای است."
+    ],
+    "examTip": "AHI = (Apneas + Hypopneas) / hour of sleep.",
+    "examTrap": "AHI را با ODI یا Arousal index اشتباه نگیرید.",
+    "source": "Kryger MH, Roth T, Dement WC, eds. Principles and Practice of Sleep Medicine. 7th ed."
+  },
+  {
+    "id": "SD-134",
+    "stem": "در مردی با خرخر بلند، وقفه تنفسی مشاهده‌شده و خواب‌آلودگی روزانه، کدام مکانیسم بیشترین نقش را در Obstructive sleep apnea دارد؟",
+    "options": [
+      "کاهش تلاش تنفسی ناشی از اختلال مرکزی",
+      "انسداد مکرر راه هوایی فوقانی با وجود تلاش تنفسی",
+      "ضعف اولیه عضلات دیافراگم",
+      "کاهش تولید Surfactant"
+    ],
+    "correctIndex": 1,
+    "explanation": "در OSA، راه هوایی فوقانی به‌طور مکرر در خواب دچار انسداد نسبی یا کامل می‌شود، در حالی که تلاش تنفسی ادامه دارد. این امر باعث افت اکسیژن، افزایش CO2 و بیداری‌های مکرر می‌شود.",
+    "optionExplanations": [
+      "کاهش یا فقدان تلاش تنفسی مشخصه Central sleep apnea است.",
+      "صحیح است؛ انسداد راه هوایی فوقانی با حفظ تلاش تنفسی ویژگی OSA است.",
+      "ضعف دیافراگم علت معمول OSA نیست.",
+      "Surfactant در پاتوفیزیولوژی OSA نقشی ندارد."
+    ],
+    "examTip": "OSA = airflow cessation/reduction with persistent respiratory effort.",
+    "examTrap": "در CSA تلاش تنفسی کاهش می‌یابد یا غایب است؛ این تفاوت کلیدی است.",
+    "source": "Kryger MH, Roth T, Dement WC, eds. Principles and Practice of Sleep Medicine. 7th ed."
+  },
+  {
+    "id": "SD-135",
+    "stem": "برای تشخیص OSA در بیماری با احتمال بالینی بالا و بیماری‌های همراه پیچیده قلبی‌ریوی، کدام روش ارزیابی ارجح است؟",
+    "options": [
+      "صرفاً پرسشنامه Epworth",
+      "Polysomnography در آزمایشگاه خواب",
+      "Pulse oximetry خانگی به‌تنهایی",
+      "EEG روتین بیداری"
+    ],
+    "correctIndex": 1,
+    "explanation": "Polysomnography آزمایشگاهی روش استاندارد تشخیصی است و در بیماران با بیماری قلبی‌ریوی مهم، احتمال Hypoventilation، مصرف مزمن opioid، سکته یا بی‌خوابی شدید بر Home sleep apnea testing ترجیح دارد.",
+    "optionExplanations": [
+      "Epworth Sleepiness Scale شدت خواب‌آلودگی را می‌سنجد و تشخیص قطعی OSA نمی‌دهد.",
+      "صحیح است؛ PSG برای بیماران پیچیده و comorbid ارجح است.",
+      "Oximetry به‌تنهایی OSA را با حساسیت و اختصاصیت کافی تشخیص نمی‌دهد.",
+      "EEG بیداری برای تشخیص OSA کاربرد ندارد."
+    ],
+    "examTip": "در بیماران پیچیده، PSG آزمایشگاهی بر HSAT ارجح است.",
+    "examTrap": "HSAT برای همه بیماران و همه شرایط جایگزین PSG نیست.",
+    "source": "Kryger MH, Roth T, Dement WC, eds. Principles and Practice of Sleep Medicine. 7th ed."
+  },
+  {
+    "id": "SD-136",
+    "stem": "در Central sleep apnea، هنگام وقفه جریان هوا کدام یافته از OSA متمایزکننده است؟",
+    "options": [
+      "تلاش تنفسی قفسه سینه و شکم ادامه دارد.",
+      "تلاش تنفسی کاهش یافته یا وجود ندارد.",
+      "خرخر شدید الزامی است.",
+      "انسداد آناتومیک حلق در تمام موارد وجود دارد."
+    ],
+    "correctIndex": 1,
+    "explanation": "در Central sleep apnea، وقفه جریان هوا به‌علت کاهش یا فقدان drive تنفسی مرکزی رخ می‌دهد و تلاش تنفسی نیز کاهش می‌یابد یا غایب است. در OSA، تلاش تنفسی در برابر راه هوایی مسدودشده ادامه دارد.",
+    "optionExplanations": [
+      "ادامه تلاش تنفسی در غیاب جریان هوا به نفع OSA است.",
+      "صحیح است؛ فقدان تلاش تنفسی ویژگی CSA است.",
+      "خرخر شدید برای CSA الزامی نیست.",
+      "انسداد آناتومیک حلق ویژگی OSA است، نه CSA."
+    ],
+    "examTip": "Central = absent effort; Obstructive = persistent effort against obstruction.",
+    "examTrap": "وجود وقفه تنفسی به‌تنهایی نوع مرکزی یا انسدادی را مشخص نمی‌کند.",
+    "source": "Kryger MH, Roth T, Dement WC, eds. Principles and Practice of Sleep Medicine. 7th ed."
+  },
+  {
+    "id": "SD-137",
+    "stem": "بیمار چاق با BMI بالا، خواب‌آلودگی روزانه، سردرد صبحگاهی و PaCO2 بیداری 48 mmHg دارد. در صورت排除 علل دیگر، کدام تشخیص مطرح است؟",
+    "options": [
+      "Obesity hypoventilation syndrome",
+      "Narcolepsy type 1",
+      "Isolated RLS",
+      "REM sleep behavior disorder"
+    ],
+    "correctIndex": 0,
+    "explanation": "Obesity hypoventilation syndrome با چاقی (معمولاً BMI ≥30 kg/m²)، هیپرکاپنی بیداری (PaCO2 ≥45 mmHg) و اختلال تنفسی خواب، پس از排除 علل دیگر Hypoventilation تعریف می‌شود. OSA در بسیاری از این بیماران همراه است.",
+    "optionExplanations": [
+      "صحیح است؛ چاقی همراه با هیپرکاپنی بیداری به نفع OHS است.",
+      "Narcolepsy با Cataplexy و EDS مشخص می‌شود و هیپرکاپنی را توضیح نمی‌دهد.",
+      "RLS علت هیپرکاپنی بیداری نیست.",
+      "RBD با اجرای رؤیا و REM sleep without atonia مشخص می‌شود."
+    ],
+    "examTip": "OHS = obesity + awake PaCO2 ≥45 mmHg after exclusion of other causes.",
+    "examTrap": "OSA شدید به‌تنهایی معادل Obesity hypoventilation syndrome نیست.",
+    "source": "Kryger MH, Roth T, Dement WC, eds. Principles and Practice of Sleep Medicine. 7th ed."
+  },
+  {
+    "id": "SD-138",
+    "stem": "در ارزیابی Narcolepsy با Multiple Sleep Latency Test (MSLT)، کدام نتیجه از معیارهای تشخیصی حمایت می‌کند؟",
+    "options": [
+      "میانگین Sleep latency بیش از ۲۰ دقیقه",
+      "میانگین Sleep latency ≤8 دقیقه و حداقل دو SOREMP",
+      "فقط یک دوره REM در کل PSG شبانه",
+      "AHI بیش از ۳۰ در PSG"
+    ],
+    "correctIndex": 1,
+    "explanation": "در زمینه بالینی مناسب، میانگین Sleep latency ≤8 دقیقه و حداقل دو Sleep-onset REM periods در MSLT از معیارهای Narcolepsy حمایت می‌کند. یک SOREMP در PSG شبانه می‌تواند در شمارش معیارهای SOREMP لحاظ شود، طبق قواعد تشخیصی.",
+    "optionExplanations": [
+      "Sleep latency طولانی علیه Hypersomnolence مرکزی است.",
+      "صحیح است؛ این ترکیب یافته MSLT از معیارهای Narcolepsy است.",
+      "یک REM معمولی در PSG شبانه به‌تنهایی معیار نیست.",
+      "AHI بالا به نفع OSA است و می‌تواند خواب‌آلودگی را توضیح دهد."
+    ],
+    "examTip": "MSLT را پس از PSG شبانه کافی و با کنترل کم‌خوابی و اختلالات ریتم شبانه‌روزی انجام دهید.",
+    "examTrap": "کم‌خوابی مزمن و داروهای مؤثر بر REM می‌توانند MSLT را مخدوش کنند.",
+    "source": "Kryger MH, Roth T, Dement WC, eds. Principles and Practice of Sleep Medicine. 7th ed."
+  },
+  {
+    "id": "SD-139",
+    "stem": "پیش از انجام MSLT برای بررسی Narcolepsy، کدام اقدام برای کاهش نتایج کاذب اهمیت دارد؟",
+    "options": [
+      "محروم کردن بیمار از خواب در شب قبل",
+      "ثبت خواب کافی و پایدار با Sleep diary و در صورت امکان Actigraphy پیش از تست",
+      "قطع ناگهانی تمام داروها در روز تست",
+      "انجام MSLT بدون PSG شبانه قبلی"
+    ],
+    "correctIndex": 1,
+    "explanation": "برای تفسیر معتبر MSLT باید خواب کافی و برنامه خواب پایدار در روزهای پیش از تست مستند شود؛ معمولاً Sleep diary و در صورت امکان Actigraphy استفاده می‌شود. PSG شب قبل برای رد کم‌خوابی و اختلالات دیگر لازم است و قطع داروهای مؤثر بر REM باید برنامه‌ریزی‌شده و ایمن باشد.",
+    "optionExplanations": [
+      "محرومیت از خواب می‌تواند Sleep latency را کوتاه و SOREMP ایجاد کند و نتیجه کاذب بدهد.",
+      "صحیح است؛ مستندسازی خواب کافی و پایدار ضروری است.",
+      "قطع ناگهانی داروها ممکن است خطرناک باشد و rebound REM ایجاد کند.",
+      "MSLT باید پس از PSG شبانه مناسب انجام شود."
+    ],
+    "examTip": "قبل از MSLT: خواب کافی، زمان‌بندی پایدار، مرور داروها و PSG شب قبل.",
+    "examTrap": "قطع ناگهانی داروهای ضدافسردگی می‌تواند REM rebound و MSLT کاذب ایجاد کند.",
+    "source": "Kryger MH, Roth T, Dement WC, eds. Principles and Practice of Sleep Medicine. 7th ed."
+  },
+  {
+    "id": "SD-140",
+    "stem": "Maintenance of Wakefulness Test (MWT) عمدتاً برای ارزیابی کدام مورد به‌کار می‌رود؟",
+    "options": [
+      "توانایی فرد برای بیدار ماندن در شرایط کم‌تحریک",
+      "تعداد Apnea در خواب",
+      "تشخیص قطعی RBD",
+      "اندازه‌گیری سطح CSF Hypocretin"
+    ],
+    "correctIndex": 0,
+    "explanation": "MWT توانایی فرد برای حفظ بیداری در شرایط استاندارد و کم‌تحریک را ارزیابی می‌کند و در برخی شرایط برای سنجش پاسخ به درمان یا ارزیابی توانایی بیدار ماندن در فعالیت‌های حساس به ایمنی استفاده می‌شود.",
+    "optionExplanations": [
+      "صحیح است؛ MWT توانایی حفظ بیداری را می‌سنجد.",
+      "تعداد Apnea با PSG یا HSAT ارزیابی می‌شود.",
+      "RBD با شرح حال و Video-PSG تشخیص داده می‌شود.",
+      "Hypocretin با آزمایش CSF سنجیده می‌شود."
+    ],
+    "examTip": "MSLT propensity to fall asleep را می‌سنجد؛ MWT ability to stay awake را ارزیابی می‌کند.",
+    "examTrap": "MSLT و MWT دو آزمون متفاوت با هدف متفاوت‌اند.",
+    "source": "Kryger MH, Roth T, Dement WC, eds. Principles and Practice of Sleep Medicine. 7th ed."
+  },
+  {
+    "id": "SD-141",
+    "stem": "فردی هر شب دیر به خواب می‌رود و صبح‌ها برای بیدار شدن مشکل دارد، اما اگر اجازه داشته باشد برنامه خواب دیرهنگام خود را حفظ کند، مدت و کیفیت خواب طبیعی است. تشخیص محتمل چیست؟",
+    "options": [
+      "Advanced sleep-wake phase disorder",
+      "Delayed sleep-wake phase disorder",
+      "Irregular sleep-wake rhythm disorder",
+      "Non-24-hour sleep-wake rhythm disorder"
+    ],
+    "correctIndex": 1,
+    "explanation": "در Delayed sleep-wake phase disorder، فاز خواب نسبت به زمان اجتماعی مطلوب به تأخیر افتاده است؛ خواب در زمان ترجیحی فرد معمولاً طبیعی و با مدت کافی است. این اختلال در نوجوانان و جوانان شایع‌تر است.",
+    "optionExplanations": [
+      "Advanced phase باعث خواب‌آلودگی و خوابیدن زودهنگام و بیداری زودهنگام می‌شود.",
+      "صحیح است؛ تأخیر پایدار فاز خواب با خواب طبیعی در زمان دلخواه مشخصه این اختلال است.",
+      "Irregular rhythm با چند دوره خواب پراکنده در شبانه‌روز همراه است.",
+      "Non-24-hour rhythm با جابه‌جایی تدریجی زمان خواب در روزهای متوالی مشخص می‌شود."
+    ],
+    "examTip": "Delayed phase = late sleep onset and late awakening, with normal sleep when unconstrained.",
+    "examTrap": "این اختلال را با insomnia اشتباه نگیرید؛ مشکل اصلی زمان‌بندی Circadian است.",
+    "source": "Kryger MH, Roth T, Dement WC, eds. Principles and Practice of Sleep Medicine. 7th ed."
+  },
+  {
+    "id": "SD-142",
+    "stem": "فرد سالمند هر شب حدود ساعت ۷ عصر خواب‌آلود می‌شود و ساعت ۳ صبح بیدار می‌شود؛ خواب او در این زمان‌بندی طبیعی است. کدام اختلال ریتم شبانه‌روزی محتمل‌تر است؟",
+    "options": [
+      "Delayed sleep-wake phase disorder",
+      "Advanced sleep-wake phase disorder",
+      "Shift work disorder",
+      "Non-24-hour sleep-wake rhythm disorder"
+    ],
+    "correctIndex": 1,
+    "explanation": "Advanced sleep-wake phase disorder با جلو افتادن پایدار زمان خواب و بیداری مشخص می‌شود. بیمار زودتر از زمان مطلوب اجتماعی خواب‌آلود می‌شود و صبح زود بیدار می‌شود، اما کیفیت و مدت خواب در زمان‌بندی ترجیحی می‌تواند طبیعی باشد.",
+    "optionExplanations": [
+      "Delayed phase برعکس، با خوابیدن و بیدار شدن دیرهنگام مشخص می‌شود.",
+      "صحیح است؛ خواب‌آلودگی زودهنگام و بیداری بسیار زودرس مشخصه Advanced phase است.",
+      "Shift work disorder به برنامه کاری غیرمعمول مربوط است.",
+      "Non-24-hour rhythm با تغییر تدریجی زمان خواب در طول روزها همراه است."
+    ],
+    "examTip": "Advanced phase = early sleep, early wake; Delayed phase = late sleep, late wake.",
+    "examTrap": "خواب زودهنگام در سالمند را بدون بررسی اثر عملکردی و برنامه خواب، بیماری تلقی نکنید.",
+    "source": "Kryger MH, Roth T, Dement WC, eds. Principles and Practice of Sleep Medicine. 7th ed."
+  },
+  {
+    "id": "SD-143",
+    "stem": "کدام اقدام درمانی در Delayed sleep-wake phase disorder می‌تواند به جلو آوردن فاز شبانه‌روزی کمک کند؟",
+    "options": [
+      "نور روشن در ساعات صبحگاهی و برنامه خواب منظم",
+      "نور شدید در ساعات پایانی شب",
+      "چرت‌های طولانی عصرگاهی",
+      "مصرف کافئین نزدیک زمان خواب"
+    ],
+    "correctIndex": 0,
+    "explanation": "نور روشن صبحگاهی پس از زمان بیداری مطلوب می‌تواند فاز Circadian را جلو بیاورد. برنامه خواب منظم و در موارد منتخب Melatonin با زمان‌بندی دقیق نیز به درمان کمک می‌کند.",
+    "optionExplanations": [
+      "صحیح است؛ نور صبحگاهی و نظم برنامه خواب می‌توانند فاز را جلو بیاورند.",
+      "نور شبانه معمولاً فاز را به تأخیر می‌اندازد.",
+      "چرت طولانی عصرگاهی فشار خواب شب را کاهش می‌دهد و مشکل را تشدید می‌کند.",
+      "کافئین نزدیک خواب، شروع خواب را به تأخیر می‌اندازد."
+    ],
+    "examTip": "در Delayed phase، زمان‌بندی نور مهم است؛ نور صبحگاهی معمولاً فاز را جلو می‌آورد.",
+    "examTrap": "Melatonin بدون زمان‌بندی درست ممکن است اثر مطلوب نداشته باشد.",
+    "source": "Kryger MH, Roth T, Dement WC, eds. Principles and Practice of Sleep Medicine. 7th ed."
+  },
+  {
+    "id": "SD-144",
+    "stem": "کارمند شیفت شب دچار بی‌خوابی هنگام خواب روزانه و خواب‌آلودگی شدید حین کار شبانه است. محتمل‌ترین تشخیص چیست؟",
+    "options": [
+      "Shift work disorder",
+      "Narcolepsy type 1",
+      "Kleine-Levin syndrome",
+      "Sleep terror"
+    ],
+    "correctIndex": 0,
+    "explanation": "Shift work disorder زمانی مطرح است که برنامه کاری با زمان طبیعی خواب-بیداری تداخل کند و باعث Insomnia و/یا Excessive sleepiness همراه با اختلال عملکرد شود.",
+    "optionExplanations": [
+      "صحیح است؛ علائم با کار در ساعات زیستی نامناسب ارتباط دارند.",
+      "Narcolepsy با حملات خواب و گاهی Cataplexy مشخص می‌شود و به شیفت کاری محدود نیست.",
+      "Kleine-Levin با حملات دوره‌ای پرخوابی و تغییر رفتار همراه است.",
+      "Sleep terror یک Parasomnia از NREM است."
+    ],
+    "examTip": "Shift work disorder = insomnia during attempted sleep + sleepiness during work shift.",
+    "examTrap": "صرف کار شیفتی بدون اختلال بالینی و عملکردی، تشخیص اختلال را ثابت نمی‌کند.",
+    "source": "Kryger MH, Roth T, Dement WC, eds. Principles and Practice of Sleep Medicine. 7th ed."
+  },
+  {
+    "id": "SD-145",
+    "stem": "در درمان Insomnia disorder مزمن در بزرگسالان، کدام روش درمانی خط اول محسوب می‌شود؟",
+    "options": [
+      "CBT-I (Cognitive behavioral therapy for insomnia)",
+      "مصرف دائمی Benzodiazepine به‌عنوان درمان اولیه",
+      "آنتی‌هیستامین نسل اول هر شب",
+      "فقط توصیه عمومی به Sleep hygiene"
+    ],
+    "correctIndex": 0,
+    "explanation": "CBT-I درمان خط اول Insomnia مزمن است و شامل اجزایی مانند Stimulus control، Sleep restriction، Cognitive restructuring و آموزش است. Sleep hygiene به‌تنهایی معمولاً درمان کافی محسوب نمی‌شود.",
+    "optionExplanations": [
+      "صحیح است؛ CBT-I درمان خط اول و دارای اثر پایدار است.",
+      "Benzodiazepineها به‌علت تحمل، وابستگی، سقوط و اختلال شناختی برای مصرف دائمی خط اول نیستند.",
+      "آنتی‌هیستامین‌ها به‌علت عوارض آنتی‌کولینرژیک و شواهد محدود درمان خط اول نیستند.",
+      "Sleep hygiene مفید است اما به‌تنهایی برای Insomnia مزمن کافی نیست."
+    ],
+    "examTip": "CBT-I first-line for chronic insomnia; sleep hygiene is only one component.",
+    "examTrap": "درمان دارویی کوتاه‌مدت در برخی بیماران ممکن است مکمل باشد، نه جایگزین روتین CBT-I.",
+    "source": "Kryger MH, Roth T, Dement WC, eds. Principles and Practice of Sleep Medicine. 7th ed."
+  },
+  {
+    "id": "SD-146",
+    "stem": "در CBT-I، هدف اصلی تکنیک Stimulus control چیست؟",
+    "options": [
+      "ایجاد ارتباط قوی‌تر بین تخت و بیداری",
+      "بازآموزی ارتباط تخت و اتاق خواب با خواب‌آلودگی و خواب",
+      "افزایش مدت حضور در تخت برای جبران خواب",
+      "استفاده از تلفن همراه تا زمان خواب"
+    ],
+    "correctIndex": 1,
+    "explanation": "Stimulus control با محدود کردن استفاده از تخت به خواب و فعالیت جنسی، رفتن به تخت هنگام خواب‌آلودگی، خروج موقت از تخت در صورت بیداری طولانی و ثابت نگه داشتن زمان بیداری، ارتباط شرطی تخت با خواب را تقویت می‌کند.",
+    "optionExplanations": [
+      "این رفتار ارتباط تخت با بیداری را تقویت می‌کند و خلاف هدف درمان است.",
+      "صحیح است؛ هدف تقویت پیوند تخت با خواب و کاهش برانگیختگی شرطی است.",
+      "افزایش زمان در تخت می‌تواند Sleep efficiency را کاهش دهد.",
+      "استفاده از صفحه‌نمایش و نور نزدیک خواب ممکن است خواب را مختل کند."
+    ],
+    "examTip": "Stimulus control = bed for sleep; leave bed if unable to sleep; fixed wake time.",
+    "examTrap": "Stimulus control را با Sleep restriction که زمان مجاز در تخت را تنظیم می‌کند، یکی ندانید.",
+    "source": "Kryger MH, Roth T, Dement WC, eds. Principles and Practice of Sleep Medicine. 7th ed."
+  },
+  {
+    "id": "SD-147",
+    "stem": "در بیمار مبتلا به RLS، Ferritin برابر ۴۲ ng/mL و Transferrin saturation برابر ۱۵٪ است. بر اساس توصیه‌های AASM 2025 کدام رویکرد مناسب‌تر است؟",
+    "options": [
+      "وضعیت آهن طبیعی است و نیاز به اقدام ندارد.",
+      "درمان آهن باید بر اساس وضعیت بالینی و آستانه‌های اختصاصی RLS بررسی شود.",
+      "فقط مکمل Magnesium تجویز شود.",
+      "Dopamine agonist درمان الزامی خط اول است."
+    ],
+    "correctIndex": 1,
+    "explanation": "در RLS بزرگسالان، AASM توصیه می‌کند Ferritin و Transferrin saturation اندازه‌گیری شوند. بر اساس Good Practice Statement، در Ferritin ≤75 ng/mL یا TSAT <20% درمان آهن خوراکی یا وریدی قابل بررسی است؛ نوع درمان به شدت، تحمل و شرایط بیمار بستگی دارد.",
+    "optionExplanations": [
+      "این مقادیر از آستانه‌های اختصاصی بررسی آهن در RLS پایین‌ترند.",
+      "صحیح است؛ Ferritin 42 و TSAT 15% از جایگزینی آهن حمایت می‌کنند.",
+      "Magnesium درمان جایگزین کمبود آهن در RLS نیست.",
+      "Dopamine agonists به‌علت Augmentation برای مصرف روتین خط اول توصیه نمی‌شوند."
+    ],
+    "examTip": "در RLS، آستانه‌های مداخله آهن با محدوده مرجع معمول آزمایشگاه یکسان نیستند.",
+    "examTrap": "Ferritin را بدون در نظر گرفتن TSAT و زمینه التهاب تفسیر نکنید.",
+    "source": "Winkelman JW, et al. Treatment of restless legs syndrome and periodic limb movement disorder: AASM clinical practice guideline. J Clin Sleep Med. 2025;21:137-152."
+  },
+  {
+    "id": "SD-148",
+    "stem": "در بیمار مبتلا به RBD که اخیراً پس از شروع SSRI دچار اجرای رؤیا شده است، در صورت امکان و با توجه به وضعیت روان‌پزشکی، کدام اقدام علت‌محور مناسب‌تر است؟",
+    "options": [
+      "افزایش دوز SSRI",
+      "قطع یا کاهش داروی مسبب با هماهنگی پزشک معالج",
+      "شروع روتین antipsychotic",
+      "درمان با Levodopa"
+    ],
+    "correctIndex": 1,
+    "explanation": "AASM در Drug-induced RBD پیشنهاد می‌کند داروی مسبب در صورت ایمن بودن قطع شود. SSRIها می‌توانند RBD را ایجاد یا تشدید کنند؛ کاهش یا قطع دارو باید با همکاری پزشک تجویزکننده و با توجه به خطر عود بیماری روان‌پزشکی انجام شود.",
+    "optionExplanations": [
+      "افزایش SSRI ممکن است علائم را تشدید کند.",
+      "صحیح است؛ بازبینی و در صورت امکان کاهش یا قطع داروی مسبب توصیه می‌شود.",
+      "Antipsychotic درمان علت‌محور RBD نیست و ممکن است عوارض ایجاد کند.",
+      "Levodopa درمان RBD ناشی از SSRI نیست."
+    ],
+    "examTip": "Drug-induced RBD: review the offending medication; taper or discontinue if safe.",
+    "examTrap": "قطع ناگهانی داروی روان‌پزشکی بدون هماهنگی می‌تواند خطرناک باشد.",
+    "source": "Howell M, et al. Management of REM sleep behavior disorder: AASM clinical practice guideline. J Clin Sleep Med. 2023;19:759-768."
+  },
+  {
+    "id": "SD-149",
+    "stem": "کدام یافته بیشترین کمک را به افتراق RBD از NREM disorders of arousal می‌کند؟",
+    "options": [
+      "شروع معمول در N3 در یک‌سوم اول شب و آمنزی",
+      "ثبت REM sleep without atonia در Video-PSG",
+      "وقوع فقط در کودکان",
+      "نبود هرگونه رفتار حرکتی در خواب"
+    ],
+    "correctIndex": 1,
+    "explanation": "RBD با از دست رفتن آتونی طبیعی REM مشخص می‌شود و تشخیص قطعی آن نیازمند PSG با ثبت افزایش تون عضلانی در REM (REM sleep without atonia) است. NREM disorders of arousal معمولاً از N3 و اوایل شب رخ می‌دهند.",
+    "optionExplanations": [
+      "N3 و اوایل شب بیشتر به نفع NREM parasomnia است.",
+      "صحیح است؛ REM sleep without atonia یافته فیزیولوژیک کلیدی RBD است.",
+      "RBD بیشتر در بزرگسالان و سالمندان دیده می‌شود و محدود به کودکان نیست.",
+      "رفتارهای حرکتی رؤیاگونه از ویژگی‌های RBD هستند."
+    ],
+    "examTip": "RBD diagnosis requires PSG evidence of REM sleep without atonia.",
+    "examTrap": "شرح حال اجرای رؤیا بسیار کمک‌کننده است، اما برای تشخیص قطعی Video-PSG اهمیت دارد.",
+    "source": "Howell M, et al. Management of REM sleep behavior disorder: AASM clinical practice guideline. J Clin Sleep Med. 2023;19:759-768."
+  },
+  {
+    "id": "SD-150",
+    "stem": "پس از ۱۰۰ ساعت محرومیت از خواب، در شب اول بازیابی خواب کدام تغییر بیش از همه انتظار می‌رود؟",
+    "options": [
+      "افزایش قابل توجه N3 و Slow-wave sleep",
+      "حذف کامل REM در تمام شب",
+      "ورود مستقیم و انحصاری به N2 بدون N3",
+      "کاهش فشار هموستاتیک خواب نسبت به حالت پایه پیش از خواب"
+    ],
+    "correctIndex": 0,
+    "explanation": "پس از محرومیت طولانی از خواب، فشار هموستاتیک خواب افزایش می‌یابد و در خواب بازیابی، rebound خواب عمیق NREM (N3) برجسته است. REM rebound نیز بسته به الگوی محرومیت و توزیع خواب ممکن است رخ دهد، اما افزایش N3 از پاسخ‌های اصلی است.",
+    "optionExplanations": [
+      "صحیح است؛ N3 rebound و افزایش Slow-wave activity از پاسخ‌های شاخص بازیابی خواب پس از محرومیت هستند.",
+      "REM حذف نمی‌شود؛ ممکن است REM rebound نیز رخ دهد.",
+      "N3 در خواب بازیابی افزایش می‌یابد و ورود انحصاری به N2 انتظار نمی‌رود.",
+      "فشار هموستاتیک پیش از خواب بازیابی بالا است و در طول خواب کاهش می‌یابد."
+    ],
+    "examTip": "Sleep deprivation → increased homeostatic sleep pressure → N3/slow-wave rebound.",
+    "examTrap": "محرومیت از خواب الزاماً باعث REM rebound فوری و انحصاری نمی‌شود؛ پاسخ NREM و REM هر دو به الگو و مدت محرومیت وابسته‌اند.",
+    "source": "Kryger MH, Roth T, Dement WC, eds. Principles and Practice of Sleep Medicine. 7th ed."
   }
 ]
