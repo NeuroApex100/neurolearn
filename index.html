@@ -66,13 +66,15 @@
       <div id="statusMessage"></div>
     </section>
 
-    <section id="quizSection" style="display:none;">
+    <!-- Quiz Section -->
+    <section id="quizSection" hidden>
 
       <div class="quiz-header">
         <h2 id="chapterTitle"></h2>
 
         <div class="progress-info">
           <span id="questionCounter"></span>
+
           <div class="progress-track">
             <div id="progressBar"></div>
           </div>
@@ -85,7 +87,8 @@
 
         <div id="optionsContainer"></div>
 
-        <div id="feedbackBox" style="display:none;">
+        <!-- Answer Feedback -->
+        <div id="feedbackBox" hidden>
           <div id="answerFeedback"></div>
           <div id="optionExplanations"></div>
           <div id="examTip"></div>
@@ -94,6 +97,7 @@
       </div>
 
       <div class="quiz-navigation">
+
         <button id="previousBtn" type="button">
           سؤال قبلی
         </button>
@@ -105,26 +109,33 @@
         <button id="finishBtn" type="button">
           پایان آزمون
         </button>
+
       </div>
 
     </section>
 
-    <section id="sessionSummary" style="display:none;">
+    <!-- Session Summary -->
+    <section id="sessionSummary" hidden>
 
       <h2>نتیجه آزمون</h2>
 
       <div class="summary-items">
-        <p>تعداد پاسخ داده‌شده:
+
+        <p>
+          تعداد پاسخ داده‌شده:
           <strong id="summaryAnswered"></strong>
         </p>
 
-        <p>تعداد پاسخ صحیح:
+        <p>
+          تعداد پاسخ صحیح:
           <strong id="summaryCorrect"></strong>
         </p>
 
-        <p>درصد پاسخ صحیح:
+        <p>
+          درصد پاسخ صحیح:
           <strong id="summaryPercent"></strong>
         </p>
+
       </div>
 
       <button id="backToQuizBtn" type="button">
@@ -133,17 +144,19 @@
 
     </section>
 
+    <!-- Statistics -->
     <section class="statistics-section">
 
       <h2>آمار عملکرد</h2>
 
       <div class="chart-container">
-        <canvas id="sessionChart"></canvas>
+        <div id="sessionChart" class="chart"></div>
       </div>
 
       <h3>نتایج پنج جلسه اخیر</h3>
 
       <div class="table-container">
+
         <table>
           <thead>
             <tr>
@@ -156,14 +169,18 @@
 
           <tbody id="sessionTableBody"></tbody>
         </table>
+
       </div>
 
     </section>
 
+    <!-- Backup -->
     <section class="backup-section">
+
       <button id="backupBtn" type="button">
         تهیه نسخه پشتیبان
       </button>
+
     </section>
 
   </main>
