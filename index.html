@@ -5,19 +5,21 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <meta name="description" content="NeuroLearn - سامانه تمرین سؤالات نورولوژی برای دستیاران و علاقه‌مندان به علوم اعصاب">
-  <meta name="theme-color" content="#1769aa">
-
-  <title>NeuroLearn | آموزش و آزمون نورولوژی</title>
+  <title>NeuroLearn | آزمون نورولوژی</title>
 
   <link rel="stylesheet" href="css/style.css">
 
   <!-- Google Analytics 4 -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-JL752XLNTH"></script>
+
   <script>
     window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
 
+    function gtag() {
+      dataLayer.push(arguments);
+    }
+
+    // Default consent: denied
     gtag('consent', 'default', {
       analytics_storage: 'denied',
       ad_storage: 'denied',
@@ -31,95 +33,68 @@
       send_page_view: false
     });
   </script>
-  <!-- End Google Analytics -->
 
   <script src="js/app.js" defer></script>
 </head>
 
 <body>
 
-  <header class="main-header">
-    <div class="container">
-      <h1>NeuroLearn</h1>
-      <p>سامانه آموزش و تمرین سؤالات نورولوژی</p>
-    </div>
+  <header class="app-header">
+    <h1>NeuroLearn</h1>
+    <p>سامانه تمرین و مرور سؤالات نورولوژی</p>
   </header>
 
   <main class="container">
 
-    <!-- انتخاب فصل -->
-    <section class="panel chapter-panel">
+    <section class="chapter-section">
       <h2>انتخاب مبحث</h2>
 
       <div class="chapter-controls">
-        <select id="chapterSelect" aria-label="انتخاب فصل">
-          <option value="">یک مبحث را انتخاب کنید</option>
+        <select id="chapterSelect">
+          <option value="">انتخاب فصل</option>
         </select>
 
         <button id="loadChapterBtn" type="button">
-          شروع آزمون جدید
+          شروع آزمون
         </button>
 
         <button id="resumeBtn" type="button">
-          ادامه آخرین نشست
+          ادامه آزمون قبلی
         </button>
       </div>
 
-      <p id="statusMessage" role="status" aria-live="polite">
-        لطفاً یک مبحث را انتخاب کنید.
-      </p>
+      <div id="statusMessage"></div>
     </section>
 
-    <!-- بخش آزمون -->
-    <section id="quizSection" class="panel quiz-panel" hidden>
+    <section id="quizSection" style="display:none;">
 
       <div class="quiz-header">
-        <h2 id="chapterTitle">عنوان مبحث</h2>
-        <span id="questionCounter">سؤال 0</span>
-      </div>
+        <h2 id="chapterTitle"></h2>
 
-      <!-- نوار پیشرفت -->
-      <div class="progress-container">
-        <div
-          id="progressBar"
-          class="progress-bar"
-          style="width: 0%;">
+        <div class="progress-info">
+          <span id="questionCounter"></span>
+          <div class="progress-track">
+            <div id="progressBar"></div>
+          </div>
         </div>
       </div>
 
-      <!-- متن سؤال -->
-      <div class="question-stem" id="questionStem">
-      </div>
+      <div class="question-card">
 
-      <!-- گزینه‌ها -->
-      <div id="optionsContainer" class="options-container">
-      </div>
+        <div id="questionStem" class="question-stem"></div>
 
-      <!-- بازخورد و توضیحات -->
-      <div id="feedbackBox" class="feedback-box" hidden>
+        <div id="optionsContainer"></div>
 
-        <div
-          id="answerFeedback"
-          class="answer-feedback">
-        </div>
-
-        <div
-          id="optionExplanations"
-          class="option-explanations">
-        </div>
-
-        <div
-          id="examTip"
-          class="exam-tip"
-          hidden>
+        <div id="feedbackBox" style="display:none;">
+          <div id="answerFeedback"></div>
+          <div id="optionExplanations"></div>
+          <div id="examTip"></div>
         </div>
 
       </div>
 
-      <!-- دکمه‌های پیمایش -->
       <div class="quiz-navigation">
-
-        <button id="previousBtn" type="button" disabled>
+        <button id="previousBtn" type="button">
           سؤال قبلی
         </button>
 
@@ -130,109 +105,71 @@
         <button id="finishBtn" type="button">
           پایان آزمون
         </button>
-
       </div>
 
     </section>
 
-    <!-- خلاصه نشست -->
-    <section id="sessionSummary" class="panel session-summary" hidden>
+    <section id="sessionSummary" style="display:none;">
 
-      <h2>نتیجه نشست</h2>
+      <h2>نتیجه آزمون</h2>
 
-      <div class="summary-stats">
+      <div class="summary-items">
+        <p>تعداد پاسخ داده‌شده:
+          <strong id="summaryAnswered"></strong>
+        </p>
 
-        <div class="summary-item">
-          <span class="summary-label">تعداد پاسخ‌ها</span>
-          <strong id="summaryAnswered">0</strong>
-        </div>
+        <p>تعداد پاسخ صحیح:
+          <strong id="summaryCorrect"></strong>
+        </p>
 
-        <div class="summary-item">
-          <span class="summary-label">پاسخ‌های صحیح</span>
-          <strong id="summaryCorrect">0</strong>
-        </div>
-
-        <div class="summary-item">
-          <span class="summary-label">درصد موفقیت</span>
-          <strong id="summaryPercent">0٪</strong>
-        </div>
-
+        <p>درصد پاسخ صحیح:
+          <strong id="summaryPercent"></strong>
+        </p>
       </div>
 
       <button id="backToQuizBtn" type="button">
-        بازگشت به سؤالات
+        بازگشت به آزمون
       </button>
 
     </section>
 
-    <!-- آمار و عملکرد -->
-    <section class="panel history-panel">
+    <section class="statistics-section">
 
-      <h2>آمار عملکرد در نشست‌های اخیر</h2>
+      <h2>آمار عملکرد</h2>
 
-      <p class="section-description">
-        نمودار زیر درصد پاسخ‌های صحیح در پنج نشست اخیر را نشان می‌دهد.
-      </p>
-
-      <div id="sessionChart" class="session-chart">
-        <p class="chart-empty">
-          پس از تکمیل اولین نشست، نمودار اینجا نمایش داده می‌شود.
-        </p>
+      <div class="chart-container">
+        <canvas id="sessionChart"></canvas>
       </div>
 
-      <h3>جدول عملکرد نشست‌ها</h3>
+      <h3>نتایج پنج جلسه اخیر</h3>
 
       <div class="table-container">
-        <table class="session-table">
-
+        <table>
           <thead>
             <tr>
-              <th>ردیف</th>
-              <th>مبحث</th>
-              <th>تاریخ</th>
-              <th>پاسخ داده‌شده</th>
-              <th>صحیح</th>
-              <th>درصد</th>
+              <th>جلسه</th>
+              <th>تعداد پاسخ</th>
+              <th>پاسخ صحیح</th>
+              <th>درصد موفقیت</th>
             </tr>
           </thead>
 
-          <tbody id="sessionTableBody">
-            <tr>
-              <td colspan="6">
-                هنوز نشستی ثبت نشده است.
-              </td>
-            </tr>
-          </tbody>
-
+          <tbody id="sessionTableBody"></tbody>
         </table>
       </div>
 
     </section>
 
-    <!-- پشتیبان‌گیری -->
-    <section class="panel backup-panel">
-
-      <h2>ذخیره اطلاعات</h2>
-
-      <p>
-        برای نگهداری از سوابق آزمون‌ها و پیشرفت خود می‌توانید
-        یک نسخه پشتیبان از اطلاعات ذخیره‌شده در مرورگر دریافت کنید.
-      </p>
-
+    <section class="backup-section">
       <button id="backupBtn" type="button">
-        دریافت نسخه پشتیبان
+        تهیه نسخه پشتیبان
       </button>
-
     </section>
 
   </main>
 
-  <footer class="main-footer">
-    <div class="container">
-      <p>
-        NeuroLearn | سامانه تمرین و مرور نورولوژی
-      </p>
-    </div>
+  <footer>
+    <p>NeuroLearn</p>
   </footer>
 
 </body>
