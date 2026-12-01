@@ -56,6 +56,103 @@ let currentChapter = null;
 let currentQuestionIndex = 0;
 let savedData = loadSavedData();
 
+// Google Analytics: فقط رویدادهای کلی و بدون متن سؤال یا پاسخ ارسال می‌شوند.
+const ANALYTICS_CONSENT_KEY = "neurolearn_analytics_consent";
+
+function trackEvent(eventName, parameters = {}) {
+  try {
+    if (
+      localStorage.getItem(ANALYTICS_CONSENT_KEY) !== "granted" ||
+      typeof window.gtag !== "function"
+    ) {
+      return;
+    }
+    window.gtag("event", eventName, parameters);
+  } catch (error) {
+    console.warn("Analytics event could not be sent:", error);
+  }
+}
+
+function setupAnalyticsConsent() {
+  let consent = null;
+  try {
+    consent = localStorage.getItem(ANALYTICS_CONSENT_KEY);
+  } catch (error) {
+    console.warn("Analytics consent could not be read:", error);
+  }
+
+  if (consent === "granted") {
+    if (typeof window.gtag === "function") {
+      window.gtag("consent", "update", { analytics_storage: "granted" });
+      window.gtag("event", "page_view");
+    }
+    return;
+  }
+
+  if (consent === "denied") return;
+
+  const banner = document.createElement("aside");
+  banner.id = "analyticsConsentBanner";
+  banner.setAttribute("role", "dialog");
+  banner.setAttribute("aria-label", "تنظیمات حریم خصوصی و آمارگیری");
+  banner.style.cssText = [
+    "position:fixed", "z-index:9999", "bottom:16px", "right:16px",
+    "left:16px", "max-width:720px", "margin:0 auto", "padding:16px",
+    "background:#fff", "color:#202b38", "border:1px solid #dce4ee",
+    "border-radius:12px", "box-shadow:0 4px 24px rgba(0,0,0,.18)",
+    "font-family:inherit", "direction:rtl", "line-height:1.8"
+  ].join(";");
+
+  const message = document.createElement("p");
+  message.textContent =
+    "برای بهبود NeuroLearn، می‌توانیم آمار کلی بازدید و استفاده از فصل‌ها را با Google Analytics جمع‌آوری کنیم. متن سؤال‌ها، پاسخ‌های شما و اطلاعات هویتی در این آمار ارسال نمی‌شود. انتخاب شما در همین مرورگر ذخیره می‌شود.";
+  message.style.margin = "0 0 12px";
+
+  const actions = document.createElement("div");
+  actions.style.cssText = "display:flex;gap:8px;flex-wrap:wrap";
+
+  const accept = document.createElement("button");
+  accept.type = "button";
+  accept.textContent = "موافقت و فعال‌سازی آمارگیری";
+  accept.style.cssText =
+    "padding:9px 14px;border:0;border-radius:8px;background:#1769aa;color:#fff;cursor:pointer;font:inherit";
+
+  const reject = document.createElement("button");
+  reject.type = "button";
+  reject.textContent = "عدم موافقت";
+  reject.style.cssText =
+    "padding:9px 14px;border:1px solid #9aa8b6;border-radius:8px;background:#fff;color:#202b38;cursor:pointer;font:inherit";
+
+  accept.addEventListener("click", () => {
+    try {
+      localStorage.setItem(ANALYTICS_CONSENT_KEY, "granted");
+    } catch (error) {
+      console.warn("Analytics consent could not be saved:", error);
+    }
+    if (typeof window.gtag === "function") {
+      window.gtag("consent", "update", { analytics_storage: "granted" });
+      window.gtag("event", "page_view");
+    }
+    banner.remove();
+  });
+
+  reject.addEventListener("click", () => {
+    try {
+      localStorage.setItem(ANALYTICS_CONSENT_KEY, "denied");
+    } catch (error) {
+      console.warn("Analytics consent could not be saved:", error);
+    }
+    if (typeof window.gtag === "function") {
+      window.gtag("consent", "update", { analytics_storage: "denied" });
+    }
+    banner.remove();
+  });
+
+  actions.append(accept, reject);
+  banner.append(message, actions);
+  document.body.appendChild(banner);
+}
+
 function loadSavedData() {
   try {
     const raw = localStorage.getItem(STORAGE_KEY);
@@ -203,6 +300,10 @@ function startNewSession(chapter, questions) {
 
   savedData.sessions[key] = currentSession;
   saveData();
+  trackEvent("chapter_start", {
+    chapter_file: chapter.file,
+    chapter_title: chapter.title
+  });
   sessionSummary.hidden = true;
   quizSection.hidden = false;
   renderQuestion();
@@ -226,6 +327,10 @@ function resumeSession(chapter, questions) {
     Math.max(Number(session.currentIndex) || 0, 0),
     Math.max(questions.length - 1, 0)
   );
+  trackEvent("chapter_resume", {
+    chapter_file: chapter.file,
+    chapter_title: chapter.title
+  });
 
   sessionSummary.hidden = true;
   quizSection.hidden = false;
@@ -360,6 +465,10 @@ function selectAnswer(selectedIndex) {
     isCorrect,
     answeredAt: new Date().toISOString()
   };
+  trackEvent("quiz_answer", {
+    chapter_file: currentChapter ? currentChapter.file : "unknown",
+    is_correct: isCorrect
+  });
 
   currentSession.currentIndex = currentQuestionIndex;
   saveData();
@@ -441,6 +550,14 @@ function finishSession() {
   currentSession.completed = true;
   currentSession.finishedAt = new Date().toISOString();
   currentSession.stats = stats;
+  trackEvent("session_complete", {
+    chapter_file: currentChapter.file,
+    chapter_title: currentChapter.title,
+    answered_count: stats.answered,
+    correct_count: stats.correct,
+    score_percent: stats.percent,
+    total_questions: currentQuestions.length
+  });
 
   savedData.sessions[key] = currentSession;
   savedData.history.push({
@@ -570,6 +687,8 @@ function downloadBackup() {
 }
 
 function initialize() {
+  setupAnalyticsConsent();
+
   chapters.forEach((chapter) => {
     const option = document.createElement("option");
     option.value = chapter.file;
