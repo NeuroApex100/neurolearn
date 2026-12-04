@@ -630,6 +630,426 @@
       "examTip": "در AChA syndrome، Posterior limb of internal capsule را به خاطر بسپارید.",
       "examTrap": "سه‌گانه بالینی AChA همیشه کامل نیست و قلمرو خون‌رسانی تنوع دارد.",
       "source": "Merritt’s Neurology; Continuum: Cerebrovascular Disease; AChA anatomy reviews."
+    },
+    {
+      "id": "ST-031",
+      "stem": "بیمار ۵۰ ساله با شکایت Diplopia گذرا همراه با بی‌حسی سمت چپ بدن مراجعه کرده است. هنگام معاینه Diplopia برطرف شده است. در سمت راست Ptosis خفیف و Miosis نسبی وجود دارد؛ واکنش مردمک به نور و حرکات چشم طبیعی است. بیمار در سمت راست Ataxia خفیف دارد و ضعف عضلانی دیده نمی‌شود. محل محتمل ضایعه کجاست؟",
+      "options": [
+        "Basal (ventral) right midbrain",
+        "Basal (ventral) right pons",
+        "Dorsolateral right medulla",
+        "Dorsolateral right midbrain"
+      ],
+      "correctIndex": 2,
+      "explanation": "ترکیب Horner syndrome راست (Ptosis و Miosis)، Ataxia همان‌طرف و اختلال حس درد/حرارت بدن در سمت مقابل، به نفع ضایعه Dorsolateral medulla راست است. درگیری Descending sympathetic fibers، Inferior cerebellar peduncle و Spinothalamic tract این الگو را ایجاد می‌کند. Diplopia گذرا می‌تواند ناشی از اختلال گذرای مسیرهای ساقه مغز باشد، اما یافته‌های متقاطع اصلی محل ضایعه را مشخص می‌کنند.",
+      "optionExplanations": [
+        "نادرست؛ ضایعه Basal midbrain بیشتر مسیرهای Corticospinal و الیاف عصب سوم را درگیر می‌کند و با الگوی کلاسیک Horner-Ataxia-اختلال حسی متقاطع تطابق ندارد.",
+        "نادرست؛ ضایعات قاعده پونز معمولاً با ضعف طرف مقابل و در صورت درگیری فاسیکل‌های اعصاب جمجمه‌ای با علائم همان‌طرف همراه‌اند.",
+        "صحیح؛ این محل می‌تواند Horner syndrome، Ataxia همان‌طرف و کاهش حس درد و حرارت در نیمه مقابل بدن ایجاد کند.",
+        "نادرست؛ ضایعه Dorsolateral midbrain ممکن است آتاکسی و اختلالات حرکات چشم ایجاد کند، اما الگوی توصیف‌شده بیشتر با Dorsolateral medulla تطابق دارد."
+      ],
+      "examTip": "در ضایعات لترال مدولا، Horner syndrome و Ataxia همان‌طرف همراه با اختلال حس درد و حرارت سمت مقابل بدن را جست‌وجو کنید.",
+      "examTrap": "وجود Diplopia به‌تنهایی محل ضایعه را تعیین نمی‌کند؛ به علائم متقاطع و مسیرهای آناتومیک درگیر توجه کنید.",
+      "source": "Merritt’s Neurology; Continuum: Cerebrovascular Disease; neuroanatomy of lateral medullary syndrome."
+    },
+    {
+      "id": "ST-032",
+      "stem": "کدام یک از یافته‌های زیر در MRI مغز بیماران مبتلا به Susac syndrome ممکن است دیده شود؟",
+      "options": [
+        "آنژیوگرافی کاتتری مغز معمولاً به‌طور واضح غیرطبیعی است.",
+        "ضایعات پارانشیمی مغز معمولاً هیچ‌گاه Enhancement ندارند.",
+        "Enhancement لپتومننژیال ممکن است دیده شود.",
+        "درگیری Corpus callosum بسیار نادر است."
+      ],
+      "correctIndex": 2,
+      "explanation": "در Susac syndrome، ضایعات متعدد ماده سفید و به‌ویژه ضایعات مرکزی Corpus callosum از یافته‌های شاخص MRI هستند. Enhancement پارانشیمی نسبتاً شایع و Leptomeningeal enhancement نیز در بخشی از بیماران گزارش شده است. آنژیوگرافی عروق بزرگ مغز ممکن است طبیعی باشد، زیرا بیماری عمدتاً یک Microangiopathy است.",
+      "optionExplanations": [
+        "نادرست؛ آنژیوگرافی عروق بزرگ مغز اغلب طبیعی است و یافته‌های بیماری بیشتر در سطح عروق کوچک و مویرگ‌ها رخ می‌دهد.",
+        "نادرست؛ Parenchymal enhancement در MRI می‌تواند وجود داشته باشد.",
+        "صحیح؛ Leptomeningeal enhancement در بخشی از بیماران گزارش شده است، هرچند یافته‌ای الزامی یا همیشگی نیست.",
+        "نادرست؛ درگیری Corpus callosum از یافته‌های شاخص Susac syndrome است و ضایعات مرکزی آن اهمیت تشخیصی دارند."
+      ],
+      "examTip": "سه‌گانه بالینی Susac syndrome شامل Encephalopathy، Branch retinal artery occlusions و Sensorineural hearing loss است؛ MRI معمولاً ضایعات مرکزی Corpus callosum را نشان می‌دهد.",
+      "examTrap": "طبیعی بودن آنژیوگرافی عروق بزرگ، Susac syndrome را رد نمی‌کند؛ بیماری عمدتاً Microangiopathic است.",
+      "source": "Merritt’s Neurology; Continuum: Cerebrovascular Disease; MRI findings in Susac syndrome (Neurology, 2004)."
+    },
+    {
+      "id": "ST-033",
+      "stem": "کدام یک از موارد زیر در مقایسه CARASIL و CADASIL صحیح است؟",
+      "options": [
+        "CARASIL منحصراً در یک نژاد خاص گزارش شده و در سایر جمعیت‌ها رخ نمی‌دهد.",
+        "Hair loss از تظاهرات شاخص هر دو بیماری است.",
+        "بررسی ژنتیکی برای تشخیص هر دو بیماری امکان‌پذیر است.",
+        "الگوی توارث هر دو بیماری یکسان است."
+      ],
+      "correctIndex": 2,
+      "explanation": "هر دو بیماری از Cerebral small-vessel diseases ارثی هستند و تشخیص مولکولی آن‌ها امکان‌پذیر است. CADASIL معمولاً ناشی از واریانت‌های بیماری‌زای NOTCH3 با توارث Autosomal dominant است؛ CARASIL ناشی از واریانت‌های دوآللی HTRA1 و با توارث Autosomal recessive است. Alopecia زودرس از ویژگی‌های CARASIL است، نه CADASIL.",
+      "optionExplanations": [
+        "نادرست؛ CARASIL ابتدا بیشتر در جمعیت شرق آسیا گزارش شد، اما محدود به یک نژاد نیست.",
+        "نادرست؛ Alopecia زودرس از ویژگی‌های کلاسیک CARASIL است و تظاهر معمول CADASIL محسوب نمی‌شود.",
+        "صحیح؛ آزمایش ژنتیک NOTCH3 برای CADASIL و HTRA1 برای CARASIL می‌تواند تشخیص را تأیید کند.",
+        "نادرست؛ CADASIL معمولاً Autosomal dominant و CARASIL معمولاً Autosomal recessive است."
+      ],
+      "examTip": "CADASIL: NOTCH3، Autosomal dominant، Migraine with aura و Anterior temporal pole lesions؛ CARASIL: HTRA1، Autosomal recessive و Alopecia/Spondylosis.",
+      "examTrap": "شباهت تصویربرداری این دو بیماری به معنی یکسان بودن ژن یا الگوی توارث نیست.",
+      "source": "Merritt’s Neurology; Continuum: Cerebral Small Vessel Disease; reviews of NOTCH3- and HTRA1-related arteriopathies."
+    },
+    {
+      "id": "ST-034",
+      "stem": "در بیمار مبتلا به Intracerebral hemorrhage (ICH) و افزایش فشار داخل جمجمه (ICP)، کدام اقدام برای کاهش ICP توصیه نمی‌شود و نباید به‌عنوان درمان افزایش ICP به کار رود؟",
+      "options": [
+        "کنترل مناسب فشار خون و حفظ وضعیت همودینامیک",
+        "تجویز کورتیکواستروئید",
+        "استفاده از Barbiturate coma در موارد منتخب و مقاوم به درمان",
+        "درمان Hyperosmolar برای کاهش گذرای ICP در بیمار منتخب"
+      ],
+      "correctIndex": 1,
+      "explanation": "کورتیکواستروئیدها برای درمان افزایش ICP ناشی از ICH توصیه نمی‌شوند و ممکن است پیامدهای نامطلوب داشته باشند. در بیمار منتخب، Hyperosmolar therapy می‌تواند به‌طور گذرا ICP را کاهش دهد؛ Barbiturate coma تنها در موارد شدید و مقاوم، با پایش دقیق، مطرح می‌شود. کنترل فشار خون و مراقبت‌های حمایتی نیز بخشی از مدیریت بیمار هستند.",
+      "optionExplanations": [
+        "نادرست؛ کنترل مناسب فشار خون و وضعیت همودینامیک از اجزای مهم مراقبت در ICH است.",
+        "صحیح؛ کورتیکواستروئیدها برای کاهش ICP در ICH توصیه نمی‌شوند.",
+        "نادرست؛ Barbiturate coma ممکن است در افزایش ICP مقاوم و منتخب مطرح شود، نه به‌صورت روتین.",
+        "نادرست؛ Hyperosmolar therapy ممکن است برای کاهش گذرای ICP در شرایط بالینی منتخب استفاده شود؛ سود پیامدی استفاده پیشگیرانه روتین اثبات نشده است."
+      ],
+      "examTip": "در ICH، برای افزایش ICP به EVD در صورت Hydrocephalus، Hyperosmolar therapy در موارد منتخب و مراقبت‌های Neurocritical care توجه کنید.",
+      "examTrap": "عدم توصیه به مصرف روتین یک درمان با ممنوعیت مطلق آن یکسان نیست؛ اما Corticosteroids برای درمان ICP ناشی از ICH توصیه نمی‌شوند.",
+      "source": "2022 AHA/ASA Guideline for the Management of Spontaneous Intracerebral Hemorrhage; Merritt’s Neurology."
+    },
+    {
+      "id": "ST-035",
+      "stem": "کدام یک از موارد زیر در Infarction لترال مدولا (Lateral medullary syndrome) دیده نمی‌شود؟",
+      "options": [
+        "Nystagmus به علت درگیری Vestibular nuclei",
+        "از دست رفتن حس درد و حرارت در هر دو سمت بدن به علت درگیری Spinothalamic tract",
+        "ایجاد درد مرکزی مزمن پس از سکته",
+        "ایجاد سندرم در اثر انسداد PICA یا Vertebral artery"
+      ],
+      "correctIndex": 1,
+      "explanation": "در Lateral medullary syndrome، درگیری Spinothalamic tract در مدولا معمولاً موجب کاهش حس درد و حرارت در سمت مقابل بدن می‌شود؛ درگیری Spinal trigeminal nucleus/tract موجب اختلال حس درد و حرارت صورت در همان سمت می‌شود. بنابراین الگوی کلاسیک، اختلال حسی متقاطع است، نه از دست رفتن حس درد و حرارت در هر دو سمت بدن.",
+      "optionExplanations": [
+        "نادرست؛ درگیری Vestibular nuclei می‌تواند Vertigo و Nystagmus ایجاد کند.",
+        "صحیح؛ درگیری یک‌طرفه Spinothalamic tract معمولاً موجب کاهش حس درد و حرارت در نیمه مقابل بدن می‌شود، نه هر دو سمت.",
+        "نادرست؛ Central post-stroke pain ممکن است پس از ضایعات مسیرهای حسی ساقه مغز نیز رخ دهد.",
+        "نادرست؛ انسداد PICA یا Vertebral artery از علل شناخته‌شده این سندرم است؛ در بسیاری از مجموعه‌ها درگیری Vertebral artery شایع است."
+      ],
+      "examTip": "الگوی حسی متقاطع در Wallenberg syndrome: صورت همان‌طرف و بدن سمت مقابل.",
+      "examTrap": "درگیری Spinothalamic tract را با درگیری Spinal trigeminal tract اشتباه نکنید؛ اولی حس بدن و دومی حس صورت را منتقل می‌کند.",
+      "source": "Merritt’s Neurology; Continuum: Posterior Circulation Ischemia; StatPearls: Lateral Medullary Syndrome."
+    },
+    {
+      "id": "ST-036",
+      "stem": "در بیماری با شک به Hypertensive encephalopathy، کدام یافته تصویربرداری می‌تواند از تشخیص حمایت کند، هرچند برای تشخیص الزامی نیست؟",
+      "options": [
+        "Diastolic blood pressure بالاتر از 140 mmHg",
+        "Papilledema در معاینه فوندوس",
+        "وجود Vasogenic edema در Brain MRI",
+        "بهبود علائم پس از کنترل فشار خون"
+      ],
+      "correctIndex": 2,
+      "explanation": "Hypertensive encephalopathy اساساً یک تشخیص بالینی در زمینه افزایش شدید فشار خون همراه با اختلال عملکرد مغز است. MRI ممکن است Vasogenic edema، اغلب با الگوی Posterior reversible encephalopathy syndrome (PRES)، نشان دهد و به تشخیص کمک کند؛ بااین‌حال وجود یافته MRI برای تشخیص الزامی نیست. آستانه ثابت فشار خون یا Papilledema نیز شرط ضروری تشخیص نیست.",
+      "optionExplanations": [
+        "نادرست؛ فشار خون بسیار بالا شایع است، اما آستانه ثابت Diastolic BP برابر 140 mmHg شرط تشخیصی الزامی نیست.",
+        "نادرست؛ Papilledema ممکن است وجود داشته باشد، اما نبود آن Hypertensive encephalopathy را رد نمی‌کند.",
+        "صحیح؛ Vasogenic edema در MRI یافته‌ای حمایتی است، ولی تشخیص همچنان بالینی است و MRI طبیعی آن را به‌تنهایی رد نمی‌کند.",
+        "نادرست؛ بهبود پس از کنترل فشار خون از تشخیص حمایت می‌کند، اما این گزینه یافته تصویربرداری مورد سؤال نیست."
+      ],
+      "examTip": "در Hypertensive encephalopathy به اختلال حاد عملکرد مغز در زمینه افزایش شدید فشار خون و احتمال PRES توجه کنید.",
+      "examTrap": "برای Hypertensive encephalopathy یک عدد فشار خون مطلق و الزامی وجود ندارد؛ سرعت افزایش فشار و آسیب اندام هدف اهمیت دارند.",
+      "source": "Merritt’s Neurology; BMJ: Evaluation and Management of Hypertensive Emergency; reviews of PRES."
+    },
+    {
+      "id": "ST-037",
+      "stem": "مرد ۶۸ ساله مبتلا به Hypertension با اختلال ناگهانی هوشیاری مراجعه کرده است. در معاینه Obtundation و Hemiparesis واضح سمت راست دارد. Brain MRI انفارکت وسیع نیمکره چپ همراه با Mass effect و شواهد Early transtentorial herniation را نشان می‌دهد. کدام اقدام دارویی برای کاهش فوری و موقت ICP مناسب‌تر است؟",
+      "options": [
+        "تجویز Dexamethasone",
+        "تجویز Mannitol",
+        "تجویز هم‌زمان Dexamethasone و Mannitol",
+        "Head elevation همراه با Fluid restriction به‌تنهایی"
+      ],
+      "correctIndex": 1,
+      "explanation": "در انفارکت وسیع نیمکره‌ای همراه با ادم تهدیدکننده حیات و نشانه‌های Herniation، Hyperosmolar therapy مانند Mannitol یا Hypertonic saline می‌تواند برای کاهش گذرای ICP به کار رود و هم‌زمان باید ارزیابی فوری Neurocritical care و جراحی برای Decompressive hemicraniectomy انجام شود. کورتیکواستروئیدها برای ادم ناشی از سکته ایسکمیک مؤثر نیستند.",
+      "optionExplanations": [
+        "نادرست؛ Dexamethasone برای ادم سیتوتوکسیک ناشی از سکته ایسکمیک توصیه نمی‌شود.",
+        "صحیح؛ Mannitol می‌تواند به‌طور موقت ICP را کاهش دهد؛ این اقدام جایگزین درمان قطعی یا ارزیابی جراحی نیست.",
+        "نادرست؛ افزودن Dexamethasone سودی ندارد و کورتیکواستروئیدها در ادم ناشی از سکته ایسکمیک توصیه نمی‌شوند.",
+        "نادرست؛ Head elevation می‌تواند اقدام حمایتی باشد، اما در وضعیت Herniation به‌تنهایی کافی نیست و Fluid restriction درمان اصلی محسوب نمی‌شود."
+      ],
+      "examTip": "در Malignant hemispheric infarction، درمان Hyperosmolar موقت است و باید هم‌زمان امکان Decompressive hemicraniectomy بررسی شود.",
+      "examTrap": "کورتیکواستروئیدها در ادم توموری/وازوژنیک کاربردهایی دارند، اما برای ادم ناشی از ایسکمی مغزی درمان مؤثری نیستند.",
+      "source": "2026 AHA/ASA Guideline for the Early Management of Acute Ischemic Stroke; Merritt’s Neurology."
+    },
+    {
+      "id": "ST-038",
+      "stem": "در مقایسه با انفارکت‌های قلمرو ACA، MCA و PCA، درگیری منفرد کدام شریان به‌ندرت به‌تنهایی موجب دمانس واسکولر می‌شود؟",
+      "options": [
+        "Middle cerebral artery",
+        "Anterior cerebral artery",
+        "Vertebral artery",
+        "Posterior cerebral artery"
+      ],
+      "correctIndex": 2,
+      "explanation": "انفارکت‌های استراتژیک در قلمروهای ACA، MCA و PCA می‌توانند با آسیب نواحی شناختی قشری یا تالاموسی موجب اختلال شناختی و گاهی دمانس شوند. انفارکت منفرد در قلمرو Vertebral artery، به‌ویژه اگر محدود به ساقه مغز یا مخچه باشد، به‌ندرت به‌تنهایی الگوی کلاسیک دمانس واسکولر ایجاد می‌کند؛ بااین‌حال درگیری گردش خون خلفی، به‌ویژه تالاموس و نواحی استراتژیک، می‌تواند شناخت را مختل کند.",
+      "optionExplanations": [
+        "نادرست؛ انفارکت MCA می‌تواند نواحی وسیع قشری و شبکه‌های شناختی را درگیر کند.",
+        "نادرست؛ انفارکت ACA ممکن است با Abulia، اختلال عملکرد اجرایی و تغییرات رفتاری همراه باشد.",
+        "صحیح؛ انفارکت منفرد Vertebral artery، به‌خصوص در ساقه مغز/مخچه، کمتر از انفارکت‌های استراتژیک قشری موجب دمانس می‌شود؛ این قاعده مطلق نیست.",
+        "نادرست؛ انفارکت PCA با درگیری Medial temporal lobe یا Thalamus می‌تواند اختلال حافظه و شناخت ایجاد کند."
+      ],
+      "examTip": "در دمانس پس از سکته، به Strategic infarcts مانند Medial thalamus، Angular gyrus و Medial temporal lobe توجه کنید.",
+      "examTrap": "هیچ قلمرو شریانی به‌طور مطلق از ایجاد اختلال شناختی مستثنا نیست؛ محل دقیق و حجم ضایعه تعیین‌کننده‌اند.",
+      "source": "Merritt’s Neurology; Continuum: Vascular Cognitive Impairment; radiological assessment of dementia consensus."
+    },
+    {
+      "id": "ST-039",
+      "stem": "مرد ۴۰ ساله‌ای پس از سکته ایسکمیک با الگوی آمبولیک، دچار Ataxia، اختلال حافظه و تغییرات رفتاری شده است. در بررسی‌ها Eosinophilia شدید (بیش از 3500/µL) وجود دارد و احتمال درگیری قلبی ناشی از Hypereosinophilic syndrome مطرح است. در کنار ارزیابی و درمان منبع آمبولی، کدام رویکرد برای کنترل علت زمینه‌ای اهمیت بیشتری دارد؟",
+      "options": [
+        "تجویز Anticoagulant به‌تنهایی",
+        "تجویز هم‌زمان Antiplatelet و Anticoagulant برای همه بیماران",
+        "درمان اختصاصی Hypereosinophilic syndrome بر اساس علت، مانند Glucocorticoid یا درمان هدفمند/کاهنده ائوزینوفیل",
+        "تجویز Antiplatelet به‌تنهایی"
+      ],
+      "correctIndex": 2,
+      "explanation": "در Hypereosinophilic syndrome، آسیب اندوکارد و میوکارد، تشکیل Mural thrombus و آمبولی سیستمیک از جمله عوارض مهم هستند. درمان باید خودِ بیماری زمینه‌ای را هدف بگیرد: در بسیاری از انواع، Glucocorticoid درمان اولیه است؛ در بیماری وابسته به FIP1L1-PDGFRA، Imatinib درمان هدفمند مهمی است و در برخی موارد Hydroxyurea یا درمان‌های دیگر برای کنترل ائوزینوفیلی به کار می‌روند. Anticoagulation در صورت وجود ترومبوز داخل قلب یا اندیکاسیون مشخص مطرح است، نه به‌صورت جایگزین درمان HES.",
+      "optionExplanations": [
+        "نادرست؛ Anticoagulation ممکن است در صورت وجود ترومبوز قلبی لازم باشد، اما به‌تنهایی ائوزینوفیلی و آسیب اندامی ناشی از HES را درمان نمی‌کند.",
+        "نادرست؛ ترکیب روتین Antiplatelet و Anticoagulant برای همه بیماران توصیه نمی‌شود و خطر خونریزی را افزایش می‌دهد؛ درمان باید بر اساس مکانیسم و اندیکاسیون باشد.",
+        "صحیح؛ کنترل علت Hypereosinophilia برای پیشگیری از ادامه آسیب قلبی و آمبولی ضروری است؛ انتخاب دارو به زیرگروه مولکولی و شدت بیماری بستگی دارد.",
+        "نادرست؛ Antiplatelet به‌تنهایی آسیب اندوکاردی و ترومبوز ناشی از HES را کنترل نمی‌کند."
+      ],
+      "examTip": "در سکته آمبولیک همراه با Eosinophilia شدید، به Hypereosinophilic syndrome و درگیری قلبی (Endomyocardial disease/Mural thrombus) فکر کنید.",
+      "examTrap": "Hydroxyurea درمان یگانه یا خط اول همه انواع HES نیست؛ Glucocorticoids و در نوع FIP1L1-PDGFRA-positive، Imatinib اهمیت ویژه دارند.",
+      "source": "Merritt’s Neurology; reviews and consensus guidance on Hypereosinophilic syndromes; hematology reviews of eosinophilic cardiac disease."
+    },
+    {
+      "id": "ST-040",
+      "stem": "بیماری با سردرد حاد، تهوع و استفراغ مراجعه کرده است و Brain CT وجود Thalamic hemorrhage را نشان می‌دهد. کدام یک از یافته‌های زیر در یک خونریزی محدود به تالاموس کمتر محتمل است؟",
+      "options": [
+        "Horner syndrome",
+        "اختلال حسی Dissociated در نیمه بدن",
+        "False localizing sixth nerve palsy در صورت افزایش ICP",
+        "Retraction nystagmus در صورت گسترش به ناحیه Dorsal midbrain"
+      ],
+      "correctIndex": 1,
+      "explanation": "ضایعه تالاموس معمولاً موجب اختلال حسی در سمت مقابل بدن می‌شود که اغلب چندوجهی است و می‌تواند در ادامه به Central post-stroke pain منجر شود. الگوی Dissociated sensory loss که یک modality را حفظ و modality دیگر را مختل کند، بیشتر به ضایعات انتخابی مسیرهای حسی در ساقه مغز یا نخاع اشاره دارد و برای خونریزی محدود تالاموس یافته تیپیک نیست. Horner syndrome یا علائم چشمی ممکن است در ضایعات گسترده یا با گسترش به ساختارهای مجاور دیده شوند.",
+      "optionExplanations": [
+        "نادرست؛ در خونریزی‌های تالاموسی با گسترش به نواحی مجاور مسیرهای سمپاتیک، Horner syndrome ممکن است رخ دهد.",
+        "صحیح؛ اختلال حسی تالاموسی معمولاً یک Hemisensory deficit چندوجهی است؛ الگوی Dissociated sensory loss برای ضایعه محدود تالاموس تیپیک نیست.",
+        "نادرست؛ افزایش ICP می‌تواند موجب False localizing sixth nerve palsy شود و اختصاصی به محل تالاموس نیست.",
+        "نادرست؛ Retraction nystagmus درگیری Dorsal midbrain را مطرح می‌کند و در صورت گسترش خونریزی تالاموسی به ناحیه مجاور ممکن است دیده شود."
+      ],
+      "examTip": "خونریزی تالاموس را با Hemisensory loss سمت مقابل، اختلال سطح هوشیاری و گاهی اختلال حرکات عمودی چشم به خاطر بسپارید.",
+      "examTrap": "یافته‌های ناشی از گسترش خونریزی یا افزایش ICP را با تظاهر اختصاصی ضایعه محدود تالاموس یکسان ندانید.",
+      "source": "Merritt’s Neurology; Continuum: Intracerebral Hemorrhage; neuroanatomy of thalamic lesions."
+    },
+    {
+      "id": "ST-041",
+      "stem": "کدام یک از شریان‌های زیر در خون‌رسانی تالاموس نقش معمول و شناخته‌شده‌ای ندارد؟",
+      "options": [
+        "Anterior choroidal artery",
+        "Posterior choroidal arteries",
+        "شاخه‌های Posterior cerebral artery (PCA)",
+        "Anterior temporal artery"
+      ],
+      "correctIndex": 3,
+      "explanation": "خون‌رسانی تالاموس عمدتاً از شاخه‌های PCA شامل Tub thalamoperforating و Thalamogeniculate arteries و نیز Posterior choroidal arteries تأمین می‌شود. بخش‌هایی از تالاموس، بسته به تنوع آناتومیک، ممکن است از Anterior choroidal artery نیز خون دریافت کنند. Anterior temporal artery از شاخه‌های قشری MCA است و شریان معمول خون‌رسان تالاموس نیست.",
+      "optionExplanations": [
+        "نادرست؛ Anterior choroidal artery می‌تواند در خون‌رسانی بخش‌هایی از تالاموس مشارکت داشته باشد.",
+        "نادرست؛ Posterior choroidal arteries از منابع مهم خون‌رسانی تالاموس هستند.",
+        "نادرست؛ شاخه‌های PCA بخش عمده خون‌رسانی تالاموس را بر عهده دارند.",
+        "صحیح؛ Anterior temporal artery شاخه قشری MCA است و جزو شریان‌های معمول خون‌رسان تالاموس محسوب نمی‌شود."
+      ],
+      "examTip": "شریان‌های اصلی تالاموس را به شاخه‌های PCA و Posterior choroidal arteries مرتبط کنید؛ Anterior choroidal نیز در برخی نواحی مشارکت دارد.",
+      "examTrap": "قلمرو خون‌رسانی تالاموس بین افراد تنوع دارد؛ از نسبت دادن تمام تالاموس به یک شریان منفرد خودداری کنید.",
+      "source": "Merritt’s Neurology; neuroanatomy of cerebral blood supply; reviews of thalamic vascular territories."
+    },
+    {
+      "id": "ST-042",
+      "stem": "مرد ۶۵ ساله مبتلا به Hypertension با اختلال تکلم از نوع Dysarthria مراجعه می‌کند. بیمار در استفاده از دست چپ و انجام حرکات ظریف آن دچار اختلال شده است، اما Aphasia ندارد. Brain CT در ساعات اولیه طبیعی است. محتمل‌ترین محل ضایعه کجاست؟",
+      "options": [
+        "Thalamus",
+        "Subcortical white matter",
+        "Putamen راست",
+        "قسمت میانی Pons"
+      ],
+      "correctIndex": 2,
+      "explanation": "در بیماری با Dysarthria و اختلال حرکات ظریف دست چپ، بدون Aphasia، ضایعه در نیمکره راست و در شبکه‌های حرکتی زیرقشری مطرح است. در چارچوب گزینه‌های سؤال، Putamen راست می‌تواند با درگیری مسیرهای مجاور کپسول داخلی موجب اختلال حرکتی و Dysarthria شود. CT بدون کنتراست در ساعات اولیه سکته ایسکمیک ممکن است طبیعی باشد.",
+      "optionExplanations": [
+        "نادرست؛ ضایعه تالاموس بیشتر با اختلالات حسی، شناختی یا اختلال سطح هوشیاری همراه می‌شود؛ الگوی توصیف‌شده اختصاصی آن نیست.",
+        "نادرست؛ ضایعات ماده سفید زیرقشری می‌توانند علائم حرکتی ایجاد کنند، اما با توجه به گزینه‌ها و الگوی بالینی، Putamen راست محتمل‌تر است.",
+        "صحیح؛ ضایعه Putamen راست یا ناحیه مجاور آن می‌تواند اختلال حرکات ظریف دست چپ و Dysarthria ایجاد کند.",
+        "نادرست؛ ضایعه پونز می‌تواند Dysarthria و علائم حرکتی ایجاد کند، اما اختلال حرکات ظریف دست در این الگو بیشتر با ضایعه نیمکره‌ای زیرقشری سازگار است."
+      ],
+      "examTip": "در صورت وجود Dysarthria بدون Aphasia، ابتدا تفاوت اختلال گفتار حرکتی با اختلال زبان را مشخص کنید.",
+      "examTrap": "اگر منظور از اختلال تکلم Aphasia باشد، لوکالیزاسیون و پاسخ می‌تواند کاملاً متفاوت شود؛ به همین دلیل در صورت سؤال Dysarthria تصریح شده است.",
+      "source": "Merritt’s Neurology; Continuum: Lacunar Stroke and Subcortical Infarction."
+    },
+    {
+      "id": "ST-043",
+      "stem": "مرد ۶۰ ساله‌ای با Hemiparesis راست، Aphasia و Right homonymous hemianopia ناشی از سکته ایسکمیک آتروترومبوتیک بستری شده است. کدام عبارت درباره پیش‌آگهی عملکردی صحیح‌تر است؟",
+      "options": [
+        "اگر بهبودی بالینی طی ۲ تا ۳ روز حاصل نشود، پیش‌آگهی تکلم و عملکرد حرکتی قطعاً نامطلوب خواهد بود.",
+        "هر بیماری که نقص حرکتی یا تکلمی او تا ۳ ماه برطرف نشود، دیگر بهبودی نخواهد داشت.",
+        "بروز زودرس Spasticity شدید در دست می‌تواند نشانه پیش‌آگهی نامطلوب‌تر برای بازیابی عملکرد حرکتی باشد.",
+        "اگر Hemianopia طی چند هفته برطرف نشود، به‌طور قطعی دائمی خواهد بود."
+      ],
+      "correctIndex": 2,
+      "explanation": "بروز زودرس و شدید Spasticity، به‌ویژه در اندام فوقانی، می‌تواند با آسیب راه‌های حرکتی شدیدتر و احتمال کمتر بازیابی عملکرد همراه باشد. بااین‌حال، هیچ‌یک از زمان‌بندی‌های ۲ تا ۳ روز یا ۳ ماه به‌تنهایی مرز قطعی برای عدم بهبود نیست؛ بازیابی حرکتی، زبان و میدان بینایی می‌تواند در ماه‌های بعد نیز ادامه یابد.",
+      "optionExplanations": [
+        "نادرست؛ عدم بهبود طی ۲ تا ۳ روز به‌تنهایی پیش‌آگهی نامطلوب قطعی را تعیین نمی‌کند.",
+        "نادرست؛ بهبود عملکردی پس از ۳ ماه نیز ممکن است، هرچند سرعت بازیابی معمولاً کاهش می‌یابد.",
+        "صحیح؛ Spasticity زودرس و شدید، به‌ویژه در دست، می‌تواند نشانه آسیب حرکتی شدیدتر و پیش‌آگهی ضعیف‌تر باشد.",
+        "نادرست؛ عدم بهبود Hemianopia طی چند هفته لزوماً به معنی دائمی بودن آن نیست، هرچند احتمال باقی‌ماندن نقص افزایش می‌یابد."
+      ],
+      "examTip": "شدت اولیه نقص عصبی، اندازه و محل انفارکت، سن، وضعیت عملکردی قبلی و روند بهبود اولیه در پیش‌آگهی اهمیت دارند.",
+      "examTrap": "زمان‌های ۳ روز یا ۳ ماه را به‌عنوان مرزهای مطلق و قطعی بازیابی در نظر نگیرید.",
+      "source": "Merritt’s Neurology; Continuum: Stroke Recovery and Rehabilitation."
+    },
+    {
+      "id": "ST-044",
+      "stem": "در میان انواع شایع سکته مغزی، کدام گروه بیش از سایر گزینه‌ها احتمال دارد زمینه ارثی یا ژنتیکی مشخص داشته باشد؟",
+      "options": [
+        "Large-artery atherosclerosis",
+        "Small-vessel disease",
+        "Cryptogenic stroke",
+        "Cardioembolic stroke"
+      ],
+      "correctIndex": 1,
+      "explanation": "در گروه Small-vessel disease، بیماری‌های تک‌ژنی مانند CADASIL، CARASIL و برخی آرتریوپاتی‌های ارثی می‌توانند علت مستقیم سکته باشند. البته عوامل ژنتیکی در خطر آترواسکلروز، فیبریلاسیون دهلیزی و سایر انواع سکته نیز نقش دارند؛ منظور سؤال احتمال وجود یک بیماری ارثی مشخص در میان گزینه‌هاست.",
+      "optionExplanations": [
+        "نادرست؛ استعداد ژنتیکی در آترواسکلروز وجود دارد، اما اغلب بیماری چندعاملی است.",
+        "صحیح؛ برخی بیماری‌های ارثی عروق کوچک مانند CADASIL و CARASIL می‌توانند مستقیماً موجب سکته‌های مکرر شوند.",
+        "نادرست؛ Cryptogenic یک طبقه‌بندی بر اساس نامشخص ماندن علت پس از بررسی است و به‌خودی‌خود نشان‌دهنده علت ژنتیکی نیست.",
+        "نادرست؛ عوامل ژنتیکی می‌توانند در بیماری‌های قلبی زمینه‌ساز آمبولی نقش داشته باشند، اما Cardioembolic stroke به‌طور کلی بیش از Small-vessel disease نشانگر بیماری عروقی تک‌ژنی نیست."
+      ],
+      "examTip": "در بیمار جوان با سکته‌های مکرر، Migraine with aura، سابقه خانوادگی و الگوی MRI تیپیک، به Monogenic small-vessel disease فکر کنید.",
+      "examTrap": "وجود استعداد ژنتیکی در یک بیماری شایع با وجود یک سندرم ارثی تک‌ژنی یکسان نیست.",
+      "source": "Merritt’s Neurology; Continuum: Cerebral Small Vessel Disease; inherited cerebral arteriopathies reviews."
+    },
+    {
+      "id": "ST-045",
+      "stem": "بیماری پس از سکته مغزی دچار اختلال شناختی پیشرونده شده است. کدام یک از موارد زیر، در مقایسه با سایر گزینه‌ها، کمتر به‌عنوان علت مستقیم Post-stroke dementia مطرح است؟",
+      "options": [
+        "بیماری عروق کوچک مغز",
+        "آسیب دوطرفه نواحی Inferomedial temporal lobe",
+        "از دست دادن حجم قابل‌توجهی از بافت مغز بر اثر انفارکت‌های متعدد",
+        "آسیب محدود به نواحی قدامی لوب فرونتال"
+      ],
+      "correctIndex": 3,
+      "explanation": "دمانس پس از سکته می‌تواند در اثر بیماری عروق کوچک منتشر، انفارکت‌های متعدد یا ضایعات استراتژیک ایجاد شود. آسیب دوطرفه نواحی Medial temporal lobe به‌ویژه با اختلال حافظه ارتباط دارد. ضایعات لوب فرونتال نیز ممکن است تغییرات رفتاری و اختلال عملکرد اجرایی ایجاد کنند، اما آسیب محدود و کوچک در نواحی قدامی فرونتال، در مقایسه با آسیب منتشر یا ضایعات استراتژیک دوطرفه، کمتر به‌تنهایی موجب دمانس واضح می‌شود.",
+      "optionExplanations": [
+        "نادرست؛ بیماری عروق کوچک و ضایعات ماده سفید/لاکونار متعدد از علل مهم Vascular cognitive impairment هستند.",
+        "نادرست؛ آسیب دوطرفه نواحی Inferomedial temporal lobe می‌تواند حافظه را به‌شدت مختل کند.",
+        "نادرست؛ از دست دادن حجم قابل‌توجه بافت مغز بر اثر انفارکت‌های متعدد می‌تواند موجب دمانس شود.",
+        "صحیح؛ ضایعه محدود قدامی فرونتال ممکن است اختلال اجرایی یا رفتاری ایجاد کند، اما به‌تنهایی و در مقایسه با سایر گزینه‌ها کمتر موجب دمانس فراگیر می‌شود."
+      ],
+      "examTip": "برای Post-stroke dementia به بار کلی ضایعات، بیماری عروق کوچک و محل Strategic infarcts توجه کنید.",
+      "examTrap": "ضایعات فرونتال می‌توانند عملکرد اجرایی و رفتار را مختل کنند؛ «کمتر محتمل» به معنی «غیرممکن» نیست.",
+      "source": "Merritt’s Neurology; Continuum: Vascular Cognitive Impairment and Dementia."
+    },
+    {
+      "id": "ST-046",
+      "stem": "مرد ۷۰ ساله طی یک سال گذشته سه بار دچار خونریزی مغزی در نواحی لوبار فرونتال راست، پاریتال چپ و فرونتال چپ شده است. سابقه Hypertension، بیماری سیستمیک یا اختلال انعقادی ندارد. کدام عبارت درباره علت محتمل بیماری نادرست است؟",
+      "options": [
+        "درگیری عروق عمقی مغز از ویژگی‌های معمول بیماری است.",
+        "MRI مغز، به‌ویژه توالی‌های حساس به خون، در تشخیص بیماری کمک‌کننده است.",
+        "در حال حاضر درمان قطعی و اختصاصی برای متوقف‌کردن رسوب آمیلوئید عروقی وجود ندارد.",
+        "بیماری ممکن است با حملات گذرای عصبی کانونی شبیه TIA تظاهر کند."
+      ],
+      "correctIndex": 0,
+      "explanation": "شرح حال خونریزی‌های مکرر و خودبه‌خودی در نواحی لوبار در سالمند، بدون سابقه Hypertension، به نفع Cerebral amyloid angiopathy (CAA) است. CAA عمدتاً عروق کوچک قشری و Leptomeningeal را درگیر می‌کند و درگیری عروق عمقی مانند Basal ganglia، Thalamus و Brainstem علیه CAA خالص است. MRI با GRE/SWI برای شناسایی Lobar microbleeds و Cortical superficial siderosis اهمیت دارد. CAA می‌تواند با Transient focal neurological episodes نیز تظاهر کند.",
+      "optionExplanations": [
+        "صحیح؛ این عبارت نادرست است، زیرا CAA عمدتاً عروق قشری و لپتومننژیال را درگیر می‌کند و خونریزی عمقی تیپیک آن نیست.",
+        "نادرست؛ MRI با GRE یا SWI برای تشخیص Lobar microbleeds و Cortical superficial siderosis بسیار کمک‌کننده است.",
+        "نادرست؛ درمان قطعی تأییدشده برای حذف رسوب آمیلوئید عروقی وجود ندارد؛ مدیریت عوامل خطر خونریزی اهمیت دارد.",
+        "نادرست؛ CAA می‌تواند با حملات گذرای کانونی (Amyloid spells) شامل علائم مثبت یا منفی حسی، حرکتی یا زبانی تظاهر کند."
+      ],
+      "examTip": "Recurrent lobar ICH در سالمند، به‌ویژه همراه با Lobar microbleeds یا Cortical superficial siderosis، به‌شدت CAA را مطرح می‌کند.",
+      "examTrap": "درگیری عروق عمقی بیشتر به نفع Hypertensive arteriopathy است؛ CAA خالص معمولاً الگوی لوبار دارد.",
+      "source": "Merritt’s Neurology; 2025 International CAA Association/World Stroke Organization scientific statement; Boston criteria version 2.0."
+    },
+    {
+      "id": "ST-047",
+      "stem": "مرد ۶۰ ساله چهار روز پس از Carotid endarterectomy دچار سردرد، تشنج و Hemiparesis راست شده است. Brain CT ادم مغزی همراه با خونریزی را نشان می‌دهد. کدام اقدام درمانی در اولویت قرار دارد؟",
+      "options": [
+        "تجویز Dexamethasone",
+        "تجویز Mannitol به‌عنوان تنها اقدام درمانی",
+        "کنترل فوری و دقیق فشار خون با داروهای Antihypertensive و مراقبت در سطح مناسب",
+        "Hyperbaric oxygen"
+      ],
+      "correctIndex": 2,
+      "explanation": "این تابلوی بالینی به نفع Cerebral hyperperfusion syndrome پس از Carotid endarterectomy است که می‌تواند با سردرد، تشنج، ادم و Intracerebral hemorrhage همراه شود. کنترل سریع و دقیق فشار خون، پایش مداوم و مراقبت در ICU یا واحد مناسب، محور درمان است. درمان تشنج و مدیریت خونریزی و ادم نیز بر اساس وضعیت بیمار انجام می‌شود.",
+      "optionExplanations": [
+        "نادرست؛ Dexamethasone درمان اصلی Cerebral hyperperfusion syndrome یا خونریزی همراه آن نیست.",
+        "نادرست؛ Mannitol ممکن است در صورت افزایش ICP و با اندیکاسیون مشخص به‌صورت کمکی استفاده شود، اما جایگزین کنترل فشار خون و مراقبت تخصصی نیست.",
+        "صحیح؛ کنترل فوری و دقیق فشار خون برای محدودکردن Hyperperfusion و پیشگیری از گسترش خونریزی اهمیت اساسی دارد.",
+        "نادرست؛ Hyperbaric oxygen درمان استاندارد این عارضه نیست."
+      ],
+      "examTip": "پس از CEA یا Carotid stenting، سردرد شدید، تشنج یا نقص عصبی جدید را از نظر Cerebral hyperperfusion syndrome جدی بگیرید.",
+      "examTrap": "در این عارضه، درمان را صرفاً به کاهش ICP محدود نکنید؛ کنترل فشار خون عامل کلیدی است.",
+      "source": "2023 ESVS/vascular disease guidance; post-carotid endarterectomy hyperperfusion syndrome reviews; institutional clinical guidelines."
+    },
+    {
+      "id": "ST-048",
+      "stem": "کدام یک از موارد زیر به‌تنهایی کمترین تطابق را با یک تظاهر فوکال همیسفریک از TIA دارد؟",
+      "options": [
+        "درگیری گذرای انگشتان یک دست به‌تنهایی",
+        "اختلال زبان گذرا (Aphasia)",
+        "بی‌حسی هم‌زمان دوطرفه اندام‌ها",
+        "لرزش نامنظم گذرای یک اندام فوقانی (Limb-shaking)"
+      ],
+      "correctIndex": 2,
+      "explanation": "TIA همیسفریک معمولاً موجب علائم کانونی با توزیع آناتومیک مشخص می‌شود. بی‌حسی هم‌زمان دوطرفه اندام‌ها به‌تنهایی معمولاً با یک ضایعه منفرد نیمکره‌ای تطابق ندارد و علل دیگر یا اختلالات سیستمیک نیز باید بررسی شوند. در مقابل، علائم محدود به انگشتان ممکن است ناشی از ایسکمی ناحیه کوچک قشری باشد؛ Aphasia یک علامت کانونی نیمکره غالب است و Limb-shaking TIA نیز در زمینه کاهش پرفیوژن ممکن است رخ دهد.",
+      "optionExplanations": [
+        "نادرست؛ علائم محدود به انگشتان نیز در صورت تطابق با قلمرو قشری می‌توانند تظاهر ایسکمی کانونی باشند.",
+        "نادرست؛ Aphasia گذرا از تظاهرات کلاسیک TIA در نیمکره غالب است.",
+        "صحیح؛ بی‌حسی هم‌زمان دوطرفه اندام‌ها معمولاً به یک ضایعه فوکال منفرد همیسفریک نسبت داده نمی‌شود.",
+        "نادرست؛ Limb-shaking TIA یک تظاهر شناخته‌شده در بیماران دارای کاهش شدید پرفیوژن نیمکره‌ای است."
+      ],
+      "examTip": "در TIA، علائم منفی و کانونی مانند ضعف یک‌طرفه، Aphasia و اختلال میدان بینایی را از علائم غیرموضعی افتراق دهید.",
+      "examTrap": "Limb-shaking TIA ممکن است با Focal motor seizure اشتباه شود؛ ارتباط با ایستادن یا کاهش پرفیوژن و نبود ویژگی‌های معمول تشنج کمک‌کننده است.",
+      "source": "Merritt’s Neurology; Continuum: Transient Ischemic Attack; reviews of limb-shaking TIA."
+    },
+    {
+      "id": "ST-049",
+      "stem": "Anterior choroidal artery معمولاً از کدام شریان منشأ می‌گیرد؟",
+      "options": [
+        "Anterior cerebral artery",
+        "Middle cerebral artery",
+        "Internal carotid artery",
+        "External carotid artery"
+      ],
+      "correctIndex": 2,
+      "explanation": "Anterior choroidal artery معمولاً از بخش داخل‌جمجمه‌ای Internal carotid artery، اغلب از سطح خلفی آن و دیستال به منشأ Posterior communicating artery، جدا می‌شود. این شریان در خون‌رسانی بخش‌هایی از Posterior limb of internal capsule، Optic tract، Lateral geniculate body و Choroid plexus شاخ تمپورال بطن جانبی نقش دارد.",
+      "optionExplanations": [
+        "نادرست؛ Anterior cerebral artery منبع معمول Anterior choroidal artery نیست.",
+        "نادرست؛ منشأ معمول این شریان MCA نیست، هرچند تنوعات نادر آناتومیک گزارش شده‌اند.",
+        "صحیح؛ منشأ معمول Anterior choroidal artery، Internal carotid artery است.",
+        "نادرست؛ External carotid artery منشأ این شریان داخل‌جمجمه‌ای نیست."
+      ],
+      "examTip": "Anterior choroidal artery را از شاخه‌های مهم ICA به خاطر بسپارید؛ قلمرو آن شامل Posterior limb of internal capsule و مسیر بینایی است.",
+      "examTrap": "در آناتومی عروق، واژه Anterior در نام شریان به معنی منشأ از ACA نیست.",
+      "source": "Merritt’s Neurology; StatPearls: Anterior Choroidal Artery; neurovascular anatomy reviews."
+    },
+    {
+      "id": "ST-050",
+      "stem": "مرد ۶۰ ساله‌ای به علت Hemiparesis سمت چپ بستری شده است. در معاینه Nystagmus و Diplopia هنگام نگاه به طرفین وجود دارد و حس Proprioception در سمت چپ کاهش یافته است. ضایعه در کدام یک از قسمت‌های زیر محتمل‌تر است؟",
+      "options": [
+        "Medial inferior pons",
+        "Lateral inferior pons",
+        "Medial superior pons",
+        "Lateral superior pons"
+      ],
+      "correctIndex": 0,
+      "explanation": "درگیری مسیر Corticospinal و Medial lemniscus در سمت راست پونز می‌تواند به‌ترتیب Hemiparesis و اختلال Proprioception در سمت چپ بدن ایجاد کند. همراهی اختلال حرکات افقی چشم و Nystagmus، در صورت درگیری نواحی مجاور هسته یا فاسیکل Abducens و مدارهای نگاه افقی، با ضایعه Medial inferior pons سازگارتر است. بنابراین در میان گزینه‌ها Medial inferior pons محتمل‌ترین محل است.",
+      "optionExplanations": [
+        "صحیح؛ Medial inferior pons می‌تواند مسیرهای Corticospinal و Medial lemniscus و نیز ساختارهای مرتبط با نگاه افقی در بخش دمی پونز را درگیر کند.",
+        "نادرست؛ ضایعات لترال پونز بیشتر با درگیری Cerebellar connections، Vestibular pathways و مسیرهای حسی صورت همراه‌اند و الگوی مدیال هرمی-حسی را کمتر توضیح می‌دهند.",
+        "نادرست؛ درگیری Medial superior pons می‌تواند مسیرهای حرکتی و حسی را درگیر کند، اما وجود علائم مرتبط با مدار نگاه افقی و Nystagmus در این شرح حال بیشتر به بخش دمی پونز اشاره دارد.",
+        "نادرست؛ ضایعه Lateral superior pons بیشتر موجب علائم مخچه‌ای و وستیبولار می‌شود و به‌تنهایی الگوی مدیال هرمی-حسی را توضیح نمی‌دهد."
+      ],
+      "examTip": "در لوکالیزاسیون پونز، ترکیب علائم Corticospinal، Medial lemniscus و هسته/فاسیکل عصب ششم به تعیین سطح و سمت ضایعه کمک می‌کند.",
+      "examTrap": "عبارت Diplopia در نگاه طرفین به‌تنهایی برای تعیین سطح کافی نیست؛ مشخص‌کردن نوع اختلال نگاه (Gaze palsy، Internuclear ophthalmoplegia یا ضعف عصب ششم) دقت لوکالیزاسیون را بالا می‌برد.",
+      "source": "Merritt’s Neurology; neuroanatomy of pontine vascular syndromes; Continuum: Posterior Circulation Stroke."
     }
   ]
 }
