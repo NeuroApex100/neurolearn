@@ -1,3 +1,4 @@
+
 :root {
   --primary: #1769aa;
   --primary-dark: #104d80;
@@ -224,7 +225,7 @@ button.secondary:hover {
   white-space: pre-wrap;
 }
 
-/* توضیح هر گزینه: برچسب مستقل در سمت راست و متن جدا از آن */
+/* توضیح گزینه‌ها: برچسب مستقل در سمت راست */
 .option-explanation {
   display: grid;
   grid-template-columns: 2.2rem minmax(0, 1fr);
@@ -238,6 +239,7 @@ button.secondary:hover {
   border-radius: 5px;
 }
 
+/* برچسب A/B/C/D */
 .option-explanation-label {
   display: block;
   grid-column: 1;
@@ -250,14 +252,15 @@ button.secondary:hover {
   unicode-bidi: isolate;
 }
 
+/* متن توضیح: جهت پایه راست‌به‌چپ */
 .option-explanation-text {
   display: block;
   grid-column: 2;
   grid-row: 1;
   min-width: 0;
-  text-align: start;
-  direction: auto;
-  unicode-bidi: plaintext;
+  direction: rtl;
+  text-align: right;
+  unicode-bidi: isolate;
   overflow-wrap: anywhere;
 }
 
