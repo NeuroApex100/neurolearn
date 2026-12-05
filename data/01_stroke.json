@@ -1664,22 +1664,442 @@
       "id": "ST-080",
       "stem": "کدام جمله درباره خونریزی داخل مغزی غیرتروماتیک (Spontaneous intracerebral hemorrhage) صحیح است؟",
       "options": [
-        "در خونریزی Basal ganglia با حجم بیش از ۶۰ سی‌سی، میزان مرگ‌ومیر را می‌توان مستقل از سطح هوشیاری و سایر عوامل، به‌طور ثابت حدود ۵۰٪ در نظر گرفت.",
-        "برای تشخیص ICH حاد، MRI روش اولیه و قابل‌اعتمادتر از Non-contrast CT است و CT فقط در خونریزی‌های بزرگ‌تر از ۵ میلی‌متر ارزش دارد.",
-        "خونریزی داخل چشمی، از جمله خونریزی زیرهیالوئید (Terson syndrome)، با خونریزی داخل جمجمه ارتباطی ندارد.",
-        "افزایش و تداوم فشار خون سیستولی در ساعات اولیه پس از ICH با افزایش خطر گسترش هماتوم (Hematoma expansion) ارتباط دارد."
+        "میزان مرگ‌ومیر در خونریزی Basal ganglia با حجم بیش از ۱۶۰ میلی‌لیتر، به‌طور ثابت حدود ۵۰٪ است.",
+        "Non-contrast CT فقط در خونریزی‌هایی با قطر بیش از ۵ میلی‌متر قابل اعتماد است.",
+        "خونریزی شبکیه‌ای یا زیرهیالوئید (Terson syndrome) در ارتباط با خونریزی داخل جمجمه دیده نمی‌شود.",
+        "افزایش و تداوم فشار خون سیستولی، به‌ویژه در ساعات اولیه پس از ICH، با افزایش خطر گسترش هماتوم (Hematoma expansion) ارتباط دارد."
       ],
       "correctIndex": 3,
-      "explanation": "پاسخ صحیح گزینه D است. فشار خون سیستولی بالا و به‌ویژه نوسان زیاد آن در مرحله حاد ICH با Hematoma expansion و پیامد نامطلوب ارتباط دارد. در بیماران واجد شرایط، کاهش زودهنگام و کنترل هموار و پایدار فشار خون می‌تواند خطر گسترش هماتوم را کاهش دهد. این ارتباط را نباید به‌اشتباه به‌صورت رابطه قطعی با Perihematomal edema یا یک آستانه تشخیصی ثابت تفسیر کرد. پیش‌آگهی همچنین به حجم و محل هماتوم، سطح هوشیاری، سن و وجود Intraventricular hemorrhage وابسته است.",
+      "explanation": "پاسخ صحیح گزینه D است. فشار خون سیستولی بالاتر در مرحله حاد ICH با افزایش خطر Hematoma expansion ارتباط دارد؛ به همین دلیل کنترل زودهنگام و پایدار فشار خون اهمیت دارد. با این حال، نباید از این ارتباط نتیجه گرفت که SBP بالاتر از ۱۶۰ میلی‌متر جیوه به‌تنهایی یک آستانه قطعی برای پیش‌بینی Perihematomal edema است. حجم هماتوم، سطح هوشیاری، سن، محل خونریزی و وجود Intraventricular hemorrhage همگی در پیش‌آگهی نقش دارند. Terson syndrome می‌تواند در زمینه افزایش ناگهانی فشار داخل جمجمه و خونریزی داخل جمجمه رخ دهد.",
       "optionExplanations": [
-        "نادرست؛ حجم بیش از ۶۰ سی‌سی یک عامل بسیار مهم پیش‌آگهی نامطلوب است، اما نمی‌توان میزان مرگ‌ومیر را مستقل از GCS، سن، محل خونریزی، گسترش بطنی و سایر متغیرها به‌طور ثابت ۵۰٪ اعلام کرد. بنابراین عدد ۵۰٪ یک برآورد همگانی و قابل تعمیم نیست.",
-        "نادرست؛ Non-contrast CT به دلیل سرعت، دسترس‌پذیری و دقت بالا روش استاندارد اولیه برای تشخیص ICH حاد است و به خونریزی‌های بزرگ‌تر از ۵ میلی‌متر محدود نیست. MRI با توالی‌های حساس به خون نیز می‌تواند ICH را شناسایی کند، اما معمولاً جایگزین CT فوری در ارزیابی اولیه نیست.",
-        "نادرست؛ Terson syndrome به خونریزی داخل چشمی، از جمله Subhyaloid یا Vitreous hemorrhage، در زمینه افزایش ناگهانی فشار داخل جمجمه گفته می‌شود و می‌تواند همراه با خونریزی داخل جمجمه رخ دهد.",
-        "صحیح؛ SBP بالا و نوسان فشار خون در فاز حاد ICH با Hematoma expansion ارتباط دارند. راهنمای AHA/ASA بر کنترل زودهنگام، هموار و پایدار فشار خون در بیماران مناسب تأکید می‌کند."
+        "نادرست؛ برای حجم ۱۶۰ میلی‌لیتر نمی‌توان میزان مرگ‌ومیر ثابت ۵۰٪ تعیین کرد. حجم بسیار زیاد هماتوم با پیش‌آگهی نامطلوب همراه است، اما مرگ‌ومیر به GCS، سن، محل خونریزی و Intraventricular extension نیز وابسته است.",
+        "نادرست؛ Non-contrast CT روش استاندارد و سریع تشخیص ICH حاد است و محدود به خونریزی‌های بزرگ‌تر از ۵ میلی‌متر نیست. عدد ۵ میلی‌متر آستانه عمومی و معتبری برای قابلیت تشخیص خونریزی محسوب نمی‌شود.",
+        "نادرست؛ Terson syndrome شامل خونریزی داخل چشمی، از جمله خونریزی زیرهیالوئید، می‌تواند در ارتباط با خونریزی داخل جمجمه و افزایش ناگهانی فشار داخل جمجمه رخ دهد.",
+        "صحیح؛ فشار خون سیستولی بالا در مرحله حاد ICH با Hematoma expansion ارتباط دارد. کنترل فشار خون باید زودهنگام، هموار و مطابق شرایط بالینی و راهنماهای معتبر انجام شود."
       ],
-      "examTip": "در ICH حاد، کنترل SBP با هدف کاهش Hematoma expansion مطرح است؛ در بیمار با ICH خفیف تا متوسط و SBP بین ۱۵۰ تا ۲۲۰ میلی‌متر جیوه، هدف حدود ۱۴۰ و حفظ محدوده ۱۳۰ تا ۱۵۰ میلی‌متر جیوه در بیماران مناسب می‌تواند معقول باشد.",
-      "examTrap": "Hematoma expansion را با Perihematomal edema یکی ندانید. همچنین عدد ۶۰ سی‌سی به‌تنهایی برای تعیین درصد ثابت مرگ‌ومیر کافی نیست و Terson syndrome می‌تواند در زمینه خونریزی داخل جمجمه دیده شود.",
-      "source": "2022 AHA/ASA Guideline for the Management of Patients With Spontaneous Intracerebral Hemorrhage (Greenberg et al., Stroke. 2022); INTERACT2; ATACH-2."
+      "examTip": "در پیش‌آگهی ICH، حجم هماتوم، GCS، سن، محل خونریزی و Intraventricular hemorrhage را هم‌زمان در نظر بگیرید. کنترل فشار خون در ساعات اولیه برای کاهش خطر Hematoma expansion اهمیت دارد.",
+      "examTrap": "ارتباط فشار خون بالا با Hematoma expansion را با وجود یک آستانه قطعی برای پیش‌بینی Perihematomal edema اشتباه نگیرید؛ همچنین Terson syndrome را از تظاهرات خونریزی داخل جمجمه مستثنا ندانید.",
+      "source": "2022 AHA/ASA Guideline for Spontaneous ICH; INTERACT studies; NCBI Bookshelf: Nontraumatic Intracranial Hemorrhage."
+    },
+    {
+      "id": "ST-081",
+      "stem": "خانم ۴۵ ساله‌ای با Encephalopathy مراجعه کرده است. از چند ماه قبل دچار Sensorineural hearing loss شده و سابقه کاهش بینایی چشم راست به‌علت Branch retinal artery occlusion دارد. در Brain MRI ضایعات متعدد ماده سفید، به‌ویژه در Corpus callosum، دیده می‌شود. کدام مکانیسم پاتوفیزیولوژیک بیش از همه با تشخیص محتمل سازگار است؟",
+      "options": [
+        "Mitochondrial cytopathy",
+        "Primary inflammatory demyelination",
+        "Cerebral amyloid angiopathy",
+        "Immune-mediated endotheliopathy"
+      ],
+      "correctIndex": 3,
+      "explanation": "پاسخ صحیح گزینه D است. ترکیب Encephalopathy، Branch retinal artery occlusion و Sensorineural hearing loss سه‌گانه شاخص Susac syndrome را تشکیل می‌دهد. این بیماری یک Immune-mediated, pauci-inflammatory microvascular endotheliopathy است که عروق کوچک مغز، شبکیه و گوش داخلی را درگیر می‌کند. ضایعات مرکزی Corpus callosum از یافته‌های تصویربرداری مهم آن هستند.",
+      "optionExplanations": [
+        "Mitochondrial cytopathy می‌تواند علائم چندسیستمی و ضایعات شبیه سکته ایجاد کند، اما سه‌گانه شبکیه، گوش داخلی و ضایعات تیپیک Corpus callosum به نفع Susac است.",
+        "بیماری‌های دمیلینه‌کننده ممکن است Corpus callosum را درگیر کنند، اما Branch retinal artery occlusion و کاهش شنوایی این ترکیب را توضیح نمی‌دهند.",
+        "CAA عمدتاً با Lobar microbleeds، Cortical superficial siderosis و خونریزی لوبار در سنین بالاتر همراه است.",
+        "صحیح؛ Susac syndrome ناشی از آسیب ایمنی‌واسطه به اندوتلیوم عروق کوچک است."
+      ],
+      "examTip": "در Susac syndrome سه قلمرو را کنار هم قرار دهید: Brain، Retina و Inner ear؛ MRI ممکن است ضایعات مرکزی Corpus callosum یا Snowball lesions نشان دهد.",
+      "examTrap": "این بیماری را با Multiple sclerosis اشتباه نگیرید؛ Branch retinal artery occlusion و Sensorineural hearing loss سرنخ‌های افتراقی مهم‌اند.",
+      "source": "Susac syndrome treatment guidelines update; Susac syndrome reviews; Australian National Blood Authority IVIg criteria."
+    },
+    {
+      "id": "ST-082",
+      "stem": "آقای ۶۵ ساله پس از PCI تحت درمان با Abciximab قرار گرفته است. روز بعد دچار Intracerebral hemorrhage همراه با Intraventricular extension می‌شود. شمارش پلاکت به‌طور حاد به ۱۲٬۰۰۰/µL کاهش یافته و INR و PTT طبیعی هستند. در میان گزینه‌های زیر، کدام درمان برای Abciximab-associated immune thrombocytopenia مناسب‌تر است؟",
+      "options": [
+        "Fresh frozen plasma",
+        "Vitamin K",
+        "Intravenous immunoglobulin (IVIG)",
+        "Desmopressin"
+      ],
+      "correctIndex": 2,
+      "explanation": "پاسخ صحیح گزینه C است. Abciximab می‌تواند به‌ندرت موجب Thrombocytopenia شدید و ایمنی‌واسطه شود. در افت شدید پلاکت همراه خونریزی، قطع دارو و درمان فوری با IVIG برای مهار تخریب ایمنی پلاکت‌ها قابل استفاده است؛ ارزیابی هماتولوژی و حمایت هموستاتیک فوری نیز ضروری است. این سؤال عمداً با شمارش پلاکت بسیار پایین بازنویسی شده است؛ عدد ۱۲۰٬۰۰۰ به‌تنهایی چنین اندیکاسیونی را ایجاد نمی‌کرد.",
+      "optionExplanations": [
+        "FFP کمبود فاکتورهای انعقادی را اصلاح می‌کند و اثر Abciximab یا تخریب ایمنی پلاکت را برطرف نمی‌کند.",
+        "Vitamin K برای برگشت اثر Warfarin است و در INR طبیعی اندیکاسیون ندارد.",
+        "صحیح؛ در Abciximab-induced immune thrombocytopenia شدید، IVIG می‌تواند برای کاهش تخریب ایمنی پلاکت‌ها به‌کار رود. در خونریزی تهدیدکننده حیات، تصمیم درباره Platelet transfusion باید تخصصی و موردی باشد.",
+        "Desmopressin درمان اختصاصی مهار گیرنده GP IIb/IIIa یا ترومبوسیتوپنی ایمنی ناشی از Abciximab نیست."
+      ],
+      "examTip": "در خونریزی مرتبط با Abciximab، شمارش پلاکت را فوراً تکرار کنید؛ افت شدید و ناگهانی پلاکت می‌تواند مکانیسم ایمنی داشته باشد.",
+      "examTrap": "توصیه‌های مربوط به Aspirin یا P2Y12 inhibitors را بدون توجه به تفاوت دارویی به مهارکننده‌های GP IIb/IIIa تعمیم ندهید؛ شواهد DDAVP و platelet transfusion در این گروه متفاوت و محدود است.",
+      "source": "Neurocritical Care Society/SCCM antithrombotic-associated ICH guidance; reviews of abciximab-induced thrombocytopenia."
+    },
+    {
+      "id": "ST-083",
+      "stem": "آقای ۶۵ ساله‌ای پس از حمله گذرای ضعف اندام فوقانی راست و اختلال تکلم به‌مدت ۱۰ دقیقه مراجعه کرده است. CT مغز ضایعه حاد نشان نمی‌دهد. در Carotid duplex و CT angiography، تنگی ۸۰ درصدی Internal carotid artery چپ گزارش شده است. در صورت پایدار بودن وضعیت عصبی و مناسب بودن بیمار برای جراحی، کدام اقدام توصیه می‌شود؟",
+      "options": [
+        "به تعویق انداختن Carotid endarterectomy حداقل به مدت یک ماه",
+        "تکرار CT angiography پس از دو هفته بدون برنامه مداخله",
+        "انجام Carotid endarterectomy در اسرع وقت و ترجیحاً طی ۱۴ روز پس از علامت",
+        "درمان روتین با Anticoagulant به‌جای بازگشایی شریان"
+      ],
+      "correctIndex": 2,
+      "explanation": "پاسخ صحیح گزینه C است. بیمار دارای TIA هم‌نیمکره‌ای و Symptomatic severe carotid stenosis است. در تنگی علامت‌دار ۷۰ تا ۹۹ درصد، Carotid endarterectomy در بیمار مناسب سود قابل‌توجهی دارد و باید هرچه زودتر، معمولاً در ۱۴ روز نخست، انجام شود. زمان دقیق به وضعیت عصبی، اندازه انفارکت، خطر جراحی و ارزیابی تیم عروق بستگی دارد؛ مداخله بسیار زودرس در ساعات نخست برای همه بیماران مناسب نیست.",
+      "optionExplanations": [
+        "به تأخیر یک‌ماهه، بیمار را در معرض خطر عود زودرس سکته قرار می‌دهد.",
+        "تکرار تصویربرداری بدون دلیل بالینی، درمان مؤثر را به تأخیر می‌اندازد.",
+        "صحیح؛ در بیمار پایدار با تنگی علامت‌دار شدید، CEA ترجیحاً طی ۱۴ روز انجام می‌شود.",
+        "Anticoagulation درمان روتین جایگزین CEA در Atherosclerotic symptomatic carotid stenosis نیست."
+      ],
+      "examTip": "TIA یا سکته غیرناتوان‌کننده همراه با تنگی علامت‌دار ۷۰–۹۹٪ کاروتید داخلی، ارزیابی فوری برای CEA را ایجاب می‌کند.",
+      "examTrap": "«طی ۱۴ روز» به معنی انجام خودکار جراحی در هر بیمار و در هر ساعت نیست؛ انفارکت وسیع، ناپایداری عصبی یا خطر بالای هموراژیک می‌تواند زمان‌بندی را تغییر دهد.",
+      "source": "ESVS 2023 Guidelines on Atherosclerotic Carotid and Vertebral Artery Disease; AHA/ASA secondary stroke prevention guidance; AHA/ASA 2026 acute ischemic stroke guideline."
+    },
+    {
+      "id": "ST-084",
+      "stem": "مرد ۷۵ ساله مبتلا به Hypertension که به‌علت سردرد بررسی شده است، در MRI مغز دارای Aneurysm در Basilar apex است. اندازه آنوریسم در DSA برابر ۱۵ میلی‌متر تأیید شده است. مناسب‌ترین اقدام کدام است؟",
+      "options": [
+        "فقط کنترل فشار خون و عدم پیگیری بیشتر",
+        "کنترل فشار خون و انجام CTA سالانه بدون ارزیابی درمان",
+        "کنترل فشار خون و DSA هر شش ماه به‌عنوان تنها اقدام",
+        "ارجاع به تیم چندتخصصی برای ارزیابی درمان پیشگیرانه Endovascular یا جراحی"
+      ],
+      "correctIndex": 3,
+      "explanation": "پاسخ صحیح گزینه D است. آنوریسم ۱۵ میلی‌متری در گردش خلفی، به‌ویژه در Basilar apex، از نظر اندازه و محل ویژگی‌های پرخطر دارد و صرفاً پایش تصویربرداری ممکن است کافی نباشد. بیمار باید در تیم چندتخصصی Neurovascular بررسی شود تا با توجه به شکل و گردن آنوریسم، سن، بیماری‌های همراه و خطر مداخله، درمان پیشگیرانه Endovascular یا جراحی انتخاب شود.",
+      "optionExplanations": [
+        "کنترل فشار خون مهم است، اما برای آنوریسم بزرگ گردش خلفی به‌تنهایی کافی نیست.",
+        "پایش سالانه به‌عنوان تنها اقدام، ارزیابی درمان پیشگیرانه را به‌طور ناموجه به تأخیر می‌اندازد.",
+        "DSA شش‌ماهه به‌تنهایی جایگزین تصمیم‌گیری درمانی در آنوریسم بزرگ و پرخطر نیست.",
+        "صحیح؛ اندازه بزرگ و محل گردش خلفی، ارزیابی درمان پیشگیرانه را ضروری می‌کند."
+      ],
+      "examTip": "در آنوریسم بدون پارگی، اندازه، محل، شکل نامنظم، رشد، سابقه خانوادگی و عوامل خطر بیمار را با هم ارزیابی کنید.",
+      "examTrap": "هیچ اندازه‌ای به‌تنهایی حکم قطعی مداخله نیست؛ تصمیم درمانی باید خطر پارگی را در برابر خطر درمان مقایسه کند.",
+      "source": "2022 European Stroke Organisation guidelines on unruptured intracranial aneurysms; AHA/ASA guidelines for management of unruptured intracranial aneurysms."
+    },
+    {
+      "id": "ST-085",
+      "stem": "ورود کدام یون به داخل نورون‌ها در آبشار آسیب سلولی پس از Cerebral ischemia نقش محوری دارد؟",
+      "options": [
+        "Sodium",
+        "Chloride",
+        "Potassium",
+        "Calcium"
+      ],
+      "correctIndex": 3,
+      "explanation": "پاسخ صحیح گزینه D است. در ایسکمی، کاهش ATP موجب اختلال عملکرد پمپ‌های یونی و دپلاریزاسیون غشایی می‌شود. آزادسازی بیش‌ازحد Glutamate و فعال‌شدن گیرنده‌های NMDA و AMPA، ورود Calcium داخل سلولی را افزایش می‌دهد. افزایش کلسیم، آنزیم‌های تخریب‌کننده مانند Proteases، Phospholipases و Endonucleases را فعال کرده و به آسیب میتوکندری، تولید رادیکال‌های آزاد و مرگ سلولی کمک می‌کند.",
+      "optionExplanations": [
+        "ورود سدیم و آب در ایجاد Cytotoxic edema نقش دارد، اما یون محوری در Excitotoxic neuronal injury کلسیم است.",
+        "کلر در تغییرات اسمزی و تورم سلولی نقش دارد، اما پاسخ اصلی سؤال نیست.",
+        "خروج پتاسیم از سلول در دپلاریزاسیون رخ می‌دهد؛ ورود پتاسیم مکانیسم محوری آسیب ایسکمیک نیست.",
+        "صحیح؛ Calcium influx از مسیرهای وابسته به Glutamate، مرحله کلیدی در Excitotoxicity است."
+      ],
+      "examTip": "Ischemia → ATP depletion → depolarization → Glutamate release → NMDA-mediated Ca²⁺ influx → enzymatic injury.",
+      "examTrap": "ادم Cytotoxic را با مکانیسم اختصاصی Calcium-mediated excitotoxicity یکی ندانید؛ هر دو در آبشار ایسکمی رخ می‌دهند.",
+      "source": "Merritt’s Neurology; Continuum: Ischemic Stroke Pathophysiology; contemporary reviews of cerebral ischemic injury."
+    },
+    {
+      "id": "ST-086",
+      "stem": "کدام الگوی بالینی با Claude syndrome سازگارتر است؟",
+      "options": [
+        "آتاکسی و همی‌پلژی در سمت ضایعه همراه با فلج زوج سوم در سمت مقابل",
+        "فلج عصب سوم در سمت ضایعه همراه با آتاکسی اندام‌های سمت مقابل",
+        "فلج عصب سوم در سمت ضایعه همراه با همی‌پلژی سمت مقابل، بدون آتاکسی",
+        "فلج نگاه عمودی همراه با Stupor و Coma"
+      ],
+      "correctIndex": 1,
+      "explanation": "پاسخ صحیح گزینه B است. Claude syndrome یک سندرم Midbrain است که با درگیری Fascicles عصب سوم و مسیرهای Cerebellar، به‌ویژه Superior cerebellar peduncle یا اتصالات آن، ایجاد می‌شود. تظاهر کلاسیک شامل Ipsilateral oculomotor palsy و Contralateral cerebellar ataxia است. درگیری هم‌زمان راه Corticospinal می‌تواند در برخی الگوهای همپوشان علائم هرمی ایجاد کند، اما ویژگی اصلی Claude syndrome آتاکسی مقابل است.",
+      "optionExplanations": [
+        "جهت علائم و الگوی متقاطع آن نادرست است؛ فلج زوج سوم معمولاً هم‌طرف ضایعه است.",
+        "صحیح؛ فلج عصب سوم هم‌طرف ضایعه و آتاکسی مخچه‌ای سمت مقابل مشخصه Claude syndrome است.",
+        "این الگو بیشتر با Weber syndrome سازگار است که در آن CN III palsy با Contralateral hemiparesis همراه می‌شود.",
+        "این توصیف به Dorsal midbrain/Parinaud syndrome یا اختلالات شدیدتر ساقه مغز نزدیک‌تر است، نه Claude syndrome."
+      ],
+      "examTip": "Claude = Ipsilateral CN III palsy + Contralateral ataxia؛ Weber = Ipsilateral CN III palsy + Contralateral hemiparesis.",
+      "examTrap": "Claude و Benedikt ممکن است در برخی منابع همپوشانی توصیفی داشته باشند؛ وجود آتاکسی مخچه‌ای را از Hemiparesis صرف تفکیک کنید.",
+      "source": "Merritt’s Neurology; Neuroanatomy of midbrain vascular syndromes; StatPearls: Brainstem Stroke."
+    },
+    {
+      "id": "ST-087",
+      "stem": "در سندرم‌های عروقی پونز، وجود کدام یافته بیشتر به نفع درگیری Medial pons است؟",
+      "options": [
+        "Vertigo",
+        "Internuclear ophthalmoplegia",
+        "Horner syndrome",
+        "Ipsilateral facial sensory loss"
+      ],
+      "correctIndex": 1,
+      "explanation": "پاسخ صحیح گزینه B است. Medial longitudinal fasciculus در بخش مدیال پونز قرار دارد و ضایعه آن می‌تواند Internuclear ophthalmoplegia ایجاد کند. درگیری Medial pons همچنین ممکن است با آسیب Corticospinal tract و Medial lemniscus همراه شود. Vertigo، Horner syndrome و اختلال حس صورت بیشتر با درگیری ساختارهای لترال پونز یا ساقه مغز ارتباط دارند.",
+      "optionExplanations": [
+        "Vertigo معمولاً با درگیری Vestibular nuclei یا اتصالات آن‌ها در ناحیه لترال ارتباط دارد.",
+        "صحیح؛ MLF در پونز مدیال قرار دارد و آسیب آن می‌تواند INO ایجاد کند.",
+        "Horner syndrome بیشتر نشانگر درگیری مسیر سمپاتیک نزولی در بخش لترال ساقه مغز است.",
+        "اختلال حس صورت معمولاً به درگیری Spinal trigeminal nucleus/tract در ناحیه لترال اشاره دارد."
+      ],
+      "examTip": "در ساقه مغز، INO را به MLF و درگیری مدیال پونز یا Midbrain مرتبط کنید.",
+      "examTrap": "هر علامت چشمی الزاماً ضایعه مدیال نیست؛ محل دقیق MLF، PPRF و Vestibular nuclei را از هم تفکیک کنید.",
+      "source": "Merritt’s Neurology; Continuum: Brainstem Stroke Syndromes; Neuroanatomy of pontine infarction."
+    },
+    {
+      "id": "ST-088",
+      "stem": "کدام عبارت درباره Cerebral vasospasm پس از Aneurysmal subarachnoid hemorrhage صحیح‌تر است؟",
+      "options": [
+        "وازواسپاسم علامت‌دار معمولاً در همان ساعات نخست پس از خونریزی آغاز می‌شود.",
+        "Transcranial Doppler به‌تنهایی آزمونی کاملاً دقیق و قطعی برای تشخیص تمام موارد است.",
+        "بار خون و لخته مجاور عروق در CT با افزایش خطر Vasospasm و Delayed cerebral ischemia ارتباط دارد.",
+        "انفارکت‌های ناشی از Delayed cerebral ischemia معمولاً منفرد و محدود به یک قلمرو هستند."
+      ],
+      "correctIndex": 2,
+      "explanation": "پاسخ صحیح گزینه C است. مقدار و توزیع خون زیرعنکبوتیه، به‌ویژه لخته‌های ضخیم در Basal cisterns و شیارهای سیلوین، با خطر بیشتر Vasospasm و Delayed cerebral ischemia ارتباط دارد. وازواسپاسم معمولاً از روزهای پس از خونریزی بروز می‌کند و خطر آن در روزهای ۳ تا ۱۴ بیشتر است. TCD ابزار مفیدی برای پایش سریالی است، اما محدودیت حساسیت، اختصاصیت و وابستگی به اپراتور دارد.",
+      "optionExplanations": [
+        "وازواسپاسم کلاسیک معمولاً بلافاصله در ساعت اول ظاهر نمی‌شود؛ شروع آن اغلب پس از چند روز است.",
+        "TCD برای پایش مفید است اما آزمون قطعی و بی‌نقص نیست و باید در زمینه بالینی و تصویربرداری تفسیر شود.",
+        "صحیح؛ بار خون و لخته مجاور شریان‌ها با خطر بالاتر وازواسپاسم و DCI ارتباط دارد.",
+        "DCI می‌تواند چندکانونی یا در قلمروهای عروقی متعدد باشد و الزاماً منفرد نیست."
+      ],
+      "examTip": "پس از aSAH، روزهای ۳ تا ۱۴ را از نظر DCI و Vasospasm با معاینه عصبی و پایش مناسب جدی بگیرید؛ Nimodipine برای بهبود پیامد عصبی توصیه می‌شود.",
+      "examTrap": "Vasospasm آنژیوگرافیک و Delayed cerebral ischemia مفاهیم مرتبط اما یکسان نیستند؛ وجود یکی همیشه به معنی وجود دیگری نیست.",
+      "source": "AHA/ASA 2023 Guideline for Aneurysmal Subarachnoid Hemorrhage; 2025 multidisciplinary aSAH consensus; NCBI Bookshelf: Subarachnoid Hemorrhage."
+    },
+    {
+      "id": "ST-089",
+      "stem": "درناژ وریدی بخش قدامی Posterior fossa عمدتاً از طریق کدام مجموعه وریدی انجام می‌شود؟",
+      "options": [
+        "Transverse-sigmoid sinus complex",
+        "Vein of Rosenthal",
+        "Petrosal venous complex / Superior petrosal sinus",
+        "Vein of Galen"
+      ],
+      "correctIndex": 2,
+      "explanation": "پاسخ صحیح گزینه C است. درناژ وریدی Posterior fossa به‌طور ساده به سه گروه تقسیم می‌شود: گروه Superior یا Galenic، گروه Posterior یا Tentorial که به Torcular می‌ریزد، و گروه Anterior یا Petrosal که بخش قدامی و سطح پتروزال مخچه، بخش‌هایی از ساقه مغز و ناحیه Cerebellopontine را به Superior petrosal sinus تخلیه می‌کند.",
+      "optionExplanations": [
+        "Transverse-sigmoid system بیشتر مسیر تخلیه نهایی جانبی و بخش‌هایی از گروه خلفی است و بهترین پاسخ برای درناژ قدامی نیست.",
+        "Vein of Rosenthal بخشی از سیستم عمقی وریدی است و درناژ اصلی قدامی Posterior fossa را انجام نمی‌دهد.",
+        "صحیح؛ Petrosal veins و Superior petrosal sinus مسیر اصلی گروه قدامی یا Petrosal هستند.",
+        "Vein of Galen مسیر گروه فوقانی Posterior fossa را تخلیه می‌کند."
+      ],
+      "examTip": "Posterior fossa venous drainage: Superior = Galenic؛ Posterior = Torcular؛ Anterior = Petrosal.",
+      "examTrap": "Vein of Galen را با Petrosal venous complex اشتباه نگیرید؛ هرکدام ناحیه متفاوتی را تخلیه می‌کنند.",
+      "source": "de Miquel et al. Posterior Fossa Venous Drainage. Frontiers in Neurology, 2021; Neuroanatomy of posterior fossa veins."
+    },
+    {
+      "id": "ST-090",
+      "stem": "بیمار مصرف‌کننده Warfarin با INR برابر ۶ دچار Intracerebral hemorrhage شده و به Neurosurgical intervention فوری نیاز دارد. کدام اقدام INR را سریع‌تر اصلاح می‌کند؟",
+      "options": [
+        "Intravenous Vitamin K به‌تنهایی",
+        "Four-factor prothrombin complex concentrate (4F-PCC)",
+        "Fresh frozen plasma به‌تنهایی",
+        "Recombinant factor VIIa به‌تنهایی"
+      ],
+      "correctIndex": 1,
+      "explanation": "پاسخ صحیح گزینه B است. در Warfarin-associated ICH، چهارعاملی PCC سریع‌ترین راه جایگزینی عوامل وابسته به Vitamin K و اصلاح INR است. باید هم‌زمان Vitamin K وریدی تجویز شود تا پس از کاهش اثر PCC، سنتز مجدد فاکتورهای انعقادی برقرار بماند. FFP در صورت عدم دسترسی به PCC قابل استفاده است، اما به حجم بیشتر و زمان آماده‌سازی/تزریق نیاز دارد.",
+      "optionExplanations": [
+        "Vitamin K به‌تنهایی برای اصلاح فوری INR کافی نیست و اثر آن با تأخیر ظاهر می‌شود.",
+        "صحیح؛ 4F-PCC سریع‌ترین اصلاح INR را فراهم می‌کند و باید با IV Vitamin K همراه شود.",
+        "FFP می‌تواند عوامل انعقادی را جایگزین کند، اما نسبت به PCC کندتر و پرحجم‌تر است.",
+        "rFVIIa جایگزین استاندارد فاکتورهای وابسته به Vitamin K نیست و درمان روتین محسوب نمی‌شود."
+      ],
+      "examTip": "Warfarin-associated ICH: stop Warfarin + 4F-PCC immediately + IV Vitamin K.",
+      "examTrap": "PCC و Vitamin K مکمل یکدیگرند؛ تجویز PCC بدون Vitamin K می‌تواند با افت مجدد فاکتورهای انعقادی همراه شود.",
+      "source": "2022 AHA/ASA Guideline for Spontaneous ICH; Neurocritical Care Society guidance on anticoagulant reversal."
+    },
+    {
+      "id": "ST-091",
+      "stem": "پدیده Upside-down vision یا وارونه دیدن محیط که گاهی در زمینه Lateral medullary (Wallenberg) syndrome گزارش می‌شود، بیش از همه با آسیب کدام مسیر یا ساختار ارتباط دارد؟",
+      "options": [
+        "Cochlear nuclei",
+        "Vestibular nuclei and otolith pathways",
+        "Labyrinth alone",
+        "Restiform body"
+      ],
+      "correctIndex": 1,
+      "explanation": "پاسخ صحیح گزینه B است. پدیده Room-tilt illusion یا وارونه دیدن محیط می‌تواند در اثر اختلال مسیرهای مرکزی Vestibular و Otolith ایجاد شود. در Wallenberg syndrome، درگیری Vestibular nuclei و ارتباطات اتولیتی می‌تواند جهت‌یابی فضایی و ادراک محور عمودی را مختل کند. این علامت اختصاصی یک هسته منفرد نیست و درگیری شبکه مرکزی وستیبولار مطرح است.",
+      "optionExplanations": [
+        "Cochlear nuclei مربوط به پردازش شنوایی هستند و مکانیسم اصلی اختلال جهت‌یابی فضایی نیستند.",
+        "صحیح؛ آسیب Vestibular nuclei و مسیرهای Otolith می‌تواند ادراک جهت و عمودیت را مختل کند.",
+        "آسیب Labyrinth محیطی ممکن است Vertigo ایجاد کند، اما در زمینه Wallenberg ضایعه مرکزی وستیبولار مطرح است.",
+        "Restiform body بخشی از Inferior cerebellar peduncle است و آسیب آن آتاکسی ایجاد می‌کند، اما توضیح مستقیم‌تر این پدیده مسیرهای اتولیتی وستیبولار است."
+      ],
+      "examTip": "Room-tilt illusion را به اختلال پردازش مرکزی Vestibular/Otolith نسبت دهید، نه صرفاً یک اختلال بینایی.",
+      "examTrap": "Upside-down vision علامت شایع یا اختصاصی Wallenberg نیست؛ گزارش آن نادر است و نباید به یک هسته منفرد محدود شود.",
+      "source": "Clinical literature on otolith manifestations in Wallenberg syndrome; reviews of room-tilt illusion and central vestibular pathways."
+    },
+    {
+      "id": "ST-092",
+      "stem": "کدام‌یک از گزینه‌های زیر درباره Brain purpura صحیح است؟",
+      "options": [
+        "وجود خون در CSF در اکثر بیماران یافته‌ای معمول است.",
+        "Focal neurological deficits معمولاً تظاهر غالب بیماری است.",
+        "Corpus callosum از محل‌های شایع Petechial hemorrhage است.",
+        "تشخیص قطعی بیماری با MRI و Gradient-echo به‌تنهایی انجام می‌شود."
+      ],
+      "correctIndex": 2,
+      "explanation": "پاسخ صحیح گزینه C است. Brain purpura یا Pericapillary encephalorrhagia یک الگوی پاتولوژیک نادر با Petechial hemorrhages متعدد و کوچک در ماده سفید است که می‌تواند Corpus callosum، Centrum semiovale و Middle cerebellar peduncles را درگیر کند. تظاهر بالینی بیشتر Diffuse encephalopathy است و CSF معمولاً فاقد خون است. تشخیص کلاسیک عمدتاً پاتولوژیک است؛ MRI حساس به خون ممکن است خونریزی‌های نقطه‌ای را نشان دهد، اما به‌تنهایی تشخیص قطعی محسوب نمی‌شود.",
+      "optionExplanations": [
+        "نادرست؛ در توصیف کلاسیک، خون در CSF دیده نمی‌شود و CSF ممکن است طبیعی باشد.",
+        "نادرست؛ تظاهر غالب معمولاً Encephalopathy منتشر است و علائم فوکال شایع یا غالب نیستند.",
+        "صحیح؛ Corpus callosum از محل‌های شناخته‌شده درگیری Petechial hemorrhages است.",
+        "نادرست؛ MRI می‌تواند ضایعات خونریزی‌دهنده کوچک را نشان دهد، اما تشخیص قطعی کلاسیک بر پایه یافته‌های پاتولوژیک است."
+      ],
+      "examTip": "Brain purpura را با Petechial hemorrhages متعدد در ماده سفید، به‌ویژه Corpus callosum، به خاطر بسپارید.",
+      "examTrap": "Brain purpura را با Hemorrhagic leukoencephalitis یا Diffuse axonal injury یکی ندانید؛ زمینه بالینی و الگوی پاتولوژیک متفاوت است.",
+      "source": "Adams and Victor’s Principles of Neurology; historical neuropathology descriptions of brain purpura and pericapillary encephalorrhagia."
+    },
+    {
+      "id": "ST-093",
+      "stem": "در بیماری با Aneurysmal subarachnoid hemorrhage و احتمال وجود چند آنوریسم، کدام یافته بالینی در کنار الگوی خونریزی در CT می‌تواند به تعیین محل آنوریسم پاره‌شده کمک کند؟",
+      "options": [
+        "وقوع Seizure به‌تنهایی",
+        "وجود علائم گذرای نورولوژیک بدون لوکالیزاسیون مشخص",
+        "وجود Hydrocephalus به‌تنهایی",
+        "محل و سمت سردرد Sentinel یا سردرد اصلی، در صورت یک‌طرفه و مشخص بودن"
+      ],
+      "correctIndex": 3,
+      "explanation": "پاسخ صحیح گزینه D است، با این محدودیت که محل سردرد فقط یک سرنخ کمکی است و دقت کافی برای تعیین قطعی محل پارگی ندارد. در برخی بیماران، درد در سمت آنوریسم یا سردرد هشداردهنده ممکن است با محل ضایعه همخوانی داشته باشد. بااین‌حال، توزیع خون در CT/CTA و در صورت لزوم DSA برای تعیین منبع خونریزی، به‌ویژه در حضور چند آنوریسم، ارزش بیشتری دارد.",
+      "optionExplanations": [
+        "تشنج می‌تواند در SAH رخ دهد، اما محل آنوریسم را به‌طور قابل اعتماد مشخص نمی‌کند.",
+        "علائم گذرا ممکن است ناشی از ایسکمی، افزایش ICP یا تحریک قشری باشند و لوکالیزاسیون قطعی نمی‌دهند.",
+        "Hydrocephalus عارضه SAH است و به‌تنهایی محل آنوریسم پاره‌شده را تعیین نمی‌کند.",
+        "صحیح‌ترین گزینه در میان موارد داده‌شده؛ سمت سردرد می‌تواند سرنخ باشد، اما باید با الگوی خونریزی و آنژیوگرافی تطبیق داده شود."
+      ],
+      "examTip": "در SAH با چند آنوریسم، الگوی خون در CT مهم‌ترین سرنخ اولیه برای منبع پارگی است؛ ACom با خون بین‌نیمکره‌ای و MCA با خون در Sylvian fissure ارتباط دارد.",
+      "examTrap": "محل سردرد Sentinel را معیار قطعی لوکالیزاسیون ندانید؛ ارزش آن محدود و کمکی است.",
+      "source": "2023 AHA/ASA Guideline for Aneurysmal SAH; contemporary reviews of aneurysmal SAH localization and imaging."
+    },
+    {
+      "id": "ST-094",
+      "stem": "در بیمار مبتلا به Brain arteriovenous malformation (AVM)، کدام ویژگی آناتومیک بیش از سایر گزینه‌ها با افزایش خطر خونریزی ارتباط دارد؟",
+      "options": [
+        "اندازه بسیار بزرگ Nidus، بیش از ۶ سانتی‌متر",
+        "محل عمقی AVM",
+        "قرارگیری در ناحیه Eloquent به‌تنهایی",
+        "همراهی با Hypertension سیستمیک به‌تنهایی"
+      ],
+      "correctIndex": 1,
+      "explanation": "پاسخ صحیح گزینه B است. محل عمقی AVM و به‌ویژه Deep venous drainage از ویژگی‌هایی هستند که با خطر بیشتر خونریزی در مطالعات مشاهده‌ای ارتباط داشته‌اند. سابقه خونریزی قبلی و وجود Associated aneurysm نیز از عوامل مهم خطرند. Eloquent location بیشتر در تعیین خطر نقص عصبی ناشی از درمان اهمیت دارد تا اینکه به‌تنهایی پیش‌بینی‌کننده قوی پارگی باشد. اندازه بزرگ Nidus نیز به‌تنهایی عامل افزایش خطر خونریزی نیست.",
+      "optionExplanations": [
+        "اندازه بزرگ Nidus به‌تنهایی خطر خونریزی را افزایش نمی‌دهد؛ در برخی مطالعات AVMهای کوچک‌تر خطر خونریزی بیشتری داشته‌اند.",
+        "صحیح؛ عمقی بودن محل و به‌ویژه تخلیه وریدی عمقی از ویژگی‌های مرتبط با خطر خونریزی هستند.",
+        "Eloquent location عمدتاً در برآورد خطر جراحی و عوارض درمان اهمیت دارد و به‌تنهایی عامل قطعی پارگی نیست.",
+        "Hypertension باید کنترل شود، اما در AVM عامل آناتومیک اختصاصی و قوی‌تر از محل عمقی محسوب نمی‌شود."
+      ],
+      "examTip": "در AVM، سابقه خونریزی، Deep location، Deep venous drainage و Associated aneurysm را در ارزیابی خطر در نظر بگیرید.",
+      "examTrap": "عامل خطر خونریزی را با عامل خطر Morbidity ناشی از درمان اشتباه نگیرید؛ Eloquent location بیشتر بر پیامد مداخله اثر دارد.",
+      "source": "Merritt’s Neurology; AHA/ASA scientific statement on brain arteriovenous malformations; contemporary AVM natural-history reviews."
+    },
+    {
+      "id": "ST-095",
+      "stem": "کدام‌یک از موارد زیر درباره Fibromuscular dysplasia (FMD) صحیح است؟",
+      "options": [
+        "اکثر موارد آن فامیلیال و با وراثت مندلی هستند.",
+        "Vertebral artery شایع‌ترین رگ درگیر در FMD است.",
+        "درمان همه موارد بدون علامت، برداشت جراحی سگمان درگیر است.",
+        "Subarachnoid hemorrhage می‌تواند در اثر پارگی Intracranial aneurysm همراه با FMD رخ دهد."
+      ],
+      "correctIndex": 3,
+      "explanation": "پاسخ صحیح گزینه D است. FMD یک بیماری غیرآترواسکلروتیک و غیرالتهابی شریان‌های متوسط است که اغلب Carotid و Renal arteries را درگیر می‌کند. بیشتر موارد اسپورادیک‌اند و تنها درصد کمی از بیماران سابقه خانوادگی مشخص دارند. FMD با Cervical artery dissection و Intracranial aneurysm همراهی دارد و پارگی آنوریسم می‌تواند به SAH منجر شود. درمان موارد بدون علامت بر اساس محل، شدت و عوارض است و Excision روتین توصیه نمی‌شود.",
+      "optionExplanations": [
+        "نادرست؛ بیشتر موارد FMD اسپورادیک‌اند و کمتر از ۵٪ در برخی مجموعه‌ها فامیلیال گزارش شده‌اند.",
+        "نادرست؛ Carotid و Renal arteries شایع‌تر از Vertebral artery درگیر می‌شوند.",
+        "نادرست؛ در موارد بدون علامت معمولاً درمان محافظه‌کارانه و کنترل عوامل خطر مطرح است؛ جراحی روتین نیست.",
+        "صحیح؛ افزایش شیوع Intracranial aneurysm در FMD می‌تواند خطر SAH ناشی از پارگی را افزایش دهد."
+      ],
+      "examTip": "در FMD به Carotid/Renal involvement، Pulsatile tinnitus، Hypertension زودرس، Cervical artery dissection و Intracranial aneurysm توجه کنید.",
+      "examTrap": "FMD را با Vasculitis اشتباه نگیرید؛ ماهیت کلاسیک آن Non-atherosclerotic و Non-inflammatory است.",
+      "source": "2025 review: Cerebrovascular fibromuscular dysplasia; systematic reviews of neurologic manifestations of FMD; international consensus on FMD."
+    },
+    {
+      "id": "ST-096",
+      "stem": "در یک بیمار بزرگسال مبتلا به Vertebral artery occlusion، کدام علت در جمعیت عمومی و به‌ویژه در سنین بالاتر از علل شایع محسوب می‌شود؟",
+      "options": [
+        "Atherosclerosis with superimposed thrombosis",
+        "Trauma",
+        "Compression by cervical spondylotic osteophytes",
+        "Spontaneous dissection"
+      ],
+      "correctIndex": 0,
+      "explanation": "پاسخ صحیح گزینه A است. در جمعیت بزرگسال و به‌ویژه سالمندان دارای عوامل خطر عروقی، Atherosclerosis و Atherothrombosis از علل مهم انسداد Vertebral artery هستند. Trauma و Dissection در افراد جوان‌تر یا پس از آسیب/حرکات گردن اهمیت بیشتری پیدا می‌کنند. Compression ناشی از Osteophytes می‌تواند در Bow hunter syndrome موجب انسداد دینامیک شریان مهره‌ای هنگام چرخش سر شود، اما علت غالب انسداد در جمعیت عمومی نیست.",
+      "optionExplanations": [
+        "صحیح؛ Atherosclerosis و Atherothrombosis از علل شایع بیماری انسدادی Vertebral artery در بزرگسالان هستند.",
+        "Trauma می‌تواند موجب Vertebral artery dissection شود، اما علت غالب در جمعیت عمومی نیست.",
+        "Osteophyte compression معمولاً در قالب Dynamic vertebral artery compression یا Bow hunter syndrome مطرح است.",
+        "Spontaneous dissection علت مهم سکته خلفی در جوانان است، اما در جمعیت عمومی و سنین بالاتر Atherosclerosis شایع‌تر است."
+      ],
+      "examTip": "در سالمند با عوامل خطر عروقی، Atherosclerosis را در اولویت قرار دهید؛ در جوان با درد گردن یا سابقه حرکت/ضربه، Dissection را بررسی کنید.",
+      "examTrap": "علت انسداد ثابت آترواسکلروتیک را با انسداد دینامیک هنگام چرخش گردن (Bow hunter syndrome) یکی ندانید.",
+      "source": "Merritt’s Neurology; NCBI Bookshelf: Vertebral Artery Dissection; reviews of vertebrobasilar atherosclerotic disease."
+    },
+    {
+      "id": "ST-097",
+      "stem": "مرد ۷۰ ساله‌ای به‌طور ناگهانی دچار ضعف و اختلال حسی سمت راست بدن همراه با Dysarthria شدید شده است. درگیری کدام شاخه قشری شریان مغزی میانی (MCA) بیش از سایر گزینه‌ها می‌تواند این الگوی حسی‌ـ‌حرکتی را توضیح دهد؟",
+      "options": [
+        "Ascending frontal artery",
+        "Rolandic (central) artery",
+        "Cortical-subcortical branches without further localization",
+        "Ascending parietal artery"
+      ],
+      "correctIndex": 1,
+      "explanation": "پاسخ صحیح گزینه B است. شاخه Rolandic یا Central artery در ناحیه شیار مرکزی، بخش‌هایی از Precentral gyrus و Postcentral gyrus را خون‌رسانی می‌کند؛ بنابراین می‌تواند هم‌زمان نواحی حرکتی و حسی را درگیر کرده و ضعف و اختلال حسی سمت مقابل ایجاد کند. Dysarthria شدید می‌تواند در اثر درگیری شبکه‌های حرکتی صورت و راه‌های کورتیکوبولبار همراه باشد، هرچند تعیین یک شاخه منفرد از روی شرح حال به‌تنهایی قطعی نیست.",
+      "optionExplanations": [
+        "Ascending frontal artery بیشتر نواحی فرونتال قدامی‌تر و بخش‌هایی از قشر حرکتی را خون‌رسانی می‌کند؛ درگیری هم‌زمان قشر حسی کمتر تیپیک است.",
+        "صحیح‌ترین گزینه؛ Rolandic artery در مجاورت شیار مرکزی، نواحی حرکتی و حسی مجاور را تأمین می‌کند.",
+        "این عبارت لوکالیزاسیون عروقی مشخصی ارائه نمی‌کند و برای سؤال شاخه‌ای مناسب نیست.",
+        "Ascending parietal artery بیشتر قشر پاریتال و نواحی حسی را خون‌رسانی می‌کند و به‌تنهایی ضعف حرکتی را کمتر توضیح می‌دهد."
+      ],
+      "examTip": "Central/Rolandic branch را با خون‌رسانی نواحی Precentral و Postcentral در مجاورت Central sulcus مرتبط کنید.",
+      "examTrap": "قلمرو شاخه‌های قشری MCA متغیر است؛ نسبت دادن الگوی بالینی به یک شاخه منفرد باید با احتیاط و با توجه به تصویربرداری انجام شود.",
+      "source": "Neuroanatomy of the Middle Cerebral Artery; Merritt’s Neurology; reviews of MCA cortical branch territories."
+    },
+    {
+      "id": "ST-098",
+      "stem": "بیماری با Thunderclap headache از صبح امروز بستری شده و Aneurysmal SAH مطرح است. کدام عبارت صحیح‌تر است؟",
+      "options": [
+        "CT scan طبیعی در هر زمانی، تشخیص SAH را رد می‌کند.",
+        "Vasospasm معمولاً در ۷۲ ساعت نخست و بلافاصله پس از خونریزی رخ می‌دهد.",
+        "Hydrocephalus فقط به‌صورت تأخیری و ۲ تا ۴ هفته پس از SAH رخ می‌دهد.",
+        "Monoparesis اندام تحتانی می‌تواند با درگیری قلمرو ACA و آنوریسم ACom همراه باشد."
+      ],
+      "correctIndex": 3,
+      "explanation": "پاسخ صحیح گزینه D است. آنوریسم Anterior communicating artery می‌تواند با خونریزی در ناحیه بین‌نیمکره‌ای و درگیری ساختارهای مجاور قلمرو ACA همراه شود؛ در نتیجه ضعف غالب اندام تحتانی ممکن است دیده شود. CT بدون کنتراست در شش ساعت نخست در شرایط مناسب حساسیت بسیار بالایی دارد، اما CT منفی پس از شش ساعت یا در شرایط نامطمئن، SAH را به‌طور قطعی رد نمی‌کند و ممکن است بررسی تکمیلی لازم باشد. Vasospasm معمولاً طی روزهای بعد، به‌ویژه روزهای ۳ تا ۱۴، رخ می‌دهد و Hydrocephalus می‌تواند زودرس یا دیررس باشد.",
+      "optionExplanations": [
+        "نادرست؛ حساسیت CT با گذشت زمان کاهش می‌یابد و در صورت شک بالینی پس از CT منفی ممکن است LP یا بررسی تکمیلی لازم باشد.",
+        "نادرست؛ Vasospasm کلاسیک معمولاً چند روز پس از SAH رخ می‌دهد، نه در ساعات نخست.",
+        "نادرست؛ Hydrocephalus می‌تواند حاد و در ساعات یا روزهای اولیه نیز ایجاد شود.",
+        "صحیح؛ درگیری Medial frontal/paracentral region در قلمرو ACA می‌تواند ضعف غالب اندام تحتانی ایجاد کند و در SAH، ACom aneurysm یکی از علل مطرح است."
+      ],
+      "examTip": "در SAH با CT منفی، زمان انجام CT را لحاظ کنید؛ پس از شش ساعت حساسیت کاهش می‌یابد و ارزیابی تکمیلی ممکن است لازم باشد.",
+      "examTrap": "Hydrocephalus را فقط عارضه دیررس ندانید؛ Acute hydrocephalus از عوارض زودرس مهم SAH است.",
+      "source": "2023 AHA/ASA Guideline for Aneurysmal SAH; contemporary reviews of SAH diagnosis and complications; NCBI Bookshelf: Cerebral Aneurysm."
+    },
+    {
+      "id": "ST-099",
+      "stem": "Anton syndrome (Cortical blindness همراه با انکار نابینایی و گاهی Confabulation) بیشتر در کدام الگوی ایسکمی شریانی دیده می‌شود؟",
+      "options": [
+        "Superior division of MCA",
+        "Inferior division of MCA",
+        "Unilateral PCA",
+        "Bilateral PCA"
+      ],
+      "correctIndex": 3,
+      "explanation": "پاسخ صحیح گزینه D است. Anton syndrome معمولاً در اثر آسیب دوطرفه قشر بینایی اولیه در Occipital lobes ایجاد می‌شود و اغلب ناشی از Bilateral PCA infarction است. بیمار دچار Cortical blindness می‌شود، اما نقص بینایی را انکار می‌کند و ممکن است برای توضیح محیط اطراف Confabulation داشته باشد.",
+      "optionExplanations": [
+        "Superior MCA بیشتر نواحی فرونتال و پاریتال لترال را درگیر می‌کند و به‌تنهایی نابینایی قشری دوطرفه ایجاد نمی‌کند.",
+        "Inferior MCA می‌تواند نواحی تمپورال و پاریتال را درگیر کند، اما الگوی کلاسیک Anton syndrome نیست.",
+        "Unilateral PCA معمولاً Homonymous hemianopia ایجاد می‌کند؛ برای Cortical blindness معمولاً درگیری دوطرفه لازم است.",
+        "صحیح؛ Bilateral occipital infarction در قلمرو دوطرفه PCA علت کلاسیک Anton syndrome است."
+      ],
+      "examTip": "Bilateral PCA infarction → bilateral occipital cortical blindness؛ اگر بیمار نابینایی را انکار کند، Anton syndrome را در نظر بگیرید.",
+      "examTrap": "Anton syndrome را با Ocular blindness یا Optic nerve disease اشتباه نگیرید؛ ضایعه در قشر بینایی است و مسیرهای قدامی ممکن است سالم باشند.",
+      "source": "NCBI Bookshelf: Posterior Cerebral Artery Stroke; StatPearls: Anton Syndrome; case reviews of bilateral PCA infarction."
+    },
+    {
+      "id": "ST-100",
+      "stem": "مرد ۴۰ ساله‌ای با Pseudobulbar palsy و اختلال شناختی پیشرونده مراجعه کرده است. سابقه Hypertension ندارد، اما سال‌ها Migraine with aura داشته است. MRI مغز ضایعات متعدد ماده سفید و درگیری Anterior temporal poles و External capsules را نشان می‌دهد. برای تأیید تشخیص محتمل CADASIL، کدام بررسی در حال حاضر انتخاب اول است؟",
+      "options": [
+        "Cerebral angiography",
+        "NOTCH3 molecular genetic testing",
+        "CSF analysis",
+        "Brain MRI with gadolinium"
+      ],
+      "correctIndex": 1,
+      "explanation": "پاسخ صحیح گزینه B است. CADASIL یک بیماری اتوزومال غالب عروق کوچک ناشی از واریانت بیماری‌زای NOTCH3 است. Migraine with aura، سکته‌های زیرقشری، اختلال شناختی، Pseudobulbar palsy و ضایعات متقارن ماده سفید در Anterior temporal poles و External capsules از سرنخ‌های مهم‌اند. تشخیص در فرد مشکوک با شناسایی واریانت بیماری‌زای NOTCH3 در آزمایش ژنتیک مولکولی تأیید می‌شود. Skin biopsy با بررسی Granular osmiophilic material یا رنگ‌آمیزی NOTCH3 در موارد منتخب، به‌ویژه وقتی تست ژنتیک قطعی نیست، کمک‌کننده است.",
+      "optionExplanations": [
+        "Cerebral angiography ممکن است عروق بزرگ را ارزیابی کند، اما CADASIL بیماری عروق کوچک است و آنژیوگرافی تشخیص مولکولی آن را تأیید نمی‌کند.",
+        "صحیح؛ شناسایی واریانت بیماری‌زای NOTCH3 روش تأییدی انتخاب اول است.",
+        "CSF معمولاً تشخیصی نیست و یافته اختصاصی برای CADASIL ندارد.",
+        "MRI بدون Gadolinium نیز الگوی تیپیک را نشان می‌دهد؛ تزریق کنتراست تشخیص ژنتیکی را تأیید نمی‌کند."
+      ],
+      "examTip": "در بیمار جوان با Migraine with aura، سکته‌های لاکونار، اختلال شناختی و Anterior temporal pole/External capsule lesions به CADASIL فکر کنید؛ تأیید با NOTCH3 testing است.",
+      "examTrap": "Skin biopsy دیگر آزمون انتخاب اول در صورت دسترسی به تست ژنتیک معتبر نیست؛ در موارد ژنتیکی نامشخص می‌تواند نقش تکمیلی داشته باشد.",
+      "source": "GeneReviews: CADASIL; NCBI Bookshelf CADASIL; contemporary molecular diagnostic reviews."
     }
   ]
 }
