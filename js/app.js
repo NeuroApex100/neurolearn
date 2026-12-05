@@ -1,3 +1,4 @@
+
 "use strict";
 
 const DATA_PATH = "data/";
@@ -66,7 +67,6 @@ function trackEvent(eventName, parameters = {}) {
     ) {
       return;
     }
-
     window.gtag("event", eventName, parameters);
   } catch (error) {
     console.warn("Analytics event could not be sent:", error);
@@ -75,7 +75,6 @@ function trackEvent(eventName, parameters = {}) {
 
 function setupAnalyticsConsent() {
   let consent = null;
-
   try {
     consent = localStorage.getItem(ANALYTICS_CONSENT_KEY);
   } catch (error) {
@@ -84,9 +83,7 @@ function setupAnalyticsConsent() {
 
   if (consent === "granted") {
     if (typeof window.gtag === "function") {
-      window.gtag("consent", "update", {
-        analytics_storage: "granted"
-      });
+      window.gtag("consent", "update", { analytics_storage: "granted" });
       window.gtag("event", "page_view");
     }
     return;
@@ -98,24 +95,12 @@ function setupAnalyticsConsent() {
   banner.id = "analyticsConsentBanner";
   banner.setAttribute("role", "dialog");
   banner.setAttribute("aria-label", "تنظیمات حریم خصوصی و آمارگیری");
-
   banner.style.cssText = [
-    "position:fixed",
-    "z-index:9999",
-    "bottom:16px",
-    "right:16px",
-    "left:16px",
-    "max-width:720px",
-    "margin:0 auto",
-    "padding:16px",
-    "background:#fff",
-    "color:#202b38",
-    "border:1px solid #dce4ee",
-    "border-radius:12px",
-    "box-shadow:0 4px 24px rgba(0,0,0,.18)",
-    "font-family:inherit",
-    "direction:rtl",
-    "line-height:1.8"
+    "position:fixed", "z-index:9999", "bottom:16px", "right:16px",
+    "left:16px", "max-width:720px", "margin:0 auto", "padding:16px",
+    "background:#fff", "color:#202b38", "border:1px solid #dce4ee",
+    "border-radius:12px", "box-shadow:0 4px 24px rgba(0,0,0,.18)",
+    "font-family:inherit", "direction:rtl", "line-height:1.8"
   ].join(";");
 
   const message = document.createElement("p");
@@ -144,14 +129,10 @@ function setupAnalyticsConsent() {
     } catch (error) {
       console.warn("Analytics consent could not be saved:", error);
     }
-
     if (typeof window.gtag === "function") {
-      window.gtag("consent", "update", {
-        analytics_storage: "granted"
-      });
+      window.gtag("consent", "update", { analytics_storage: "granted" });
       window.gtag("event", "page_view");
     }
-
     banner.remove();
   });
 
@@ -161,13 +142,9 @@ function setupAnalyticsConsent() {
     } catch (error) {
       console.warn("Analytics consent could not be saved:", error);
     }
-
     if (typeof window.gtag === "function") {
-      window.gtag("consent", "update", {
-        analytics_storage: "denied"
-      });
+      window.gtag("consent", "update", { analytics_storage: "denied" });
     }
-
     banner.remove();
   });
 
@@ -179,27 +156,18 @@ function setupAnalyticsConsent() {
 function loadSavedData() {
   try {
     const raw = localStorage.getItem(STORAGE_KEY);
-
     if (!raw) {
-      return {
-        sessions: {},
-        history: []
-      };
+      return { sessions: {}, history: [] };
     }
 
     const parsed = JSON.parse(raw);
-
     return {
       sessions: parsed.sessions || {},
       history: Array.isArray(parsed.history) ? parsed.history : []
     };
   } catch (error) {
     console.warn("Could not read saved progress:", error);
-
-    return {
-      sessions: {},
-      history: []
-    };
+    return { sessions: {}, history: [] };
   }
 }
 
@@ -209,7 +177,6 @@ function saveData() {
     renderHistory();
   } catch (error) {
     console.error("Could not save progress:", error);
-
     statusMessage.textContent =
       "ذخیره‌سازی مرورگر در دسترس نیست؛ فضای ذخیره‌سازی را بررسی کنید.";
   }
@@ -221,11 +188,7 @@ function setStatus(message) {
 
 function getQuestionList(data) {
   if (Array.isArray(data)) return data;
-
-  if (data && Array.isArray(data.questions)) {
-    return data.questions;
-  }
-
+  if (data && Array.isArray(data.questions)) return data.questions;
   return [];
 }
 
@@ -240,7 +203,6 @@ function getOptions(question) {
   if (Array.isArray(question.options)) {
     return question.options.map((option) => {
       if (typeof option === "string") return option;
-
       return option && (option.text || option.label) || "";
     });
   }
@@ -257,14 +219,10 @@ function getCorrectIndex(question) {
   if (typeof value === "string") {
     const letters = ["A", "B", "C", "D"];
     const letterIndex = letters.indexOf(value.trim().toUpperCase());
-
     if (letterIndex !== -1) return letterIndex;
 
     const number = Number(value);
-
-    if (Number.isInteger(number)) {
-      value = number;
-    }
+    if (Number.isInteger(number)) value = number;
   }
 
   if (Number.isInteger(value)) {
@@ -342,20 +300,14 @@ function startNewSession(chapter, questions) {
 
   savedData.sessions[key] = currentSession;
   saveData();
-
   trackEvent("chapter_start", {
     chapter_file: chapter.file,
     chapter_title: chapter.title
   });
-
   sessionSummary.hidden = true;
   quizSection.hidden = false;
-
   renderQuestion();
-
-  setStatus(
-    "نشست جدید آغاز شد. پیشرفت شما به‌صورت خودکار ذخیره می‌شود."
-  );
+  setStatus("نشست جدید آغاز شد. پیشرفت شما به‌صورت خودکار ذخیره می‌شود.");
 }
 
 function resumeSession(chapter, questions) {
@@ -363,9 +315,7 @@ function resumeSession(chapter, questions) {
   const session = savedData.sessions[key];
 
   if (!session || session.completed) {
-    setStatus(
-      "برای این فصل نشست نیمه‌تمامی پیدا نشد؛ یک نشست جدید شروع کنید."
-    );
+    setStatus("برای این فصل نشست نیمه‌تمامی پیدا نشد؛ یک نشست جدید شروع کنید.");
     return;
   }
 
@@ -377,7 +327,6 @@ function resumeSession(chapter, questions) {
     Math.max(Number(session.currentIndex) || 0, 0),
     Math.max(questions.length - 1, 0)
   );
-
   trackEvent("chapter_resume", {
     chapter_file: chapter.file,
     chapter_title: chapter.title
@@ -385,12 +334,8 @@ function resumeSession(chapter, questions) {
 
   sessionSummary.hidden = true;
   quizSection.hidden = false;
-
   renderQuestion();
-
-  setStatus(
-    "نشست قبلی بازیابی شد؛ می‌توانید از همان‌جا ادامه دهید."
-  );
+  setStatus("نشست قبلی بازیابی شد؛ می‌توانید از همان‌جا ادامه دهید.");
 }
 
 async function loadChapter(mode) {
@@ -403,7 +348,6 @@ async function loadChapter(mode) {
   }
 
   setStatus("در حال بارگذاری سؤالات...");
-
   loadChapterBtn.disabled = true;
   resumeBtn.disabled = true;
 
@@ -436,7 +380,6 @@ async function loadChapter(mode) {
     }
   } catch (error) {
     console.error(error);
-
     setStatus(
       "بارگذاری فصل ناموفق بود. مسیر فایل JSON و قالب آن را بررسی کنید."
     );
@@ -458,7 +401,6 @@ function renderQuestion() {
     `سؤال ${currentQuestionIndex + 1} از ${currentQuestions.length}`;
 
   const answeredCount = Object.keys(currentSession.answers).length;
-
   progressBar.style.width =
     `${Math.min(100, (answeredCount / currentQuestions.length) * 100)}%`;
 
@@ -481,15 +423,8 @@ function renderQuestion() {
 
     if (savedAnswer) {
       button.disabled = true;
-
-      if (index === correctIndex) {
-        button.classList.add("correct");
-      }
-
-      if (
-        index === savedAnswer.selectedIndex &&
-        !savedAnswer.isCorrect
-      ) {
+      if (index === correctIndex) button.classList.add("correct");
+      if (index === savedAnswer.selectedIndex && !savedAnswer.isCorrect) {
         button.classList.add("incorrect");
       }
     } else {
@@ -500,7 +435,6 @@ function renderQuestion() {
   });
 
   previousBtn.disabled = currentQuestionIndex === 0;
-
   nextBtn.textContent =
     currentQuestionIndex === currentQuestions.length - 1
       ? "مشاهده آمار نشست"
@@ -531,14 +465,12 @@ function selectAnswer(selectedIndex) {
     isCorrect,
     answeredAt: new Date().toISOString()
   };
-
   trackEvent("quiz_answer", {
     chapter_file: currentChapter ? currentChapter.file : "unknown",
     is_correct: isCorrect
   });
 
   currentSession.currentIndex = currentQuestionIndex;
-
   saveData();
   renderQuestion();
 
@@ -553,34 +485,27 @@ function showFeedback(question, savedAnswer) {
   feedbackBox.hidden = false;
 
   const correctIndex = getCorrectIndex(question);
-
   const correctText =
     correctIndex >= 0
       ? getOptions(question)[correctIndex] || ""
       : "پاسخ صحیح در فایل مشخص نشده است.";
 
   answerFeedback.textContent =
-    (savedAnswer.isCorrect
-      ? "آفرین، پاسخ شما صحیح است. "
-      : "پاسخ شما صحیح نیست. ") +
-    "پاسخ صحیح: " +
-    correctText +
-    (getExplanation(question)
-      ? "\n\n" + getExplanation(question)
-      : "");
+    (savedAnswer.isCorrect ? "آفرین، پاسخ شما صحیح است. " :
+      "پاسخ شما صحیح نیست. ") +
+    "پاسخ صحیح: " + correctText +
+    (getExplanation(question) ? "\n\n" + getExplanation(question) : "");
 
   optionExplanations.replaceChildren();
 
   getOptions(question).forEach((option, index) => {
     const explanation = getOptionExplanation(question, index);
-
     if (!explanation) return;
 
     const item = document.createElement("div");
     item.className = "option-explanation";
 
     // برچسب گزینه در ستون مستقل قرار می‌گیرد.
-    // به این ترتیب جهت متن انگلیسی یا فارسی روی جای برچسب اثر نمی‌گذارد.
     const strong = document.createElement("strong");
     strong.className = "option-explanation-label";
     strong.dir = "ltr";
@@ -588,7 +513,10 @@ function showFeedback(question, savedAnswer) {
 
     const text = document.createElement("span");
     text.className = "option-explanation-text";
-    text.dir = "auto";
+
+    // جهت پایه متن فارسی است؛ واژه‌های انگلیسی درون جمله
+    // به‌وسیله الگوریتم دوجهته مرورگر نمایش داده می‌شوند.
+    text.dir = "rtl";
     text.textContent = explanation;
 
     item.append(strong, text);
@@ -596,11 +524,8 @@ function showFeedback(question, savedAnswer) {
   });
 
   const tip = getExamTip(question);
-
   examTip.hidden = !tip;
-  examTip.textContent = tip
-    ? "نکته/تله آزمونی: " + tip
-    : "";
+  examTip.textContent = tip ? "نکته/تله آزمونی: " + tip : "";
 }
 
 function goToQuestion(index) {
@@ -608,7 +533,6 @@ function goToQuestion(index) {
 
   currentQuestionIndex = index;
   currentSession.currentIndex = index;
-
   saveData();
   renderQuestion();
 }
@@ -621,9 +545,7 @@ function calculateStats(session) {
   return {
     answered,
     correct,
-    percent: answered
-      ? Math.round((correct / answered) * 100)
-      : 0
+    percent: answered ? Math.round((correct / answered) * 100) : 0
   };
 }
 
@@ -636,7 +558,6 @@ function finishSession() {
   currentSession.completed = true;
   currentSession.finishedAt = new Date().toISOString();
   currentSession.stats = stats;
-
   trackEvent("session_complete", {
     chapter_file: currentChapter.file,
     chapter_title: currentChapter.title,
@@ -647,7 +568,6 @@ function finishSession() {
   });
 
   savedData.sessions[key] = currentSession;
-
   savedData.history.push({
     chapterFile: currentChapter.file,
     chapterTitle: currentChapter.title,
@@ -659,8 +579,7 @@ function finishSession() {
     totalQuestions: currentQuestions.length
   });
 
-  // نشست‌های تکمیل‌شده در تاریخچه نگهداری می‌شوند.
-  // نمودار فقط پنج نشست آخر را نشان می‌دهد.
+  // نشست‌های تکمیل‌شده را در تاریخچه نگه می‌داریم؛ نمودار فقط پنج مورد آخر را نشان می‌دهد.
   saveData();
 
   summaryAnswered.textContent = stats.answered;
@@ -669,9 +588,7 @@ function finishSession() {
 
   quizSection.hidden = true;
   sessionSummary.hidden = false;
-
   renderHistory();
-
   setStatus("نشست پایان یافت و آمار آن ذخیره شد.");
 }
 
@@ -684,20 +601,15 @@ function renderHistory() {
   if (!recent.length) {
     const empty = document.createElement("p");
     empty.className = "chart-empty";
-    empty.textContent =
-      "پس از تکمیل اولین نشست، نمودار اینجا نمایش داده می‌شود.";
-
+    empty.textContent = "پس از تکمیل اولین نشست، نمودار اینجا نمایش داده می‌شود.";
     sessionChart.appendChild(empty);
 
     const row = document.createElement("tr");
     const cell = document.createElement("td");
-
     cell.colSpan = 6;
     cell.textContent = "هنوز نشستی ثبت نشده است.";
-
     row.appendChild(cell);
     sessionTableBody.appendChild(row);
-
     return;
   }
 
@@ -715,15 +627,13 @@ function renderHistory() {
     const bar = document.createElement("div");
     bar.className = "chart-bar";
     bar.style.height = Math.max(2, record.percent) + "%";
-    bar.title =
-      `${record.chapterTitle}: ${record.percent} درصد`;
+    bar.title = `${record.chapterTitle}: ${record.percent} درصد`;
 
     barArea.appendChild(bar);
 
     const label = document.createElement("div");
     label.className = "chart-label";
-    label.textContent =
-      record.chapterTitle || `نشست ${index + 1}`;
+    label.textContent = record.chapterTitle || `نشست ${index + 1}`;
 
     item.append(percent, barArea, label);
     sessionChart.appendChild(item);
@@ -731,7 +641,6 @@ function renderHistory() {
 
   recent.forEach((record, index) => {
     const row = document.createElement("tr");
-
     const date = record.finishedAt
       ? new Date(record.finishedAt).toLocaleDateString("fa-IR")
       : "—";
@@ -757,8 +666,7 @@ function resumeLatestSession() {
   const unfinished = Object.values(savedData.sessions)
     .filter((session) => session && !session.completed)
     .sort((a, b) =>
-      new Date(b.startedAt || 0) -
-      new Date(a.startedAt || 0)
+      new Date(b.startedAt || 0) - new Date(a.startedAt || 0)
     )[0];
 
   if (!unfinished) {
@@ -773,21 +681,16 @@ function resumeLatestSession() {
 function downloadBackup() {
   const blob = new Blob(
     [JSON.stringify(savedData, null, 2)],
-    {
-      type: "application/json;charset=utf-8"
-    }
+    { type: "application/json;charset=utf-8" }
   );
 
   const url = URL.createObjectURL(blob);
-
   const link = document.createElement("a");
   link.href = url;
   link.download = "neurolearn-backup.json";
-
   document.body.appendChild(link);
   link.click();
   link.remove();
-
   URL.revokeObjectURL(url);
 }
 
@@ -796,22 +699,13 @@ function initialize() {
 
   chapters.forEach((chapter) => {
     const option = document.createElement("option");
-
     option.value = chapter.file;
     option.textContent = chapter.title;
-
     chapterSelect.appendChild(option);
   });
 
-  loadChapterBtn.addEventListener(
-    "click",
-    () => loadChapter("new")
-  );
-
-  resumeBtn.addEventListener(
-    "click",
-    resumeLatestSession
-  );
+  loadChapterBtn.addEventListener("click", () => loadChapter("new"));
+  resumeBtn.addEventListener("click", resumeLatestSession);
 
   previousBtn.addEventListener("click", () => {
     goToQuestion(currentQuestionIndex - 1);
@@ -829,10 +723,7 @@ function initialize() {
     const confirmed = window.confirm(
       "آیا می‌خواهید نشست را پایان دهید و آمار آن ثبت شود؟"
     );
-
-    if (confirmed) {
-      finishSession();
-    }
+    if (confirmed) finishSession();
   });
 
   backToQuizBtn.addEventListener("click", () => {
