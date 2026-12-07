@@ -2520,6 +2520,426 @@
       "examTip": "Susac syndrome را با سه‌گانه Encephalopathy، Branch retinal artery occlusion و Hearing loss به خاطر بسپارید؛ MRI می‌تواند Central callosal lesions نشان دهد.",
       "examTrap": "آنژیوگرافی طبیعی عروق بزرگ، Susac را رد نمی‌کند؛ بیوپسی عضله آزمون استاندارد تشخیص آن نیست.",
       "source": "Continuum: Susac Syndrome; reviews on Susac syndrome diagnosis and management."
+    },
+    {
+      "id": "ST-121",
+      "stem": "براساس امتیاز CHA₂DS₂-VASc، کدام بیمار مبتلا به Atrial fibrillation بیشترین امتیاز و خطر سکته ایسکمیک آمبولیک را دارد؟",
+      "options": [
+        "مرد ۷۰ ساله با سابقه Hypertension و TIA",
+        "خانم ۷۶ ساله با سابقه Hypertension و Diabetes mellitus",
+        "خانم ۷۰ ساله با سابقه Hypertension و Heart failure",
+        "مرد ۷۶ ساله با سابقه Hypertension، Hyperlipidemia و مصرف سنگین سیگار"
+      ],
+      "correctIndex": 1,
+      "explanation": "در CHA₂DS₂-VASc، سن ۷۵ سال یا بیشتر ۲ امتیاز، Hypertension یک، Diabetes mellitus یک و جنس مؤنث یک امتیاز دارد. بنابراین بیمار گزینه B امتیاز ۵ می‌گیرد. امتیاز بیمار A برابر ۴، بیمار C برابر ۴ و بیمار D برابر ۳ است؛ Hyperlipidemia و مصرف سیگار به‌تنهایی جزء اجزای امتیاز CHA₂DS₂-VASc نیستند. نکته مهم: اگر سؤال به‌طور مشخص بر CHADS₂ قدیمی تکیه کند، بیمار A و B هر دو امتیاز ۳ می‌گیرند و سؤال پاسخ یکتایی نخواهد داشت؛ به همین دلیل نام ابزار در صورت سؤال به CHA₂DS₂-VASc اصلاح شده است.",
+      "optionExplanations": [
+        "سن ۶۵ تا ۷۴ سال یک امتیاز، Hypertension یک امتیاز و سابقه TIA دو امتیاز دارد؛ مجموع ۴.",
+        "صحیح؛ سن ≥۷۵ سال دو امتیاز، Hypertension و Diabetes هرکدام یک امتیاز و جنس مؤنث یک امتیاز دارد؛ مجموع ۵.",
+        "سن ۶۵ تا ۷۴ سال، Hypertension، Heart failure و جنس مؤنث هرکدام یک امتیاز دارند؛ مجموع ۴.",
+        "سن ≥۷۵ سال دو امتیاز و Hypertension یک امتیاز دارد. Hyperlipidemia و سیگار امتیاز مستقل در این مقیاس ندارند؛ مجموع ۳."
+      ],
+      "examTip": "در CHA₂DS₂-VASc، سابقه Stroke/TIA دو امتیاز و سن ≥۷۵ سال نیز دو امتیاز دارد؛ Hyperlipidemia و سیگار جزء امتیاز نیستند.",
+      "examTrap": "CHADS₂ و CHA₂DS₂-VASc را با یکدیگر اشتباه نکنید. در CHADS₂ این سؤال اولیه دو پاسخ هم‌امتیاز داشت.",
+      "source": "2024 ESC Guidelines for the Management of Atrial Fibrillation; 2023 ACC/AHA/ACCP/HRS Guideline for Atrial Fibrillation."
+    },
+    {
+      "id": "ST-122",
+      "stem": "مرد ۷۶ ساله‌ای از یک ساعت قبل دچار Aphasia از نوع Broca و Hemiparesis راست با قدرت ۲ از ۵ شده و به اورژانس مراجعه کرده است. سابقه Hypertension و Myocardial infarction در چهار ماه قبل دارد و Aspirin، Amlodipine و Losartan مصرف می‌کند. CT scan مغز طبیعی، شمارش پلاکت ۱۵۰٬۰۰۰، قند خون ۷۰ mg/dL و فشار خون ۱۵۰/۱۰۰ mmHg است. بیمار سابقه مصرف Anticoagulant یا اختلال انعقادی ندارد، اما INR هنوز آماده نشده است. مناسب‌ترین اقدام چیست؟",
+      "options": [
+        "شروع فوری IV thrombolysis با رعایت سایر معیارهای ایمنی و بدون انتظار برای INR",
+        "انتظار برای آماده‌شدن INR و شروع IV thrombolysis فقط در صورت طبیعی بودن آن، با وجود نبود سابقه مصرف Anticoagulant یا شک به اختلال انعقادی",
+        "افزایش دوز Aspirin به‌عنوان درمان اصلی فاز حاد",
+        "اضافه‌کردن Clopidogrel و صرف‌نظر از ارزیابی برای IV thrombolysis"
+      ],
+      "correctIndex": 0,
+      "explanation": "بیمار در پنجره ۴٫۵ ساعته، دارای نقص عصبی ناتوان‌کننده (Aphasia و Hemiparesis) و CT بدون خونریزی است. فشار خون پایین‌تر از آستانه ۱۸۵/۱۱۰ mmHg، پلاکت بالاتر از ۱۰۰٬۰۰۰ و قند خون ۷۰ است؛ قند کمتر از ۶۰ باید اصلاح شود، اما عدد ۷۰ به‌تنهایی مانع IV thrombolysis نیست. مصرف Aspirin به‌تنهایی مانع درمان نیست. در فردی که Anticoagulant مصرف نمی‌کند و شک بالینی به Coagulopathy وجود ندارد، نباید درمان را برای انتظار INR به تأخیر انداخت. طبق راهنمای ۲۰۲۶ AHA/ASA، در صورت واجد شرایط بودن می‌توان از Alteplase یا Tenecteplase استفاده کرد. سابقه MI چهار ماه قبل به‌تنهایی معادل MI حاد اخیر نیست، اما وضعیت قلبی و عوارض احتمالی آن باید بررسی شود.",
+      "optionExplanations": [
+        "صحیح؛ نقص عصبی ناتوان‌کننده و زمان مناسب وجود دارد. در نبود احتمال آزمایش انعقادی غیرطبیعی، انتظار برای INR موجب اتلاف زمان درمان می‌شود.",
+        "انتظار برای INR در فرد فاقد مصرف Anticoagulant یا شک به Coagulopathy لازم نیست و می‌تواند باعث تأخیر زیان‌بار شود.",
+        "Aspirin جایگزین Reperfusion therapy در بیمار واجد شرایط IV thrombolysis نیست.",
+        "Dual antiplatelet therapy برای برخی بیماران با Stroke خفیف و غیرناتوان‌کننده مطرح است؛ این بیمار Aphasia و ضعف ناتوان‌کننده دارد."
+      ],
+      "examTip": "در بیمار واجد شرایط IV thrombolysis، درمان را برای آزمایش‌های انعقادی به تأخیر نیندازید، مگر آنکه مصرف Anticoagulant یا احتمال واقعی اختلال انعقادی وجود داشته باشد.",
+      "examTrap": "مصرف Aspirin منع مطلق IV thrombolysis نیست. قند ۷۰ mg/dL نیز با Hypoglycemia شدید (کمتر از ۶۰) یکسان نیست.",
+      "source": "2026 AHA/ASA Guideline for the Early Management of Acute Ischemic Stroke; 2026 AHA/ASA recommendations on IV thrombolysis and laboratory testing."
+    },
+    {
+      "id": "ST-123",
+      "stem": "خانم ۱۷ ساله‌ای به‌علت خونریزی لوبار در ناحیه راست Parieto-occipital بستری شده است. یک سال قبل نیز خونریزی در همان محل داشته است. سابقه Migraine with aura و تشنج فوکال از دو ماه قبل دارد. کدام ویژگی در شرح حال، بیش از بقیه وجود یک ضایعه عروقی ساختاری مانند Arteriovenous malformation (AVM) را مطرح می‌کند؟",
+      "options": [
+        "سن پایین بیمار",
+        "سابقه Migraine with aura",
+        "تکرار خونریزی لوبار در همان محل",
+        "سابقه تشنج فوکال"
+      ],
+      "correctIndex": 2,
+      "explanation": "در بیمار جوان با خونریزی لوبار عودکننده در یک محل، باید به یک ضایعه عروقی ساختاری مانند AVM یا Cavernous malformation مشکوک شد. سن پایین و تشنج فوکال نیز با AVM سازگارند و سردرد هم ممکن است دیده شود، اما تکرار خونریزی در همان محل، به‌ویژه در غیاب علل شایع خونریزی در سالمندان، قرینه مهمی برای وجود ضایعه موضعی زمینه‌ای است. بررسی با CTA/MRA و در صورت لزوم Digital subtraction angiography انجام می‌شود.",
+      "optionExplanations": [
+        "سن پایین احتمال علل ساختاری را افزایش می‌دهد، اما به‌تنهایی اختصاصی نیست.",
+        "Migraine with aura در جمعیت عمومی نیز شایع است و به‌تنهایی به نفع AVM نیست.",
+        "صحیح؛ خونریزی لوبار عودکننده در همان محل به‌شدت بررسی برای ضایعه ساختاری زمینه‌ای را ضروری می‌کند.",
+        "تشنج فوکال می‌تواند تظاهر AVM باشد، اما از تکرار خونریزی در یک محل اختصاصی‌تر نیست."
+      ],
+      "examTip": "در خونریزی لوبار در فرد جوان، به‌ویژه اگر عودکننده یا همراه تشنج فوکال باشد، AVM و Cavernoma را بررسی کنید.",
+      "examTrap": "وجود Migraine با AVM رابطه اختصاصی ندارد؛ سردرد میگرنی نباید بررسی علت ساختاری خونریزی را متوقف کند.",
+      "source": "AHA Scientific Statement on Brain Arteriovenous Malformations; reviews on the diagnostic evaluation of spontaneous intracerebral hemorrhage in young adults."
+    },
+    {
+      "id": "ST-124",
+      "stem": "مرد ۷۷ ساله‌ای طی شش ماه گذشته سه بار دچار Lobar intracerebral hemorrhage شده است. Hypertension وی با دارو کنترل بوده و بررسی انعقادی طبیعی است. MRI مغز با سکانس GRE چندین ناحیه کوچک و پراکنده با Signal loss نشان می‌دهد. کدام عبارت درباره محتمل‌ترین بیماری زمینه‌ای درست است؟",
+      "options": [
+        "رسوب Amyloid عمدتاً در Intima عروق مغزی رخ می‌دهد.",
+        "خونریزی‌ها به‌طور اختصاصی در لوب‌های فرونتال برتری دارند.",
+        "آلل APOE ε2 با خطر و شدت خونریزی لوبار مرتبط است.",
+        "ضایعات خونریزی‌دهنده عمدتاً در Deep gray nuclei و ساختارهای عمقی ساب‌کورتیکال دیده می‌شوند."
+      ],
+      "correctIndex": 2,
+      "explanation": "سن بالا، خونریزی‌های لوبار عودکننده و Cerebral microbleeds در GRE/SWI به نفع Cerebral amyloid angiopathy (CAA) است. رسوب Amyloid-β در Media و Adventitia عروق کوچک Leptomeningeal و قشری رخ می‌دهد، نه در Intima. در CAA خونریزی و Microbleedها در نواحی Lobar و Cortico-subcortical دیده می‌شوند و درگیری Deep gray nuclei کمتر به نفع CAA خالص است. هر دو APOE ε2 و ε4 با Lobar ICH مرتبط‌اند؛ ε2 به‌ویژه با Vasculopathic changes، حجم بیشتر هماتوم و پیامد بدتر ارتباط دارد.",
+      "optionExplanations": [
+        "نادرست؛ رسوب Amyloid-β عمدتاً در Media و Adventitia عروق قشری و Leptomeningeal است.",
+        "نادرست؛ CAA الگوی Lobar دارد، اما برتری اختصاصی و ثابت فرونتال ویژگی تعریف‌کننده آن نیست.",
+        "صحیح؛ APOE ε2 با خطر Lobar ICH و به‌ویژه شدت و حجم بیشتر خونریزی مرتبط گزارش شده است.",
+        "نادرست؛ Microbleedهای عمقی در Basal ganglia، Thalamus و Brainstem بیشتر به نفع Hypertensive arteriopathy هستند."
+      ],
+      "examTip": "CAA: سالمند، Lobar ICH، Cortical superficial siderosis و strictly lobar microbleeds در MRI susceptibility sequences.",
+      "examTrap": "درگیری Deep nuclei بیشتر به نفع Hypertensive arteriopathy است؛ APOE ε2 و ε4 هر دو با فنوتیپ خونریزی لوبار مرتبط‌اند، اما اثر آن‌ها یکسان نیست.",
+      "source": "International CAA Association/World Stroke Organization Scientific Statement on CAA; studies of APOE ε2 and lobar ICH."
+    },
+    {
+      "id": "ST-125",
+      "stem": "در بیماری بدون سابقه قبلی Subarachnoid hemorrhage، کدام آنوریسم اتفاقی از نظر اندازه و محل، بیشترین خطر پارگی پنج‌ساله را بر اساس عوامل اصلی PHASES دارد و نیازمند ارزیابی جدی‌تر برای مداخله است؟",
+      "options": [
+        "Saccular aneurysm به قطر ۷ میلی‌متر در Middle cerebral artery",
+        "Saccular aneurysm به قطر ۱۲ میلی‌متر در Basilar artery",
+        "Saccular aneurysm به قطر ۵ میلی‌متر در Cavernous segment شریان Internal carotid",
+        "Saccular aneurysm به قطر ۷ میلی‌متر در Posterior communicating artery"
+      ],
+      "correctIndex": 1,
+      "explanation": "در PHASES، اندازه ۱۰ تا ۱۹٫۹ میلی‌متر امتیاز بیشتری از اندازه ۷ تا ۹٫۹ میلی‌متر می‌گیرد و محل Posterior circulation، Posterior communicating و Anterior communicating در مقایسه با MCA امتیاز مکانی بالاتری دارد. آنوریسم ۱۲ میلی‌متری Basilar با توجه به اندازه بزرگ و محل گردش خون خلفی، بالاترین برآورد خطر را در میان گزینه‌های بازنویسی‌شده دارد. آنوریسم Cavernous ICA معمولاً خارج‌دورال است و خطر SAH بسیار کمتری دارد. تصمیم مداخله فقط با قطر گرفته نمی‌شود و سن، Hypertension، سابقه خانوادگی، شکل و رشد آنوریسم، بیماری‌های همراه و خطر درمان نیز اهمیت دارند.",
+      "optionExplanations": [
+        "آنوریسم MCA با قطر ۷ میلی‌متر خطر قابل‌توجهی دارد، اما امتیاز اندازه و محل آن از گزینه B کمتر است.",
+        "صحیح؛ اندازه ۱۲ میلی‌متر و قرارگیری در گردش خون خلفی، خطر پارگی را نسبت به گزینه‌های دیگر افزایش می‌دهد.",
+        "آنوریسم Cavernous ICA اغلب خارج‌دورال است و احتمال ایجاد SAH در آن بسیار پایین‌تر است؛ البته علائم فشاری و رشد می‌توانند اندیکاسیون درمان باشند.",
+        "PCom محل پرخطر محسوب می‌شود، اما قطر ۷ میلی‌متر در PHASES امتیاز اندازه کمتری از آنوریسم ۱۲ میلی‌متری Basilar دارد."
+      ],
+      "examTip": "در ارزیابی آنوریسم بدون پارگی، PHASES شامل Population، Hypertension، Age، Size، Earlier SAH و Site است؛ UIATS و رشد آنوریسم نیز در تصمیم‌گیری کمک‌کننده‌اند.",
+      "examTrap": "محل PCom و ACom پرخطر است، اما قطر و سایر عوامل باید هم‌زمان در نظر گرفته شوند. آنوریسم Cavernous ICA را با آنوریسم داخل‌دورال ICA یکسان فرض نکنید.",
+      "source": "PHASES score original pooled analysis; 2026 reviews of unruptured intracranial aneurysm rupture-risk prediction and management."
+    },
+    {
+      "id": "ST-126",
+      "stem": "خانم ۳۴ ساله‌ای با دو نوبت اختلال تکلم گذرا، Claudication و ریزش موی شدید و زودرس از چند سال قبل مراجعه کرده است. برادر وی نیز تظاهرات مشابه دارد. MRI مغز ضایعات منتشر و تقریباً قرینه در ماده سفید ساب‌کورتیکال نشان می‌دهد. کدام عبارت درباره محتمل‌ترین بیماری زمینه‌ای (CARASIL) نادرست است؟",
+      "options": [
+        "الگوی کلاسیک توارث آن Autosomal recessive است.",
+        "شیوع Migraine with aura در آن مانند CADASIL بالا و از تظاهرات شاخص بیماری است.",
+        "درگیری Anterior temporal white matter ممکن است رخ دهد، اما اختصاصی نیست.",
+        "ژن NOTCH3 معمولاً طبیعی است و بیماری با واریانت‌های دوآللی HTRA1 ارتباط دارد."
+      ],
+      "correctIndex": 1,
+      "explanation": "ترکیب Strokeهای لاکونار زودرس، Alopecia منتشر زودرس، اختلال راه‌رفتن یا Spondylosis و ضایعات متقارن ماده سفید به نفع CARASIL است. شکل کلاسیک CARASIL ناشی از واریانت‌های دوآللی HTRA1 و با الگوی Autosomal recessive است؛ NOTCH3 ژن CADASIL است و معمولاً در CARASIL طبیعی می‌ماند. درگیری Anterior temporal white matter نیز ممکن است در CARASIL دیده شود، بنابراین به‌تنهایی اختصاصی CADASIL نیست. Migraine with aura از تظاهرات شاخص CADASIL است و در CARASIL ویژگی برجسته و شایع محسوب نمی‌شود.",
+      "optionExplanations": [
+        "درست؛ CARASIL کلاسیک ناشی از جهش‌های دوآللی HTRA1 و با توارث Autosomal recessive است.",
+        "نادرست و پاسخ سؤال؛ Migraine with aura به‌ویژه با CADASIL شناخته می‌شود و ویژگی شایع و شاخص CARASIL کلاسیک نیست.",
+        "درست؛ تغییرات ماده سفید در Anterior temporal lobe و External capsule ممکن است در CARASIL هم رخ دهد.",
+        "درست؛ ژن اصلی CARASIL، HTRA1 است، نه NOTCH3."
+      ],
+      "examTip": "Alopecia زودرس و Spondylosis همراه با lacunar stroke و WMH متقارن، CARASIL را مطرح می‌کند؛ CADASIL با NOTCH3 و Migraine with aura شناخته می‌شود.",
+      "examTrap": "Anterior temporal pole involvement کاملاً اختصاصی CADASIL نیست و ممکن است در CARASIL نیز دیده شود.",
+      "source": "European Academy of Neurology Consensus Recommendations on Monogenic Cerebral Small-Vessel Diseases; GeneReviews: HTRA1-related cerebral small-vessel disease."
+    },
+    {
+      "id": "ST-127",
+      "stem": "مرد ۵۰ ساله‌ای از یک هفته قبل دچار سردرد ناگهانی و بسیار شدید همراه با سه نوبت استفراغ شده است. سردرد با شدت کمتر ادامه دارد. معاینه عصبی به‌جز Nuchal rigidity خفیف طبیعی است و CT scan مغز طبیعی گزارش شده است. از میان سکانس‌های زیر، کدام سکانس MRI برای آشکارسازی خون Subarachnoid در مرحله تحت‌حاد کمک‌کننده‌تر است؟",
+      "options": [
+        "T1-weighted",
+        "T1-weighted with gadolinium",
+        "T2-weighted",
+        "FLAIR"
+      ],
+      "correctIndex": 3,
+      "explanation": "در شک به Subarachnoid hemorrhage تحت‌حاد، FLAIR می‌تواند سیگنال غیرطبیعی خون در شیارها و Cisternها را نشان دهد و از T1 معمولی یا T1 با Gadolinium مناسب‌تر است. حساسیت سکانس‌ها با زمان تغییر می‌کند و در روزهای بعد از خونریزی، SWI یا T2*-GRE نیز بسیار مفید است؛ این سکانس‌ها در گزینه‌ها ارائه نشده‌اند. اگر شک بالینی همچنان بالا باشد، MRI منفی نیز جایگزین کامل بررسی تکمیلی مناسب و ارزیابی مایع مغزی‌نخاعی بر اساس زمان و شرایط بیمار نیست.",
+      "optionExplanations": [
+        "T1 ممکن است در مراحل خاصی از تکامل خون تغییر سیگنال نشان دهد، اما در این سؤال بهترین انتخاب نیست.",
+        "Gadolinium برای آشکارسازی خون Subarachnoid ضرورت ندارد و سکانس منتخب محسوب نمی‌شود.",
+        "T2 ممکن است تغییرات خون را نشان دهد، اما در میان گزینه‌ها FLAIR برای دیدن سیگنال خون در فضای Subarachnoid مناسب‌تر است.",
+        "صحیح؛ FLAIR می‌تواند Hyperintensity غیرطبیعی در Sulci و Cisternها را در SAH نشان دهد؛ در مرحله تحت‌حاد SWI/T2*-GRE نیز اهمیت دارد."
+      ],
+      "examTip": "در سردرد Thunderclap با CT منفی، زمان انجام CT اهمیت دارد. در MRI، FLAIR و susceptibility sequences مانند SWI/T2*-GRE به تشخیص SAH کمک می‌کنند.",
+      "examTrap": "طبیعی بودن CT یک هفته پس از شروع سردرد، SAH را با اطمینان رد نمی‌کند؛ انتخاب آزمون تکمیلی باید بر اساس زمان شروع و احتمال بالینی باشد.",
+      "source": "Japanese Guidelines for Diagnostic Imaging 2021; reviews on MRI diagnosis of acute and subacute subarachnoid hemorrhage."
+    },
+    {
+      "id": "ST-128",
+      "stem": "خانم ۵۱ ساله‌ای با Right MCA ischemic infarction مراجعه کرده است. در آنژیوگرافی گردن، نواحی متناوب تنگی و اتساع در شریان Internal carotid راست با نمای String of beads و یک ناحیه تنگی شدید دیده می‌شود. بررسی قلبی علت آمبولیک نشان نداده است. برای پیشگیری از سکته مجدد در بیماری با Fibromuscular dysplasia، کدام اقدام ارجح است؟",
+      "options": [
+        "درمان Antiplatelet همراه با کنترل فشار خون و سایر عوامل خطر",
+        "شروع روتین Anticoagulant طولانی‌مدت",
+        "Carotid endarterectomy در تمام موارد",
+        "Angioplasty یا Stenting روتین در اولین رویداد"
+      ],
+      "correctIndex": 0,
+      "explanation": "نمای String of beads در شریان گردنی به نفع Fibromuscular dysplasia (FMD) است. در بیمار دارای Stroke یا TIA مرتبط با FMD و بدون علت جایگزین، درمان ضدپلاکتی، کنترل فشار خون و اصلاح عوامل خطر توصیه می‌شود. Anticoagulation روتین صرفاً به‌دلیل FMD اندیکاسیون ندارد. Angioplasty با یا بدون Stenting ممکن است در بیمارانی با Strokeهای عودکننده علی‌رغم درمان طبی بهینه و در شرایط منتخب مطرح شود؛ مداخله روتین در اولین رویداد توصیه نمی‌شود.",
+      "optionExplanations": [
+        "صحیح؛ درمان طبی شامل Antiplatelet، کنترل فشار خون و اصلاح سبک زندگی، رویکرد اولیه معمول است.",
+        "Anticoagulation در FMD بدون Dissection یا اندیکاسیون جداگانه، درمان روتین نیست.",
+        "Carotid endarterectomy درمان معمول FMD نیست؛ ضایعه غالباً در محل غیرمعمول برای آترواسکلروز کاروتید قرار دارد.",
+        "مداخله اندوواسکولار برای موارد منتخب و به‌ویژه عود ایسکمی با وجود درمان طبی بهینه مطرح است، نه به‌صورت روتین در اولین رویداد."
+      ],
+      "examTip": "String of beads در شریان گردنی، FMD را مطرح می‌کند. در FMD همراه Stroke/TIA، Antiplatelet و کنترل فشار خون درمان پایه‌اند.",
+      "examTrap": "FMD را با Atherosclerotic carotid stenosis اشتباه نکنید؛ Revascularization در FMD معمولاً به موارد منتخب مقاوم به درمان طبی محدود می‌شود.",
+      "source": "2021 AHA/ASA Guideline for the Prevention of Stroke in Patients With Stroke and TIA; AHA/ASA Fibromuscular Dysplasia recommendations."
+    },
+    {
+      "id": "ST-129",
+      "stem": "در بیمار مبتلا به Diabetes mellitus و Hyperlipidemia که اخیراً دچار Atherosclerotic ischemic stroke شده است، کدام ترکیب از اهداف درمانی برای کنترل عوامل خطر عروقی در اغلب بیماران مناسب‌تر است؟",
+      "options": [
+        "HbA1c کمتر از ۶٪ و LDL کمتر از ۷۰ mg/dL",
+        "HbA1c کمتر از ۷٪ و LDL کمتر از ۱۰۰ mg/dL",
+        "HbA1c کمتر از ۶٪ و LDL کمتر از ۱۰۰ mg/dL",
+        "HbA1c کمتر از ۷٪ و LDL کمتر از ۷۰ mg/dL"
+      ],
+      "correctIndex": 3,
+      "explanation": "در اغلب بیماران مبتلا به Diabetes mellitus، هدف HbA1c کمتر از ۷٪ مناسب است، البته باید با توجه به سن، طول مدت دیابت، خطر Hypoglycemia و بیماری‌های همراه فردی‌سازی شود. در بیمار دارای Atherosclerotic ischemic stroke، کاهش LDL به کمتر از ۷۰ mg/dL با درمان پرقدرت کاهنده چربی (معمولاً High-intensity statin و در صورت نیاز Ezetimibe یا درمان‌های دیگر) هدف ثانویه پیشگیری مهمی است.",
+      "optionExplanations": [
+        "هدف HbA1c کمتر از ۶٪ برای همه بیماران دیابتی توصیه نمی‌شود و خطر Hypoglycemia می‌تواند افزایش یابد.",
+        "هدف LDL کمتر از ۱۰۰ mg/dL برای بسیاری از بیماران با Stroke آترواسکلروتیک از هدف پیشنهادی کمتر سخت‌گیرانه است.",
+        "هم هدف HbA1c و هم هدف LDL در این گزینه به‌صورت غیرضروری یا ناکافی انتخاب شده‌اند.",
+        "صحیح؛ HbA1c کمتر از ۷٪ برای بسیاری از بیماران دیابتی و LDL کمتر از ۷۰ mg/dL برای پیشگیری ثانویه پس از Stroke آترواسکلروتیک، اهداف متداول هستند."
+      ],
+      "examTip": "برای پیشگیری ثانویه پس از Atherosclerotic ischemic stroke، LDL کمتر از ۷۰ mg/dL را در نظر داشته باشید؛ هدف HbA1c معمولاً کمتر از ۷٪ و فردی‌سازی‌شده است.",
+      "examTrap": "کنترل بسیار سخت‌گیرانه HbA1c کمتر از ۶٪ برای همه بیماران مناسب نیست؛ Hypoglycemia خود می‌تواند خطرناک باشد.",
+      "source": "2021 AHA/ASA Guideline for Secondary Stroke Prevention; ADA Standards of Care in Diabetes."
+    },
+    {
+      "id": "ST-130",
+      "stem": "خانم ۳۲ ساله‌ای طی ماه گذشته یک نوبت دچار تاری دید گذرای چشم چپ به‌مدت حدود یک ساعت شده است. سابقه Migraine و مصرف Oral contraceptive دارد. MRI مغز چند ضایعه کوچک ایسکمیک ساب‌کورتیکال نشان می‌دهد. Platelet count و PTT طبیعی‌اند؛ Anticardiolipin IgG در یک نوبت حدود دو برابر حد نرمال گزارش شده، اما ANA، Anti-Ro و Anti-La طبیعی‌اند. مناسب‌ترین رویکرد اولیه چیست؟",
+      "options": [
+        "شروع Warfarin و تکرار Anticardiolipin دو هفته بعد",
+        "تکرار Anticardiolipin پس از حداقل ۱۲ هفته؛ تا روشن‌شدن تشخیص، درمان Antiplatelet و قطع عامل خطر استروژنی در صورت امکان",
+        "درمان Antiplatelet به‌تنهایی کافی است و نیازی به تکرار آزمایش وجود ندارد",
+        "شروع هم‌زمان Corticosteroid و Antiplatelet"
+      ],
+      "correctIndex": 1,
+      "explanation": "یک بار مثبت‌شدن Anticardiolipin برای تشخیص قطعی Antiphospholipid syndrome (APS) کافی نیست. برای اثبات پایداری آنتی‌بادی، آزمایش باید با فاصله حداقل ۱۲ هفته تکرار شود و سطح و نوع آنتی‌بادی (aCL، anti-β₂-glycoprotein I و Lupus anticoagulant) بررسی شود. در این فاصله، در صورت تأیید رویداد ایسکمیک غیرکاردیومبولیک، درمان Antiplatelet مناسب است و مصرف Oral contraceptive حاوی Estrogen باید متوقف یا جایگزین شود. در صورت تأیید APS همراه با ترومبوز شریانی، معمولاً Vitamin K antagonist مانند Warfarin بر اساس ارزیابی تخصصی مطرح می‌شود؛ شروع Warfarin بر اساس یک تست منفرد توجیه ندارد.",
+      "optionExplanations": [
+        "نادرست؛ یک تست مثبت منفرد تشخیص APS را تثبیت نمی‌کند و فاصله تکرار دو هفته کافی نیست.",
+        "صحیح؛ پایداری آنتی‌بادی باید با فاصله حداقل ۱۲ هفته تأیید شود. درمان ضدپلاکتی موقت و حذف Estrogen از اقدامات منطقی اولیه است.",
+        "در صورت یک تست مثبت، تکرار آزمایش برای رد یا تأیید APS اهمیت دارد؛ بنابراین حذف کامل پیگیری درست نیست.",
+        "Corticosteroid درمان روتین APS ترومبوتیک نیست و در نبود بیماری خودایمنی التهابی دیگر اندیکاسیون ندارد."
+      ],
+      "examTip": "برای APS، مثبت‌بودن پایدار aPL در دو نوبت با فاصله حداقل ۱۲ هفته لازم است؛ در ترومبوز شریانی همراه APS تأییدشده، Warfarin معمولاً بر DOAC ترجیح دارد.",
+      "examTrap": "تکرار آزمایش پس از دو هفته برای اثبات persistence کافی نیست. یک بار افزایش Anticardiolipin به‌تنهایی معادل APS نیست.",
+      "source": "2023 ACR/EULAR Antiphospholipid Syndrome Classification Criteria; EULAR recommendations for APS management; 2021 AHA/ASA Secondary Stroke Prevention Guideline."
+    },
+    {
+      "id": "ST-131",
+      "stem": "در بیماری که یک حمله عصبی گذرا مطرح‌کننده TIA داشته است، کدام الگوی علامتی بیش از بقیه احتمال یک TIA همودینامیک ناشی از تنگی شدید شریان کاروتید یا MCA را مطرح می‌کند و به ارزیابی فوری عروق نیاز دارد؟",
+      "options": [
+        "Dystonia گذرای اندام فوقانی و تحتانی",
+        "حرکات لرزشی نامنظم اندام فوقانی راست که با تغییر وضعیت بدن ایجاد می‌شود",
+        "Hemiparesis گذرای راست همراه اختلال تکلم به‌مدت ۱۰ دقیقه",
+        "Myoclonic jerks اندام فوقانی راست همراه اختلال تکلم"
+      ],
+      "correctIndex": 1,
+      "explanation": "Limb-shaking TIA به‌صورت حرکات کوتاه، نامنظم و گاه Jerky اندام، معمولاً با ایستادن، تغییر وضعیت، ورزش یا افت فشار خون تحریک می‌شود. این پدیده ناشی از کاهش پرفیوژن نیمکره در حضور تنگی یا انسداد شدید ICA یا MCA است و می‌تواند با Focal motor seizure اشتباه شود. شناسایی آن اهمیت دارد، زیرا ارزیابی فوری عروق و همودینامیک مغز لازم است. Hemiparesis و Aphasia گذرا نیز تظاهرات کلاسیک TIA هستند، اما توصیف گزینه B مشخصه Limb-shaking TIA است.",
+      "optionExplanations": [
+        "Dystonia گذرا تظاهر تیپیک TIA همودینامیک نیست و باید علل حرکتی دیگر بررسی شود.",
+        "صحیح؛ حرکات لرزشی گذرا و وابسته به وضعیت بدن، Limb-shaking TIA ناشی از Hypoperfusion را مطرح می‌کند.",
+        "این ترکیب یک TIA فوکال کلاسیک است و همچنان نیازمند ارزیابی فوری است، اما اختصاصی Limb-shaking TIA نیست.",
+        "Jerks همراه اختلال تکلم ممکن است ناشی از Focal seizure باشد؛ برای تمایز، ویژگی‌های حمله و بررسی عروقی/EEG اهمیت دارد."
+      ],
+      "examTip": "Limb-shaking TIA معمولاً با تغییر وضعیت، ایستادن یا فعالیت تحریک می‌شود و با Severe carotid/MCA occlusive disease ارتباط دارد.",
+      "examTrap": "هر حرکت غیرارادی گذرا را Seizure فرض نکنید؛ Hypoperfusion می‌تواند حرکات Limb-shaking ایجاد کند.",
+      "source": "Review: Transient ischaemic attacks—mimics and chameleons; contemporary reports on limb-shaking TIA and carotid occlusive disease."
+    },
+    {
+      "id": "ST-132",
+      "stem": "مرد ۵۵ ساله‌ای به‌علت Lobar intracerebral hemorrhage در ناحیه راست Fronto-parietal بستری شده است. در روز اول سطح هوشیاری در حد Stupor بوده، اما در طول بستری هیچ تشنج بالینی یا سابقه قبلی Seizure نداشته است. در مورد تجویز پیشگیرانه داروی ضدتشنج کدام رویکرد مناسب‌تر است؟",
+      "options": [
+        "تجویز دارو تا زمان ترخیص",
+        "ادامه دارو تا جذب کامل خونریزی در CT scan",
+        "تجویز دارو به‌مدت ۳ تا ۶ ماه",
+        "عدم تجویز روتین داروی ضدتشنج؛ در صورت اختلال هوشیاری نامتناسب یا نوسانی، انجام EEG مداوم را بررسی کنید"
+      ],
+      "correctIndex": 3,
+      "explanation": "در Spontaneous ICH، تجویز پیشگیرانه روتین Antiseizure medication در بیمار بدون تشنج بالینی یا الکتروگرافیک، سود اثبات‌شده‌ای برای پیشگیری از تشنج دیررس یا بهبود پیامد عملکردی ندارد. اگر اختلال هوشیاری بیش از حد مورد انتظار، پایدار یا نوسانی باشد و تشنج غیرتشنجی مطرح شود، Continuous EEG حداقل ۲۴ ساعت می‌تواند منطقی باشد. در صورت ثبت Electrographic seizure یا تشنج بالینی، درمان ضدتشنج بر اساس شرایط بیمار شروع می‌شود؛ اما صرف وجود خونریزی لوبار یا Stupor اولیه دلیل ادامه داروی پیشگیرانه نیست.",
+      "optionExplanations": [
+        "مدت ثابت تا ترخیص برای Prophylaxis بدون وقوع Seizure پشتوانه کافی ندارد.",
+        "جذب کامل هماتوم معیار ادامه داروی ضدتشنج نیست و دارو مانع اثبات‌شده‌ای برای Late seizure ایجاد نمی‌کند.",
+        "ادامه ۳ تا ۶ ماهه به‌صورت روتین توصیه نمی‌شود؛ تصمیم درمانی باید بر اساس Seizure واقعی یا شواهد EEG باشد.",
+        "صحیح؛ Prophylactic antiseizure medication در نبود شواهد تشنج توصیه نمی‌شود. در هوشیاری نامتناسب یا نوسانی، cEEG برای کشف تشنج غیرتشنجی قابل بررسی است."
+      ],
+      "examTip": "پس از ICH، تشنج بالینی یا Electrographic seizure را درمان کنید؛ اما در نبود شواهد تشنج، داروی ضدتشنج را به‌صورت روتین شروع نکنید.",
+      "examTrap": "Lobar location و نمره CAVE می‌توانند خطر تشنج دیررس را پیش‌بینی کنند، اما به‌تنهایی اندیکاسیون Prophylaxis یا ادامه دارو نیستند.",
+      "source": "2022 AHA/ASA Guideline for the Management of Spontaneous Intracerebral Hemorrhage."
+    },
+    {
+      "id": "ST-133",
+      "stem": "همه موارد زیر در مقایسه بالینی و پاراکلینیک Susac syndrome و Multiple sclerosis می‌توانند شباهت داشته باشند، به‌جز کدام مورد؟",
+      "options": [
+        "غلبه بیماری در خانم‌ها",
+        "محدوده سنی شایع در بزرگسالان جوان",
+        "الگوی یافته‌های CSF",
+        "طبیعی‌بودن معمول Conventional cerebral angiography"
+      ],
+      "correctIndex": 2,
+      "explanation": "هر دو بیماری می‌توانند در زنان جوان یا میانسال دیده شوند و Angiography عروق بزرگ مغز در بسیاری از بیماران طبیعی باشد؛ زیرا Susac syndrome عمدتاً بیماری Microangiopathy عروق کوچک است و MS نیز بیماری عروقی ماکروسکوپیک نیست. تفاوت مهم در CSF است: در MS، Oligoclonal bands و افزایش IgG index شایع‌اند، در حالی‌که در Susac افزایش Protein و گاهی Pleocytosis دیده می‌شود و OCB بسیار کم‌شیوع‌تر است.",
+      "optionExplanations": [
+        "هر دو بیماری در خانم‌ها بیشتر دیده می‌شوند؛ بنابراین این مورد می‌تواند مشابه باشد.",
+        "هر دو می‌توانند در بزرگسالان جوان بروز کنند؛ محدوده سنی هم‌پوشانی دارد.",
+        "صحیح؛ الگوی CSF متفاوت است: OCB در MS بسیار شایع‌تر از Susac syndrome است و افزایش Protein در Susac شایع است.",
+        "آنژیوگرافی متعارف عروق بزرگ مغزی در هر دو می‌تواند طبیعی باشد؛ Susac در سطح Microvascular رخ می‌دهد."
+      ],
+      "examTip": "در Susac syndrome، Encephalopathy، Branch retinal artery occlusion و Hearing loss را در کنار Central corpus callosum lesions در نظر بگیرید؛ CSF اغلب Protein بالا و OCB کم‌شیوع دارد.",
+      "examTrap": "وجود OCB به‌تنهایی تشخیص MS را قطعی نمی‌کند، اما فراوانی OCB در MS بسیار بیشتر از Susac است.",
+      "source": "Reviews differentiating Susac syndrome from multiple sclerosis; Clinical Characterization and Ancillary Tests in Susac Syndrome (2024)."
+    },
+    {
+      "id": "ST-134",
+      "stem": "مرد جوانی به‌علت Closed traumatic brain injury بستری شده و در هفته اول تشنج نداشته است. در کدام وضعیت، خطر بروز Post-traumatic epilepsy بیشتر است؟",
+      "options": [
+        "Post-traumatic amnesia به‌مدت ۳۶ ساعت و Parietal contusion، بدون سابقه خانوادگی صرع",
+        "Post-traumatic amnesia به‌مدت ۲۴ ساعت و Parietal contusion، بدون سابقه خانوادگی صرع",
+        "اختلال هوشیاری به‌مدت ۱۰ ساعت همراه Subdural hematoma و Temporal lobe contusion، با سابقه خانوادگی صرع",
+        "اختلال هوشیاری به‌مدت ۲ ساعت همراه Frontal contusion و سابقه خانوادگی صرع"
+      ],
+      "correctIndex": 2,
+      "explanation": "طولانی‌بودن Loss of consciousness، Post-traumatic amnesia و وجود ضایعات ساختاری مانند Subdural hematoma و Brain contusion از عوامل مهم خطر Post-traumatic epilepsy هستند. در گزینه C، اختلال هوشیاری طولانی (۱۰ ساعت) همراه با Subdural hematoma و Temporal lobe contusion نشان‌دهنده آسیب شدیدتر و چند عامل ساختاری هم‌زمان است. Contusion و آمنزی طولانی در گزینه A نیز خطر را بالا می‌برند، اما گزینه C چند عامل خطر مهم را با هم دارد. سابقه خانوادگی صرع به‌تنهایی عامل تعیین‌کننده اصلی نیست.",
+      "optionExplanations": [
+        "خطر بالا است؛ Post-traumatic amnesia طولانی و Contusion هر دو با افزایش خطر PTE مرتبط‌اند، اما شدت آسیب گزینه C نیز با LOC طولانی و SDH بیشتر است.",
+        "آمنزی ۲۴ ساعته و Contusion خطر را افزایش می‌دهند، اما نسبت به آمنزی طولانی‌تر و سایر عوامل شدید آسیب، خطر کمتری مطرح است.",
+        "صحیح؛ LOC بسیار طولانی، Subdural hematoma و Temporal lobe contusion از عوامل قوی خطر PTE هستند؛ سابقه خانوادگی به‌تنهایی تعیین‌کننده نیست.",
+        "Contusion خطر را افزایش می‌دهد، اما LOC کوتاه‌تر و نبود هماتوم داخل جمجمه در این گزینه احتمالاً خطر کمتری نسبت به گزینه C ایجاد می‌کند."
+      ],
+      "examTip": "عوامل مهم PTE شامل Brain contusion، Subdural/intracranial hemorrhage، Skull fracture، طولانی‌شدن LOC و Post-traumatic amnesia هستند.",
+      "examTrap": "وجود سابقه خانوادگی صرع را بیش از شدت آسیب مغزی وزن ندهید؛ گزینه‌های دارای بیش از یک عامل ساختاری و شدت بالاتر آسیب مهم‌ترند.",
+      "source": "Systematic Review and Meta-analysis: Risk Factors for Posttraumatic Epilepsy; contemporary post-traumatic epilepsy reviews."
+    },
+    {
+      "id": "ST-135",
+      "stem": "خانم ۶۸ ساله‌ای با سابقه Diabetes mellitus و Hypertension به‌علت Hemiparesis حاد از سه روز قبل مراجعه کرده است. معاینه حسی و تکلم طبیعی است. MRI مغز یک Lacunar infarct در Right internal capsule و چند ضایعه کوچک ایسکمیک ساب‌کورتیکال نشان می‌دهد. فشار خون ۱۵۰/۱۰۰ mmHg است و در بررسی فعلی یافته قلبی یا سیستمیک دیگری وجود ندارد. کدام مجموعه اقدامات برای پیشگیری ثانویه مناسب‌تر است؟",
+      "options": [
+        "Antiplatelet و کنترل عوامل خطر قلبی‌عروقی، بدون ارزیابی بیشتر علت سکته",
+        "Antiplatelet، کنترل عوامل خطر و تصویربرداری عروق گردن با Carotid ultrasound یا CTA/MRA",
+        "Antiplatelet، کنترل عوامل خطر، تصویربرداری عروق گردن و Echocardiography اجباری در همه موارد",
+        "Anticoagulant و کنترل عوامل خطر همراه با ارزیابی عروق کاروتید و ورتبرال"
+      ],
+      "correctIndex": 1,
+      "explanation": "الگوی بالینی و محل انفارکت به نفع Lacunar stroke ناشی از Small vessel disease است؛ درمان پایه شامل Antiplatelet و کنترل دقیق فشار خون، دیابت، لیپیدها و سبک زندگی است. با این حال، در ارزیابی علت Stroke، بررسی عروق گردن برای یافتن ضایعات قابل درمان توصیه می‌شود؛ در بیمار مشکوک به Lacunar stroke نیز ESO تصویربرداری عروق گردن و غربالگری AF را برای همه بیماران پیشنهاد می‌کند. Echocardiography بر اساس سن، شرح حال و یافته‌های اولیه انتخاب می‌شود و الزام همگانی ندارد. Anticoagulation بدون علت Cardioembolic یا اندیکاسیون دیگر توصیه نمی‌شود.",
+      "optionExplanations": [
+        "درمان طبی درست است، اما حذف ارزیابی عروق گردن می‌تواند باعث از دست‌رفتن علت قابل درمان شود.",
+        "صحیح؛ Antiplatelet و کنترل عوامل خطر ضروری است و ارزیابی عروق گردن در بررسی اتیولوژیک سکته لاکونار نیز توصیه می‌شود.",
+        "Echocardiography ممکن است با توجه به سن و یافته‌های اولیه لازم باشد، اما برای تمام بیماران با الگوی لاکونار الزام همگانی ندارد.",
+        "در نبود AF، داخل قلبی thrombus یا علت Cardioembolic دیگر، Anticoagulation جایگزین Antiplatelet نیست."
+      ],
+      "examTip": "در Lacunar stroke، کنترل Hypertension و Diabetes و درمان Antiplatelet اهمیت محوری دارد؛ اما بررسی عروق گردن و غربالگری AF را فراموش نکنید.",
+      "examTrap": "ظاهر لاکونار در MRI به‌تنهایی مجوز حذف ارزیابی اتیولوژیک یا شروع Anticoagulation نیست.",
+      "source": "European Stroke Organisation Guideline on Cerebral Small Vessel Disease and Lacunar Ischaemic Stroke; 2021 AHA/ASA Secondary Stroke Prevention Guideline."
+    },
+    {
+      "id": "ST-136",
+      "stem": "در مورد Intracranial infective (mycotic) aneurysm کدام عبارت صحیح‌تر است؟",
+      "options": [
+        "این آنوریسم‌ها معمولاً به‌دنبال انتشار عفونت یا Septic emboli در زمینه Infective endocarditis ایجاد می‌شوند و Staphylococcus aureus از عوامل شایع آن است.",
+        "تمام آنوریسم‌های کوچک و بدون پارگی باید فوراً با Clipping یا Coiling درمان شوند.",
+        "خطر پارگی در این آنوریسم‌ها ناچیز است و پیگیری تصویربرداری ضرورتی ندارد.",
+        "درمان آنتی‌بیوتیکی در هیچ موردی مؤثر نیست و مداخله جراحی یا اندوواسکولار برای همه بیماران الزامی است."
+      ],
+      "correctIndex": 0,
+      "explanation": "Intracranial infective aneurysm یک عارضه نادر اما بالقوه کشنده Infective endocarditis است و معمولاً در اثر Septic emboli و عفونت دیواره شریان ایجاد می‌شود؛ Staphylococcus aureus از پاتوژن‌های شایع گزارش‌شده است. این آنوریسم‌ها ممکن است پاره شوند و باعث SAH یا ICH شوند. درمان بر اساس وضعیت بیمار است: آنتی‌بیوتیک مناسب و تصویربرداری پیگیری برای بسیاری از آنوریسم‌های کوچک و بدون پارگی که رشد نمی‌کنند؛ درمان Endovascular یا جراحی برای ضایعات پاره‌شده، بزرگ، در حال رشد یا مقاوم به درمان آنتی‌بیوتیکی. DSA حساس‌ترین روش تشخیصی، به‌ویژه برای ضایعات کوچک است.",
+      "optionExplanations": [
+        "صحیح؛ این ضایعات در زمینه Infective endocarditis و Septic embolization رخ می‌دهند و S. aureus از عوامل باکتریایی مهم است.",
+        "نادرست؛ در آنوریسم کوچک و بدون پارگی که با آنتی‌بیوتیک ثابت می‌ماند، درمان محافظه‌کارانه همراه پیگیری تصویربرداری ممکن است مناسب باشد.",
+        "نادرست؛ پارگی می‌تواند رخ دهد و با SAH یا ICH همراه باشد؛ پایش دقیق ضروری است.",
+        "نادرست؛ آنتی‌بیوتیک بخش اصلی درمان است و مداخله برای موارد منتخب مانند پارگی، رشد یا عدم پاسخ به آنتی‌بیوتیک انجام می‌شود."
+      ],
+      "examTip": "در Infective endocarditis همراه با سردرد جدید، تشنج یا علائم فوکال، به Infective intracranial aneurysm فکر کنید؛ DSA برای ضایعات کوچک حساس‌تر از CTA/MRA است.",
+      "examTrap": "درمان همه موارد یکسان نیست؛ آنوریسم کوچک و پایدار ممکن است با Antibiotics و Imaging follow-up کنترل شود، اما ضایعه پاره‌شده یا در حال رشد معمولاً به مداخله نیاز دارد.",
+      "source": "2023 ESC Guidelines for the Management of Endocarditis; 2026 JCS Guideline on Infective Endocarditis; reviews of intracranial infectious aneurysms."
+    },
+    {
+      "id": "ST-137",
+      "stem": "مرد ۵۰ ساله‌ای به‌دنبال سکته مغزی از یک روز قبل دچار Hemiplegia کامل راست و Aphasia شده است. کدام عبارت درباره سیر بهبود عصبی و پیش‌آگهی او نادرست‌تر است؟",
+      "options": [
+        "شروع‌نشدن بهبود حرکتی در هفته‌های نخست معمولاً نشانه پیش‌آگهی حرکتی نامطلوب‌تر است.",
+        "برآورد دقیق‌تر پیش‌آگهی Aphasia با ارزیابی‌های سریالی در ماه‌های نخست و حوالی سه‌ماهگی بهتر می‌شود.",
+        "هر مقدار از نقص حرکتی که پس از شش ماه باقی بماند، دیگر بهبود نخواهد یافت.",
+        "باقی‌ماندن Aphasia قابل‌توجه در پنج تا شش ماهگی با احتمال بیشتر نقص پایدار همراه است، هرچند بهبود دیررس ناممکن نیست."
+      ],
+      "correctIndex": 2,
+      "explanation": "بیشترین میزان بهبود خودبه‌خودی حرکتی معمولاً در هفته‌ها و ماه‌های نخست رخ می‌دهد و پس از حدود سه تا شش ماه سرعت آن کاهش می‌یابد؛ با این حال، شش ماه یک مرز قطعی برای توقف بهبود نیست. برخی بیماران با Rehabilitation هدفمند حتی در مرحله مزمن نیز بهبود عملکردی نشان می‌دهند. شدت اولیه نقص، سن، محل و حجم ضایعه، وجود حرکات ارادی زودرس و شدت اختلال شناختی و حسی بر پیش‌آگهی اثر دارند. بهبود Aphasia نیز عمدتاً در ماه‌های نخست بیشتر است، اما بهبود دیررس ممکن است.",
+      "optionExplanations": [
+        "به‌طور کلی درست؛ عدم شروع بهبود حرکتی در هفته‌های نخست می‌تواند نشانه آسیب شدیدتر و پیش‌آگهی نامطلوب باشد، اما پیش‌بینی قطعی نیست.",
+        "درست؛ روند تغییر Aphasia در ارزیابی‌های متوالی بهتر از یک معاینه منفرد قابل پیش‌بینی است و سه‌ماهگی نقطه ارزیابی مهمی است.",
+        "نادرست و پاسخ سؤال؛ باقی‌ماندن نقص پس از شش ماه به معنای توقف قطعی بهبود نیست و بهبود عملکردی با Rehabilitation ممکن است ادامه یابد.",
+        "به‌طور کلی درست؛ تداوم Aphasia قابل‌توجه در ماه ششم پیش‌آگهی را نامطلوب‌تر می‌کند، اما بهبود فراتر از شش ماه نیز گزارش شده است."
+      ],
+      "examTip": "بیشترین بهبود خودبه‌خودی پس از Stroke در سه ماه نخست است، اما Recovery می‌تواند بعد از شش ماه نیز ادامه یابد؛ به‌ویژه عملکرد و توان‌بخشی را از سیر عصبی جدا کنید.",
+      "examTrap": "شش ماه را به‌عنوان سقف قطعی Recovery در نظر نگیرید؛ کاهش سرعت بهبود با توقف کامل آن متفاوت است.",
+      "source": "Contemporary reviews of stroke recovery and neurorehabilitation; 2026 neuroprognostication review in acute ischemic stroke."
+    },
+    {
+      "id": "ST-138",
+      "stem": "مرد ۵۰ ساله‌ای که به‌علت TIA بستری شده است، ناگهان دچار سردرد، استفراغ، خواب‌آلودگی و تشنج می‌شود. فشار خون از ۱۲۰/۸۰ به ۲۲۰/۱۱۰ mmHg افزایش یافته است. CT scan مغز نواحی Hypodensity در قسمت خلفی هر دو نیمکره نشان می‌دهد و CSF از نظر فشار و خونریزی طبیعی است. تشخیص Posterior reversible encephalopathy syndrome (PRES) مطرح است. کدام اقدام را در درمان توصیه نمی‌کنید؟",
+      "options": [
+        "تزریق Dexamethasone به‌عنوان درمان اختصاصی ادم",
+        "کنترل فشار خون با داروی وریدی قابل تنظیم مانند Labetalol",
+        "کاهش تدریجی فشار خون به محدوده حدود ۱۵۰/۱۰۰ mmHg در صورت تحمل بیمار",
+        "کاهش کنترل‌شده Mean arterial pressure حدود ۲۰ تا ۲۵ درصد در ساعات نخست"
+      ],
+      "correctIndex": 0,
+      "explanation": "شرح حال و درگیری غالب نواحی خلفی مغز به نفع PRES است. درمان اصلی، حذف یا اصلاح عامل محرک، کنترل تشنج و کاهش کنترل‌شده فشار خون با داروی وریدی قابل تنظیم مانند Labetalol یا Nicardipine است. معمولاً کاهش اولیه Mean arterial pressure حدود ۲۰ تا ۲۵ درصد توصیه می‌شود و باید از افت ناگهانی فشار و کاهش پرفیوژن مغز اجتناب کرد. Corticosteroid مانند Dexamethasone درمان اختصاصی PRES نیست و برای کاهش ادم وازوژنیک آن توصیه روتین ندارد.",
+      "optionExplanations": [
+        "صحیح؛ Dexamethasone درمان استاندارد PRES نیست و سود اثبات‌شده‌ای برای کنترل ادم وازوژنیک ندارد.",
+        "Labetalol وریدی می‌تواند برای کنترل تدریجی و قابل تنظیم فشار خون به‌کار رود.",
+        "این هدف می‌تواند با کاهش حدود ۲۰ تا ۲۵ درصدی MAP سازگار باشد، به شرط پایش دقیق و اجتناب از افت ناگهانی فشار.",
+        "کاهش کنترل‌شده MAP در ساعات نخست، رویکرد معمول در hypertensive emergency و PRES است؛ نباید فشار به‌سرعت طبیعی شود."
+      ],
+      "examTip": "در PRES، درمان اصلی کنترل تدریجی BP، درمان Seizure و حذف عامل محرک است؛ ادم معمولاً Vasogenic و غالباً برگشت‌پذیر است.",
+      "examTrap": "PRES را با Stroke ایسکمیک یا ICH اشتباه نکنید و فشار خون را ناگهانی به محدوده طبیعی پایین نیاورید؛ Steroid درمان معمول نیست.",
+      "source": "Reviews on Posterior Reversible Encephalopathy Syndrome; AHA/ASA guidance on hypertensive emergency and acute neurologic complications."
+    },
+    {
+      "id": "ST-139",
+      "stem": "مرد ۴۵ ساله‌ای دچار Non-lacunar cryptogenic ischemic stroke شده است. بررسی کامل شامل پایش طولانی‌مدت ریتم قلب و ارزیابی عروق، علت دیگری نشان نداده است. در Echocardiography یک PFO بزرگ دیده می‌شود و بررسی DVT در وریدهای گردن و اندام‌ها منفی است. بیمار منع مصرف داروی ضدپلاکتی ندارد. مناسب‌ترین درمان برای بیمار منتخب با احتمال بالای PFO-associated stroke چیست؟",
+      "options": [
+        "Aspirin به‌تنهایی و بدون بررسی امکان بستن PFO",
+        "Warfarin طولانی‌مدت صرفاً به‌علت وجود PFO",
+        "بستن PFO بدون درمان ضدپلاکتی پس از مداخله",
+        "بستن Transcatheter PFO همراه با درمان Antiplatelet"
+      ],
+      "correctIndex": 3,
+      "explanation": "در بیمار ۱۸ تا ۶۰ ساله با سکته غیرلاکونار با علت نامشخص پس از ارزیابی کامل و PFO که از نظر بالینی احتمالاً مرتبط با Stroke است، بستن ترانس‌کاتتر PFO همراه با درمان ضدپلاکتی می‌تواند خطر عود Stroke را کاهش دهد. شانت بزرگ و وجود Atrial septal aneurysm در مطالعات با بیشترین سود همراه بوده‌اند، اما انتخاب باید با توجه به PASCAL/RoPE و ارزیابی مشترک نورولوژی و قلب انجام شود. PFO به‌تنهایی اندیکاسیون Warfarin نیست و اگر اندیکاسیون مستقل Anticoagulation مانند AF یا DVT وجود نداشته باشد، درمان طولانی‌مدت ضدانعقادی روتین توصیه نمی‌شود.",
+      "optionExplanations": [
+        "Aspirin می‌تواند برای بیمارانی که کاندید بستن نیستند مناسب باشد، اما در بیمار منتخب با PFO-associated stroke باید امکان Closure بررسی شود.",
+        "وجود PFO به‌تنهایی دلیل Warfarin نیست؛ Anticoagulation در صورت وجود اندیکاسیون دیگری مطرح می‌شود.",
+        "پس از بستن PFO، درمان ضدپلاکتی بر اساس پروتکل و مدت توصیه‌شده ضروری است؛ Closure بدون درمان ضدپلاکتی پاسخ مناسب نیست.",
+        "صحیح؛ در بیمار منتخب ۱۸ تا ۶۰ ساله با سکته غیرلاکونار cryptogenic و PFO محتمل‌السبب، بستن ترانس‌کاتتر همراه Antiplatelet توصیه می‌شود."
+      ],
+      "examTip": "بستن PFO برای همه بیماران مناسب نیست؛ بیشترین شواهد در سن ۱۸ تا ۶۰ سال، سکته غیرلاکونار با علت نامشخص پس از بررسی کامل و PFO محتمل‌السبب وجود دارد.",
+      "examTrap": "PFO بزرگ به‌تنهایی مساوی اندیکاسیون Warfarin یا Closure همگانی نیست؛ ارتباط علّی PFO با سکته باید سنجیده شود.",
+      "source": "2024 European Stroke Organisation Guideline on PFO after stroke; 2021 AHA/ASA Secondary Stroke Prevention Guideline; SCAI PFO Guideline."
+    },
+    {
+      "id": "ST-140",
+      "stem": "مرد ۶۵ ساله‌ای به‌علت شنیدن Carotid bruit بررسی شده است. در Carotid duplex ultrasound تنگی ۷۰٪ شریان Internal carotid راست گزارش می‌شود. بیمار هیچ سابقه TIA یا Stroke ندارد و MRI مغز طبیعی است. با توجه به شواهد جدید در تنگی شدید بدون علامت کاروتید، کدام رویکرد مناسب‌تر است؟",
+      "options": [
+        "انجام MRI معمولی گردن و تعبیه Stent در تمام مواردی که تنگی ۷۰٪ تأیید شود.",
+        "تأیید درجه تنگی با CTA یا MRA، اجرای Intensive medical therapy و بررسی انتخابی Carotid artery stenting در مرکز باتجربه پس از تصمیم‌گیری مشترک.",
+        "انجام CTA و انجام Carotid endarterectomy برای تمام بیماران با تنگی ۷۰٪، مستقل از درمان طبی فشرده.",
+        "پیگیری سونوگرافی هر ۶ تا ۱۲ ماه بدون شروع درمان طبی فشرده یا کنترل عوامل خطر."
+      ],
+      "correctIndex": 1,
+      "explanation": "در تنگی شدید بدون علامت کاروتید، درمان طبی فشرده شامل کنترل LDL، فشار خون، دیابت، ترک سیگار و درمان ضدپلاکتی در صورت اندیکاسیون، پایه مدیریت است و شدت تنگی گزارش‌شده با Duplex باید در صورت تصمیم به مداخله با CTA یا MRA تأیید شود. در کارآزمایی CREST-2 که در ۲۰۲۵ منتشر و در ۲۰۲۶ در NEJM چاپ شد، در بازوی Stenting، افزودن Carotid stenting به Intensive medical management نسبت به درمان طبی تنها، میزان پیامد اصلی چهار‌ساله را کاهش داد؛ در بازوی جداگانه Endarterectomy، تفاوت معنی‌داری با درمان طبی تنها مشاهده نشد. این نتایج به معنی برتری مستقیم Stenting بر Endarterectomy در مقایسه head-to-head نیست و انتخاب باید در بیمار منتخب، مرکز باتجربه و با توجه به خطر پیرامداخله‌ای و ترجیح بیمار انجام شود.",
+      "optionExplanations": [
+        "MRI معمولی گردن روش تأیید استاندارد شدت تنگی نیست و Stenting برای همه بیماران بدون علامت به‌صورت خودکار توصیه نمی‌شود.",
+        "صحیح؛ شدت تنگی باید با CTA/MRA در صورت بررسی مداخله تأیید شود، Intensive medical therapy ضروری است و CAS در بیماران منتخب در مرکز مجرب قابل بررسی است.",
+        "CEA در کارآزمایی CREST-2 نسبت به درمان طبی فشرده بهبود معنی‌دار پیامد اصلی را نشان نداد؛ بنابراین انجام روتین آن برای همه بیماران ۷۰٪ بدون علامت قابل توصیه نیست.",
+        "پیگیری تصویربرداری به‌تنهایی کافی نیست؛ کنترل شدید عوامل خطر و درمان طبی باید از ابتدا انجام شود."
+      ],
+      "examTip": "CREST-2: در تنگی ≥۷۰٪ بدون علامت، CAS همراه Intensive medical management در مقایسه با درمان طبی تنها پیامد اصلی را کاهش داد؛ در بازوی جداگانه CEA سود معنی‌دار آماری نشان نداد.",
+      "examTrap": "نتیجه CREST-2 مقایسه مستقیم CAS با CEA نیست. نتیجه را به همه بیماران تعمیم ندهید؛ کیفیت مرکز، خطر پیرامداخله‌ای، آناتومی و انتخاب بیمار اهمیت دارند.",
+      "source": "CREST-2 Investigators. Medical Management and Revascularization for Asymptomatic Carotid Stenosis. N Engl J Med. 2026;394:219–231 (published online November 21, 2025); 2026 AHA/ASA Guideline context."
     }
   ]
 }
