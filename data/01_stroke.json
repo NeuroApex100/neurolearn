@@ -2940,6 +2940,426 @@
       "examTip": "CREST-2: در تنگی ≥۷۰٪ بدون علامت، CAS همراه Intensive medical management در مقایسه با درمان طبی تنها پیامد اصلی را کاهش داد؛ در بازوی جداگانه CEA سود معنی‌دار آماری نشان نداد.",
       "examTrap": "نتیجه CREST-2 مقایسه مستقیم CAS با CEA نیست. نتیجه را به همه بیماران تعمیم ندهید؛ کیفیت مرکز، خطر پیرامداخله‌ای، آناتومی و انتخاب بیمار اهمیت دارند.",
       "source": "CREST-2 Investigators. Medical Management and Revascularization for Asymptomatic Carotid Stenosis. N Engl J Med. 2026;394:219–231 (published online November 21, 2025); 2026 AHA/ASA Guideline context."
+    },
+    {
+      "id": "ST-141",
+      "stem": "مرد ۵۰ ساله‌ای به‌علت ضعف گذرای سمت چپ بستری شده است. Carotid duplex و DSA تنگی ۸۰٪ در ابتدای Right internal carotid artery و تنگی ۵۰٪ در Left internal carotid artery را نشان می‌دهند. Echocardiography، EF برابر ۲۰٪ گزارش می‌کند. بیمار Hypertension مزمن دارد و فقط داروهای کنترل فشار خون مصرف می‌کند. مناسب‌ترین راهبرد برای پیشگیری از سکته مجدد در سمت علامت‌دار کدام است؟",
+      "options": [
+        "درمان طبی فشرده شامل Antiplatelet و کنترل عوامل خطر، بدون بررسی Revascularization",
+        "تجویز Clopidogrel به‌تنهایی و صرف‌نظر از مداخله عروقی",
+        "Carotid endarterectomy سمت راست، بدون توجه به خطر قلبی-جراحی",
+        "Carotid artery stenting سمت راست همراه با درمان طبی فشرده، پس از ارزیابی تیمی"
+      ],
+      "correctIndex": 3,
+      "explanation": "بیمار دارای TIA هم‌خوان با Right ICA و تنگی شدید علامت‌دار ۸۰٪ است؛ بنابراین در صورت امکان، Revascularization علاوه بر درمان طبی فشرده مطرح می‌شود. EF برابر ۲۰٪ (کمتر از ۳۰٪) یک عامل مهم خطر بالای جراحی باز و بیهوشی است. در بیمار منتخب که خطر جراحی CEA بالا ارزیابی شود و از نظر آناتومی و ریسک اندوواسکولار مناسب باشد، Carotid artery stenting می‌تواند بر CEA ترجیح داده شود. این تصمیم باید با ارزیابی Heart failure، خطر پیرامداخله‌ای، آناتومی قوس آئورت و تجربه مرکز گرفته شود. Antiplatelet، High-intensity statin و کنترل دقیق فشار خون و سایر عوامل خطر نیز ضروری‌اند.",
+      "optionExplanations": [
+        "درمان طبی فشرده برای همه بیماران لازم است، اما در تنگی شدید علامت‌دار، در صورت قابل قبول بودن خطر مداخله، صرف‌نظر از Revascularization مناسب نیست.",
+        "Clopidogrel یکی از گزینه‌های Antiplatelet است، ولی به‌تنهایی جایگزین ارزیابی برای بازکردن تنگی ۸۰٪ علامت‌دار نمی‌شود.",
+        "CEA درمان استاندارد بسیاری از بیماران با تنگی علامت‌دار شدید است، اما EF بسیار پایین خطر جراحی را افزایش می‌دهد و باید گزینه اندوواسکولار در تیم چندتخصصی بررسی شود.",
+        "صحیح؛ با LVEF برابر ۲۰٪ بیمار در گروه خطر بالای جراحی قرار می‌گیرد و در صورت مناسب بودن شرایط، CAS همراه درمان طبی فشرده قابل ترجیح است."
+      ],
+      "examTip": "در symptomatic carotid stenosis، شدت تنگی، زمان از رویداد، سن، آناتومی و خطر پیرامداخله‌ای را با هم بسنجید؛ LVEF کمتر از ۳۰٪ می‌تواند بیمار را در گروه high surgical risk قرار دهد.",
+      "examTrap": "CAS برای هر بیمار با EF پایین به‌طور خودکار مناسب نیست؛ ارزیابی آناتومی، خطر سکته حین Stenting و تجربه مرکز ضروری است. درمان طبی فشرده در هر حال باید انجام شود.",
+      "source": "2024 ESC Guidelines for the Management of Peripheral Arterial and Aortic Diseases; AHA/ASA Guidelines for Secondary Stroke Prevention."
+    },
+    {
+      "id": "ST-142",
+      "stem": "کدام عبارت در رابطه با Antiphospholipid syndrome صحیح‌تر است؟",
+      "options": [
+        "Ischemic stroke از مهم‌ترین و شایع‌ترین تظاهرات عصبی مرکزی این سندرم است.",
+        "Migraine در این بیماری به‌طور قطعی اثر محافظتی در برابر سکته مغزی دارد.",
+        "VDRL در بیش از نیمی از بیماران مبتلا به این سندرم مثبت است.",
+        "تمام سکته‌های مرتبط با این سندرم منحصراً به‌علت تشکیل لخته مستقیم در شریان‌های مغزی توسط آنتی‌بادی‌ها ایجاد می‌شوند."
+      ],
+      "correctIndex": 0,
+      "explanation": "درگیری عروقی مغز، به‌ویژه Ischemic stroke و نیز TIA، از تظاهرات مهم نورولوژیک APS است و در بسیاری از مجموعه‌ها Stroke شایع‌ترین تظاهر ثبت‌شده CNS بوده است. سردرد و Migraine نیز ممکن است دیده شوند، اما نقش مستقل و قطعی آن‌ها در ایجاد Stroke روشن نیست. Anticardiolipin antibodies می‌توانند باعث Biologic false-positive VDRL شوند، اما این یافته در اکثریت بیماران وجود ندارد. پاتوژنز ترومبوز در APS پیچیده است و مسیرهای اندوتلیال، پلاکتی، کمپلمان و منابع آمبولیک قلبی نیز نقش دارند.",
+      "optionExplanations": [
+        "صحیح؛ Stroke شایع‌ترین تظاهر CNS در بسیاری از cohortهاست و TIA نیز از تظاهرات شناخته‌شده است.",
+        "Migraine در APS گزارش می‌شود، اما نه اثر محافظتی اثبات‌شده دارد و نه باید آن را عامل مستقل قطعی سکته دانست.",
+        "VDRL می‌تواند به‌علت واکنش متقاطع با cardiolipin به‌صورت کاذب مثبت شود، ولی این اتفاق در اقلیتی از بیماران گزارش شده است، نه اکثریت.",
+        "مکانیسم APS صرفاً تشکیل لخته مستقیم در شریان مغزی نیست؛ اختلالات اندوتلیال، فعال‌شدن پلاکت و کمپلمان، microvascular thrombosis و درگیری دریچه‌های قلبی نیز اهمیت دارند."
+      ],
+      "examTip": "در APS، Stroke/TIA وریدی یا شریانی ممکن است رخ دهد؛ آنتی‌بادی‌های معیار شامل Lupus anticoagulant، anticardiolipin و anti-β2-glycoprotein I هستند.",
+      "examTrap": "VDRL مثبت کاذب یک سرنخ کلاسیک است، اما در همه یا حتی اکثریت بیماران دیده نمی‌شود؛ همچنین Migraine را با تظاهر ترومبوتیک قطعی اشتباه نکنید.",
+      "source": "Neurologic Manifestations of the Antiphospholipid Syndrome: An Update. Curr Neurol Neurosci Rep. 2021; Prevalence and Prognosis of CNS Manifestations in APS. Sci Rep. 2023."
+    },
+    {
+      "id": "ST-143",
+      "stem": "مرد ۴۰ ساله‌ای با سردرد ناگهانی بسیار شدید و مختصر افت هوشیاری از یک ساعت قبل به اورژانس آورده شده است. سفتی گردن دارد و با شک به Subarachnoid hemorrhage (SAH)، در ساعت اول LP انجام می‌شود؛ CSF خونی است، Xanthochromia منفی و Protein طبیعی گزارش می‌شود. چهار روز بعد بیمار تب ۳۸ درجه پیدا می‌کند و LP مجدد Xanthochromia مثبت، Pleocytosis نوتروفیلیک و Glucose کمتر از ۴۰ mg/dL نشان می‌دهد. کدام یافته با SAH به‌تنهایی کمتر مطابقت دارد و باید به‌دنبال علت دیگری نیز برای آن بود؟",
+      "options": [
+        "منفی بودن Xanthochromia در LP انجام‌شده طی ساعت اول",
+        "وجود Pleocytosis همراه با کاهش واضح Glucose در LP دوم",
+        "مثبت شدن Xanthochromia در LP چهار روز پس از شروع سردرد",
+        "طبیعی بودن Protein در نمونه بسیار زودهنگام LP اول"
+      ],
+      "correctIndex": 1,
+      "explanation": "Xanthochromia برای تشکیل شدن به زمان نیاز دارد؛ بنابراین در LP بسیار زودهنگام ممکن است منفی باشد، اما معمولاً تا ۱۲ ساعت پس از خونریزی آشکار می‌شود و در روز چهارم انتظار مثبت بودن آن وجود دارد. در SAH ممکن است CSF دارای RBC و Pleocytosis التهابی باشد و Protein نیز افزایش یابد؛ بااین‌حال، کاهش واضح CSF glucose همراه با تب و نوتروفیلیک pleocytosis یافته‌ای نیست که به‌سادگی به SAH نسبت داده شود و باید عفونت CNS یا Meningitis نیز بررسی شود. پروتئین طبیعی در LP بسیار زودهنگام، SAH را رد نمی‌کند.",
+      "optionExplanations": [
+        "درست و قابل انتظار است؛ در ساعات نخست پس از خونریزی ممکن است هنوز Bilirubin کافی برای ایجاد Xanthochromia تشکیل نشده باشد.",
+        "صحیح؛ Pleocytosis می‌تواند در SAH دیده شود، اما Hypoglycorrhachia واضح به‌ویژه همراه تب، احتمال عفونت یا التهاب دیگر را مطرح می‌کند و نباید صرفاً به SAH نسبت داده شود.",
+        "درست و مورد انتظار است؛ پس از چند روز Xanthochromia معمولاً قابل تشخیص است.",
+        "طبیعی بودن Protein در ساعات ابتدایی ممکن است رخ دهد و به‌تنهایی علیه SAH نیست."
+      ],
+      "examTip": "زمان انجام LP را در تفسیر Xanthochromia لحاظ کنید: در ساعات اولیه ممکن است منفی باشد؛ پس از حدود ۱۲ ساعت حساسیت آن به‌طور قابل توجهی افزایش می‌یابد.",
+      "examTrap": "وجود خون در CSF نباید باعث شود تمام تغییرات بعدی، به‌ویژه تب و Hypoglycorrhachia، بدون بررسی به SAH نسبت داده شوند.",
+      "source": "Neurocritical Care Society. Emergency Neurological Life Support: Subarachnoid Hemorrhage Protocol; Guidelines for Lumbar Puncture and CSF Analysis."
+    },
+    {
+      "id": "ST-144",
+      "stem": "بر اساس فرضیه کلاسیک ارتباط محل ضایعه مغزی با Post-stroke depression، کدام ناحیه به‌طور سنتی با احتمال بیشتر افسردگی پس از سکته مرتبط دانسته شده است؟",
+      "options": [
+        "Right posterior cerebral artery territory",
+        "Brainstem",
+        "Left anterior cerebral/frontal region",
+        "Cerebellar vermis"
+      ],
+      "correctIndex": 2,
+      "explanation": "در فرضیه کلاسیک Robinson، ضایعات نیمکره چپ، به‌خصوص نواحی فرونتال قدامی چپ، با احتمال بیشتر Post-stroke depression مرتبط دانسته می‌شدند. بااین‌حال، شواهد بعدی یکدست نیستند و یک Systematic review و Meta-analysis بزرگ، ارتباط قابل اتکایی میان محل ضایعه و افسردگی پس از سکته نشان نداده است. بنابراین گزینه C پاسخ سنتی و آزمونی است، نه یک رابطه قطعی پذیرفته‌شده در همه مطالعات.",
+      "optionExplanations": [
+        "در فرضیه کلاسیک، ضایعات راست خلفی با افسردگی بیش از ضایعات چپ قدامی ارتباط نداشتند؛ هرچند شواهد کلی محل ضایعه متناقض است.",
+        "Brainstem محل کلاسیک مطرح‌شده در فرضیه اولیه نیست.",
+        "صحیح؛ Left anterior/frontal lesion محل کلاسیک مرتبط با Post-stroke depression در فرضیه تاریخی است، ولی این ارتباط در مطالعات بعدی به‌طور پایدار تأیید نشده است.",
+        "Cerebellar vermis محل کلاسیک این فرضیه نیست؛ ضایعات مخچه‌ای می‌توانند اختلالات عاطفی ایجاد کنند، اما پاسخ مرسوم این سؤال نیست."
+      ],
+      "examTip": "برای آزمون‌های کلاسیک، Left anterior/frontal lesion را با Post-stroke depression به خاطر بسپارید؛ در بالین، عوامل روانی‌اجتماعی، شدت سکته و سابقه افسردگی نیز مهم‌اند.",
+      "examTrap": "محل ضایعه به‌تنهایی پیش‌بینی‌کننده قابل اتکای افسردگی پس از سکته نیست؛ متاآنالیزها رابطه ثابت چپ/راست یا قدامی/خلفی را تأیید نکرده‌اند.",
+      "source": "Carson AJ et al. Depression after stroke and lesion location: a systematic review. Lancet. 2000."
+    },
+    {
+      "id": "ST-145",
+      "stem": "مرد ۶۴ ساله مبتلا به Diabetes mellitus و Hypertension از چهار ساعت قبل دچار افتادگی پلک راست و اختلال حرکات چشم راست شده است؛ چشم راست به داخل، بالا و پایین حرکت نمی‌کند. هم‌زمان در سمت چپ Tremor و اختلال Finger-to-nose و Babinski مثبت وجود دارد. ضایعه DWI-MRI در کدام ناحیه محتمل‌تر است؟",
+      "options": [
+        "Right midbrain tegmentum",
+        "Left midbrain tegmentum",
+        "Right midbrain tectum",
+        "Left midbrain tectum"
+      ],
+      "correctIndex": 0,
+      "explanation": "فلج عصب سوم در سمت ضایعه همراه با Tremor و Ataxia اندام مقابل و علائم راه هرمی، نشان‌دهنده درگیری Midbrain tegmentum است؛ درگیری Red nucleus و Superior cerebellar peduncle موجب لرزش/آتاکسی سمت مقابل می‌شود و درگیری Fibers of oculomotor nerve فلج عصب سوم همان سمت را ایجاد می‌کند. این الگو با Benedikt syndrome یا همپوشانی سندرم‌های tegmental midbrain مطابقت دارد. ضایعه سمت راست است، زیرا CN III palsy در سمت راست است.",
+      "optionExplanations": [
+        "صحیح؛ Right midbrain tegmentum می‌تواند CN III fascicles و مسیرهای cerebellothalamic و corticospinal را درگیر کند و علائم متقاطع ایجاد کند.",
+        "ضایعه چپ باید انتظار فلج CN III چپ ایجاد کند، نه راست.",
+        "Tectum عمدتاً شامل Superior و Inferior colliculi است و محل اصلی درگیری CN III fascicles و Red nucleus نیست.",
+        "هم محل و هم سمت با علائم بالینی سازگار نیست؛ فلج عصب سوم راست به ضایعه سمت راست ساقه مغز اشاره می‌کند."
+      ],
+      "examTip": "Ipsilateral third-nerve palsy همراه با contralateral tremor/ataxia، ضایعه Midbrain tegmentum را مطرح می‌کند.",
+      "examTrap": "Tectum را با Tegmentum اشتباه نکنید؛ Red nucleus، medial lemniscus و بخش‌هایی از مسیرهای حرکتی در tegmentum قرار دارند.",
+      "source": "Merritt’s Neurology; Clinical Neuroanatomy and midbrain vascular syndrome reviews."
+    },
+    {
+      "id": "ST-146",
+      "stem": "مرد ۳۷ ساله‌ای با سردرد ناگهانی مراجعه کرده و Brain CT scan، Subarachnoid hemorrhage را نشان می‌دهد. کدام عبارت صحیح است؟",
+      "options": [
+        "در Fundoscopy ممکن است Subhyaloid hemorrhage ناشی از Terson syndrome دیده شود.",
+        "خطر Rebleeding در آنوریسم درمان‌نشده در ۲۴ ساعت اول کمتر از ۱٪ است.",
+        "در مطالعه ISAT، میزان مرگ یا وابستگی در گروه Endovascular coiling بیشتر از گروه Clipping بود.",
+        "Nimodipine به‌طور قابل اثبات میزان Angiographic vasospasm را کاهش می‌دهد."
+      ],
+      "correctIndex": 0,
+      "explanation": "Terson syndrome به خونریزی داخل چشمی، از جمله Preretinal/Subhyaloid hemorrhage، در زمینه افزایش ناگهانی فشار داخل جمجمه گفته می‌شود و می‌تواند در SAH دیده شود. Rebleeding در آنوریسم درمان‌نشده یک خطر مهم و زودرس است و کمتر از ۱٪ نیست. در ISAT، در بیماران منتخب که برای هر دو روش مناسب بودند، Coiling نسبت به Clipping باعث کاهش مرگ یا وابستگی در یک‌سال شد. Nimodipine پیامد عملکردی را بهبود می‌دهد و Delayed cerebral ischemia را کاهش می‌دهد، اما لزوماً وقوع Angiographic vasospasm را کاهش نمی‌دهد.",
+      "optionExplanations": [
+        "صحیح؛ Terson syndrome می‌تواند با Subhyaloid یا سایر انواع Intraocular hemorrhage همراه باشد و در SAH مطرح شود.",
+        "نادرست؛ Rebleeding در ساعات و روزهای نخست از عوارض مهم و بالقوه مرگبار SAH درمان‌نشده است؛ به همین دلیل درمان زودهنگام آنوریسم توصیه می‌شود.",
+        "نادرست؛ در ISAT، Coiling در بیماران منتخب با کاهش خطر مرگ یا وابستگی در یک‌سال نسبت به Clipping همراه بود.",
+        "نادرست؛ Nimodipine برای کاهش DCI و بهبود outcome استفاده می‌شود، نه با هدف اثبات‌شده کاهش Angiographic vasospasm به‌خودی‌خود."
+      ],
+      "examTip": "در SAH، Nimodipine خوراکی را زود شروع کنید؛ هدف اصلی کاهش Delayed cerebral ischemia و بهبود outcome است.",
+      "examTrap": "Angiographic vasospasm و Delayed cerebral ischemia یک مفهوم واحد نیستند؛ Nimodipine می‌تواند outcome را بهتر کند، بدون آنکه الزاماً میزان تنگی آنژیوگرافیک را کاهش دهد.",
+      "source": "2023 AHA/ASA Guideline for Aneurysmal Subarachnoid Hemorrhage; ISAT. Lancet. 2002;366:1267–1274; Terson syndrome reviews."
+    },
+    {
+      "id": "ST-147",
+      "stem": "مرد ۷۵ ساله مبتلا به Hypertension و Diabetes mellitus از دو ساعت قبل دچار Hemiplegia راست و اختلال تکلم شده است. فشار خون هنگام مراجعه ۱۶۰/۱۰۰ mmHg و Brain CT scan طبیعی است. کدام عبارت درباره IV alteplase نادرست است؟",
+      "options": [
+        "به‌علت سن ۷۵ سال، تجویز Alteplase ممنوع است.",
+        "در مطالعه NINDS، Symptomatic intracerebral hemorrhage در حدود ۶٫۴٪ دریافت‌کنندگان Alteplase گزارش شد.",
+        "در مطالعه NINDS، درمان در سه ساعت نخست احتمال رسیدن به حداقل یا عدم ناتوانی در سه ماه را دست‌کم حدود ۳۰٪ به‌صورت نسبی افزایش داد.",
+        "فشار خون فعلی بیمار به‌تنهایی منع تجویز Alteplase نیست، زیرا کمتر از ۱۸۵/۱۱۰ mmHg است."
+      ],
+      "correctIndex": 0,
+      "explanation": "سن ۷۵ سال به‌تنهایی Contraindication برای IV thrombolysis نیست. بیمار در پنجره زمانی دو ساعت، با نقص عصبی بالقوه ناتوان‌کننده، CT بدون خونریزی و فشار خون کمتر از ۱۸۵/۱۱۰ قرار دارد؛ البته باید سایر معیارهای ورود و منع مصرف، از جمله زمان دقیق شروع، مصرف Anticoagulant، سابقه خونریزی، جراحی اخیر، گلوکز و آزمایش‌های لازم بررسی شوند. در NINDS، میزان Symptomatic ICH طی ۳۶ ساعت ۶٫۴٪ در گروه Alteplase بود و دریافت‌کنندگان دارو دست‌کم ۳۰٪ بیشتر احتمال داشت به حداقل یا عدم ناتوانی برسند.",
+      "optionExplanations": [
+        "صحیح؛ این عبارت نادرست است. سن ۷۵ سال به‌تنهایی مانع IV thrombolysis نیست؛ معیارهای دیگر و وضعیت عملکردی بیمار باید بررسی شوند.",
+        "این عدد مربوط به NINDS trial است و باید در همان بستر مطالعه تفسیر شود؛ نرخ خونریزی با تعریف و جمعیت مطالعه تغییر می‌کند.",
+        "در NINDS، افزایش نسبی احتمال outcome مطلوب در مقیاس‌های عملکردی حدود ۳۰٪ گزارش شد؛ این به معنی افزایش مطلق ۳۰ واحد درصدی نیست.",
+        "پیش از IV thrombolysis فشار خون باید کمتر از ۱۸۵/۱۱۰ باشد؛ مقدار فعلی بیمار زیر این آستانه است."
+      ],
+      "examTip": "سن بالا به‌تنهایی منع Alteplase نیست؛ پیش از IV thrombolysis فشار خون باید به کمتر از ۱۸۵/۱۱۰ mmHg برسد و سپس زیر ۱۸۰/۱۰۵ حفظ شود.",
+      "examTrap": "«۳۰٪ افزایش احتمال» در NINDS افزایش نسبی شانس outcome مطلوب است، نه افزایش مطلق ۳۰ درصدی. عدد ۶٫۴٪ نیز میزان مطالعه NINDS است، نه نرخ ثابت برای همه بیماران.",
+      "source": "NINDS rt-PA Stroke Study. N Engl J Med. 1995;333:1581–1587; 2026 AHA/ASA Guideline for Early Management of Acute Ischemic Stroke."
+    },
+    {
+      "id": "ST-148",
+      "stem": "کدام ضایعه عروقی مغز می‌تواند به‌عنوان عارضه اکتسابی Venous sinus thrombosis ایجاد شود؟",
+      "options": [
+        "Developmental venous anomaly",
+        "Cavernous malformation",
+        "Dural arteriovenous fistula",
+        "Capillary telangiectasia"
+      ],
+      "correctIndex": 2,
+      "explanation": "Dural arteriovenous fistula (dAVF) می‌تواند به‌صورت اکتسابی در ارتباط با اختلال جریان وریدی، انسداد یا ترومبوز سینوس‌های دورال و افزایش فشار وریدی ایجاد شود. در برخی بیماران، ارتباط بین ترومبوز سینوس و dAVF دوطرفه است؛ dAVF نیز با ایجاد اختلال وریدی می‌تواند خطر ترومبوز سینوس را افزایش دهد.",
+      "optionExplanations": [
+        "DVA معمولاً یک ناهنجاری وریدی تکاملی و مادرزادی است و عارضه معمول CVST محسوب نمی‌شود.",
+        "Cavernous malformation یک ضایعه عروقی با ساختارهای سینوزوئیدی است و ارتباط علی معمول با CVST ندارد.",
+        "صحیح؛ اختلال مزمن تخلیه وریدی و ترومبوز سینوس دورال می‌تواند با ایجاد Dural AV fistula همراه شود.",
+        "Capillary telangiectasia معمولاً یک ضایعه کم‌جریان و اغلب اتفاقی است و عارضه معمول CVST نیست."
+      ],
+      "examTip": "در بیمار با Dural AV fistula، وجود Venous sinus thrombosis یا سابقه اختلال تخلیه وریدی را بررسی کنید.",
+      "examTrap": "dAVF را با AVM پارنشیما اشتباه نکنید؛ dAVF معمولاً شانت بین شریان‌های دورال و سینوس/وریدهای دورال است.",
+      "source": "Reviews on Dural arteriovenous fistula pathophysiology and cerebral venous sinus thrombosis."
+    },
+    {
+      "id": "ST-149",
+      "stem": "در مورد درمان Brain arteriovenous malformation (AVM)، کدام گزینه درست‌تر است؟",
+      "options": [
+        "AVMهای بزرگ‌تر از ۳ سانتی‌متر معمولاً بهترین پاسخ را به Stereotactic radiosurgery می‌دهند.",
+        "اگر Flow-related aneurysm در شریان تغذیه‌کننده AVM به‌عنوان منبع خونریزی یا ضایعه پرخطر شناسایی شود، درمان Endovascular هدفمند آن می‌تواند مطرح باشد.",
+        "جراحی باز AVM در همه بیماران با مرگ‌ومیر ثابت ۰٫۵ تا ۱٪ همراه است.",
+        "سن بیمار در انتخاب میان جراحی، Embolization و Radiosurgery نقشی ندارد."
+      ],
+      "correctIndex": 1,
+      "explanation": "انتخاب درمان AVM به سابقه خونریزی، اندازه و محل Nidus، عمق تخلیه وریدی، eloquence ناحیه مغزی، سن و وضعیت بیمار و امتیاز Spetzler-Martin بستگی دارد. Stereotactic radiosurgery معمولاً برای Nidusهای کوچک‌تر مناسب‌تر است و اثر آن با تأخیر ایجاد می‌شود. در حضور Flow-related aneurysm، به‌ویژه اگر منبع خونریزی باشد یا خطر بالایی داشته باشد، درمان Endovascular هدفمند آن می‌تواند در طرح درمان لحاظ شود. جراحی باز خطر ثابتی ندارد و بر اساس ویژگی‌های ضایعه بسیار متغیر است.",
+      "optionExplanations": [
+        "نادرست؛ radiosurgery عموماً برای AVMهای کوچک‌تر، اغلب با قطر کمتر از ۳ سانتی‌متر، مناسب‌تر است؛ اندازه بزرگ‌تر احتمال obliteration را کاهش می‌دهد.",
+        "صحیح؛ در برخی AVMها، به‌ویژه وقتی Aneurysm منبع خونریزی باشد، درمان هدفمند اندوواسکولار aneurysm می‌تواند بخشی از راهبرد چندمرحله‌ای باشد.",
+        "نادرست؛ خطر جراحی با محل، اندازه، عمق، eloquence، سن و تجربه تیم جراحی تغییر می‌کند و یک عدد ثابت برای همه بیماران وجود ندارد.",
+        "نادرست؛ سن و امید به زندگی در کنار ویژگی‌های آناتومیک و خطر درمان، در تصمیم‌گیری نقش دارند."
+      ],
+      "examTip": "برای تصمیم‌گیری AVM از Spetzler-Martin grade و ویژگی‌های بالینی/آناتومیک استفاده کنید؛ هیچ روش درمانی برای همه AVMها بهترین نیست.",
+      "examTrap": "وجود aneurysm در feeder به‌معنی Embolization روتین تمام AVMها نیست؛ محل aneurysm، سابقه خونریزی و ارتباط آن با منبع rupture اهمیت دارند.",
+      "source": "AHA/ASA Scientific Statement: Management of Brain Arteriovenous Malformations. Stroke. 2017; Contemporary reviews on AVM treatment selection."
+    },
+    {
+      "id": "ST-150",
+      "stem": "کدام دارو از گروه Direct oral anticoagulants (DOACs)، که قبلاً با عنوان New oral anticoagulants شناخته می‌شدند، است؟",
+      "options": [
+        "Ticlopidine",
+        "Rivaroxaban",
+        "Cilostazol",
+        "Prasugrel"
+      ],
+      "correctIndex": 1,
+      "explanation": "Rivaroxaban یک خوراکی مستقیم Factor Xa inhibitor و از گروه DOACها است. Ticlopidine و Prasugrel مهارکننده گیرنده P2Y12 پلاکتی و Cilostazol مهارکننده phosphodiesterase III با اثر ضدپلاکتی و وازودیلاتور است؛ بنابراین سه داروی دیگر Anticoagulant نیستند.",
+      "optionExplanations": [
+        "Ticlopidine یک P2Y12 platelet inhibitor است، نه Anticoagulant.",
+        "صحیح؛ Rivaroxaban یک direct Factor Xa inhibitor و از گروه DOAC است.",
+        "Cilostazol یک مهارکننده PDE-3 با اثر Antiplatelet و vasodilatory است.",
+        "Prasugrel یک P2Y12 platelet inhibitor است و در گروه Antiplatelet قرار می‌گیرد."
+      ],
+      "examTip": "DOACها شامل Direct Factor Xa inhibitors (Apixaban، Rivaroxaban، Edoxaban) و Direct thrombin inhibitor (Dabigatran) هستند.",
+      "examTrap": "داروهای Antiplatelet مانند Clopidogrel، Prasugrel و Ticlopidine را با Anticoagulants اشتباه نکنید.",
+      "source": "2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation; pharmacology references."
+    },
+    {
+      "id": "ST-151",
+      "stem": "Recurrent artery of Heubner شاخه کدام شریان است؟",
+      "options": [
+        "Anterior cerebral artery (ACA)",
+        "Middle cerebral artery (MCA)",
+        "Posterior cerebral artery (PCA)",
+        "Vertebral artery"
+      ],
+      "correctIndex": 0,
+      "explanation": "Recurrent artery of Heubner یا Medial striate artery معمولاً از ناحیه A1/A2 یا ابتدای A2 شریان Anterior cerebral artery منشأ می‌گیرد و بخش‌هایی از Head of caudate، Anterior limb of internal capsule و بخش قدامی Putamen را خون‌رسانی می‌کند.",
+      "optionExplanations": [
+        "صحیح؛ Recurrent artery of Heubner شاخه perforating از ACA، معمولاً نزدیک A1-A2 junction یا ابتدای A2 است.",
+        "MCA شاخه‌های Lenticulostriate را برای بخش عمده Basal ganglia و Internal capsule می‌دهد، اما Heubner از MCA منشأ نمی‌گیرد.",
+        "PCA شاخه‌های تالاموژنیکولات و شاخه‌های خلفی را می‌دهد و منشأ Heubner نیست.",
+        "Vertebral artery در گردش خلفی قرار دارد و با Heubner ارتباطی ندارد."
+      ],
+      "examTip": "Heubner artery را با سر هسته Caudate و Anterior limb of internal capsule مرتبط بدانید.",
+      "examTrap": "Lenticulostriate arteries عمدتاً از MCA منشأ می‌گیرند؛ Recurrent artery of Heubner از ACA است.",
+      "source": "Merritt’s Neurology; standard neurovascular anatomy references."
+    },
+    {
+      "id": "ST-152",
+      "stem": "مرد ۳۲ ساله‌ای با کاهش سطح هوشیاری، Hemiplegia چپ و فلج عصب سوم راست مراجعه کرده است. در شرح حال، حملات مکرر Oral aphthous ulcer و سردرد همراه با قرمزی چشم وجود دارد. Brain MRI ضایعه‌ای با ادم خفیف از Thalamus تا Midbrain راست نشان می‌دهد. CSF دارای PMN-predominant pleocytosis، افزایش Protein و Glucose طبیعی است. مناسب‌ترین درمان اولیه کدام است؟",
+      "options": [
+        "High-dose intravenous methylprednisolone",
+        "Plasmapheresis",
+        "IVIG",
+        "ترکیب Zidovudine + Lamivudine + Indinavir"
+      ],
+      "correctIndex": 0,
+      "explanation": "شرح حال Oral aphthosis و علائم چشمی همراه با ضایعه التهابی ساقه مغز و تالاموس، Neuro-Behçet disease با درگیری پارانشیمال را مطرح می‌کند. در حمله حاد شدید، High-dose glucocorticoid، معمولاً IV methylprednisolone pulse و سپس کاهش تدریجی با درمان نگهدارنده/ایمونوساپرسیو، درمان خط اول است. در موارد شدید یا عودکننده، داروهایی مانند Infliximab یا سایر Immunosuppressants با نظر تیم تخصصی مطرح می‌شوند.",
+      "optionExplanations": [
+        "صحیح؛ در Parenchymal neuro-Behçet فعال و شدید، IV methylprednisolone با دوز بالا درمان آغازین توصیه‌شده است.",
+        "Plasmapheresis درمان استاندارد خط اول Neuro-Behçet نیست و بیشتر در بیماری‌های آنتی‌بادی‌واسطه منتخب مطرح می‌شود.",
+        "IVIG درمان معمول حمله پارانشیمال Neuro-Behçet نیست.",
+        "این رژیم ضدرتروویروسی درمان Neuro-Behçet نیست و با تابلوی بالینی سؤال ارتباطی ندارد."
+      ],
+      "examTip": "Neuro-Behçet پارانشیمال غالباً brainstem-diencephalic syndrome ایجاد می‌کند و CSF می‌تواند Neutrophilic pleocytosis و افزایش Protein داشته باشد.",
+      "examTrap": "درگیری پارانشیمال Neuro-Behçet را با CVST در Behçet اشتباه نکنید؛ درمان این دو از نظر نقش Immunosuppression متفاوت است.",
+      "source": "2025 EULAR Recommendations for the Management of Behçet’s Syndrome (published 2026); Neuro-Behçet consensus recommendations."
+    },
+    {
+      "id": "ST-153",
+      "stem": "خانم ۵۵ ساله مبتلا به Atrial fibrillation با Eye-lid retraction، Bilateral hemianopia و تغییرات رفتاری مراجعه کرده است. کدام سندرم عروقی محتمل‌تر است؟",
+      "options": [
+        "Fetal PCA syndrome",
+        "Top of the basilar syndrome",
+        "Internal watershed syndrome",
+        "External watershed syndrome"
+      ],
+      "correctIndex": 1,
+      "explanation": "Top of the basilar syndrome ناشی از انسداد انتهای Basilar artery یا شاخه‌های نزدیک آن است و می‌تواند Midbrain، Thalamusهای دوطرفه، Occipital lobes و بخش‌های Medial temporal را درگیر کند. ترکیب اختلالات بینایی دوطرفه، تغییر رفتار/هوشیاری و علائم ناحیه dorsal midbrain مانند اختلالات حرکات چشم یا lid retraction با این سندرم سازگار است. Atrial fibrillation نیز احتمال آمبولی را افزایش می‌دهد.",
+      "optionExplanations": [
+        "Fetal PCA یک واریانت آناتومیک در منشأ PCA است و به‌تنهایی سندرمی با درگیری دوطرفه تالاموس و میدبرین را تعریف نمی‌کند.",
+        "صحیح؛ انسداد انتهای Basilar artery می‌تواند ساختارهای دوطرفه posterior circulation شامل Thalamus، Midbrain و Occipital cortex را درگیر کند.",
+        "Internal watershed معمولاً در مرز نواحی عمقی MCA و ACA و در زمینه افت پرفیوژن رخ می‌دهد و این تابلوی posterior circulation را توضیح نمی‌دهد.",
+        "External watershed بین قلمروهای قشری ACA-MCA یا MCA-PCA قرار دارد و علت محتمل تابلوی دوطرفه تالاموس/میدبرین نیست."
+      ],
+      "examTip": "Bilateral visual symptoms همراه با altered behavior/level of consciousness و علائم midbrain را به یاد Top of the basilar syndrome بیندازید.",
+      "examTrap": "Hemianopia به‌تنهایی برای تشخیص کافی نیست؛ ترکیب تظاهرات بینایی با علائم تالاموسی و میدبرین سرنخ مهم‌تری است.",
+      "source": "Merritt’s Neurology; posterior circulation stroke and top-of-the-basilar syndrome reviews."
+    },
+    {
+      "id": "ST-154",
+      "stem": "مرد ۷۰ ساله‌ای با Putaminal intracerebral hemorrhage بستری است. سابقه Hypertension مزمن و Gout دارد و با وجود گذشت روزهای نخست، فشار خون وی همچنان بالا است. از میان گروه‌های دارویی زیر، کدام را با توجه به سابقه نقرس کمتر انتخاب می‌کنید؟",
+      "options": [
+        "Thiazide diuretic مانند Hydrochlorothiazide",
+        "Beta-blocker",
+        "Calcium-channel blocker",
+        "ACE inhibitor"
+      ],
+      "correctIndex": 0,
+      "explanation": "در بیمار مبتلا به Gout، Hydrochlorothiazide و سایر Thiazide diuretics می‌توانند Uric acid سرم را افزایش دهند و خطر حمله نقرس را بیشتر کنند. راهنمای ACR توصیه می‌کند در صورت امکان Hydrochlorothiazide با داروی دیگری جایگزین شود و در بیمار مناسب، Losartan ترجیح داده شود. این توصیه به معنی ممنوعیت مطلق تمام Diureticها در همه بیماران مبتلا به نقرس نیست؛ انتخاب دارو باید با توجه به وضعیت حجم، عملکرد کلیه، فشار خون و شرایط قلبی انجام شود.",
+      "optionExplanations": [
+        "صحیح؛ Hydrochlorothiazide در بیماران مبتلا به Gout در صورت امکان بهتر است با داروی دیگری جایگزین شود، زیرا می‌تواند سطح Uric acid را افزایش دهد.",
+        "Beta-blocker در صورت وجود اندیکاسیون قلبی یا فشار خون می‌تواند استفاده شود؛ انتخاب آن به شرایط همراه بیمار بستگی دارد.",
+        "Calcium-channel blocker از گزینه‌های قابل استفاده برای کنترل فشار خون است و مانند Thiazideها افزایش اسیداوریک مشخصی ایجاد نمی‌کند.",
+        "ACE inhibitor می‌تواند در کنترل فشار خون و بیماری‌های همراه استفاده شود؛ در بیمار مبتلا به Gout، Losartan در صورت امکان به‌علت اثر uricosuric ترجیح داده می‌شود."
+      ],
+      "examTip": "در بیمار مبتلا به Hypertension و Gout، در صورت امکان Hydrochlorothiazide را جایگزین و Losartan را در نظر بگیرید.",
+      "examTrap": "وجود Gout به معنی قطع Aspirin با دوز پایین در صورت اندیکاسیون عروقی نیست؛ ACR توصیه به قطع آن صرفاً برای کاهش Uric acid نمی‌کند.",
+      "source": "2020 American College of Rheumatology Guideline for the Management of Gout; 2022 AHA/ASA Guideline for Spontaneous Intracerebral Hemorrhage."
+    },
+    {
+      "id": "ST-155",
+      "stem": "سنکوپ ناشی از کاهش پرفیوژن مغزی در کدام واسکولیت زیر می‌تواند به‌طور شاخص رخ دهد؟",
+      "options": [
+        "Giant cell arteritis",
+        "Granulomatosis with polyangiitis (Wegener)",
+        "Takayasu arteritis",
+        "Eosinophilic granulomatosis with polyangiitis (Churg-Strauss)"
+      ],
+      "correctIndex": 2,
+      "explanation": "در Takayasu arteritis، التهاب و تنگی آئورت و شاخه‌های بزرگ آن، به‌ویژه Subclavian، Common carotid و Vertebral arteries، می‌تواند موجب کاهش جریان خون مغزی، Vertebrobasilar insufficiency، علائم اندام فوقانی و گاهی Syncope شود. سنکوپ ممکن است در ارتباط با افت پرفیوژن مغزی یا Subclavian steal رخ دهد.",
+      "optionExplanations": [
+        "Giant cell arteritis بیشتر با سردرد جدید، Jaw claudication، اختلال بینایی و علائم سیستمیک تظاهر می‌کند؛ سنکوپ تظاهر شاخص آن نیست.",
+        "Granulomatosis with polyangiitis عمدتاً راه‌های هوایی، ریه و کلیه را درگیر می‌کند و سنکوپ تظاهر کلاسیک آن نیست.",
+        "صحیح؛ درگیری عروق بزرگ و شاخه‌های قوس آئورت در Takayasu می‌تواند پرفیوژن مغز را مختل و سنکوپ ایجاد کند.",
+        "Eosinophilic granulomatosis with polyangiitis بیشتر با آسم، ائوزینوفیلی، نوروپاتی محیطی و درگیری چندارگانی شناخته می‌شود."
+      ],
+      "examTip": "در فرد جوان با اختلاف فشار دو دست، کاهش نبض، claudication اندام فوقانی و علائم مغزی، Takayasu arteritis را مطرح کنید.",
+      "examTrap": "سنکوپ در Takayasu ناشی از درگیری عروق بزرگ و کاهش پرفیوژن است؛ با Syncope قلبی یا صرفاً وازوواگال اشتباه نشود.",
+      "source": "2023 EULAR Recommendations for the Management of Large Vessel Vasculitis; Takayasu arteritis clinical reviews."
+    },
+    {
+      "id": "ST-156",
+      "stem": "مرد ۶۰ ساله مبتلا به Hypertension به‌علت پارزی گذرای دست چپ بررسی می‌شود. Carotid duplex تنگی ۷۰٪ در Right internal carotid artery را نشان می‌دهد. در ارزیابی Cerebrovascular reactivity، سرعت جریان خون در Right MCA پس از استنشاق CO₂ پنج درصد افزایش واضحی ندارد، درحالی‌که پاسخ سمت چپ مناسب است. این یافته چه مفهومی برای خطر سکته بعدی دارد؟",
+      "options": [
+        "خطر سکته بعدی در قلمرو راست کمتر است.",
+        "خطر سکته بعدی در قلمرو راست بیشتر است.",
+        "خطر سکته بعدی به‌طور قابل پیش‌بینی تغییر نمی‌کند.",
+        "از ارزیابی Cerebrovascular reactivity نمی‌توان هیچ اطلاعاتی درباره ذخیره عروقی به دست آورد."
+      ],
+      "correctIndex": 1,
+      "explanation": "عدم افزایش مناسب MCA flow velocity پس از تحریک Vasodilatory با CO₂ نشان‌دهنده اختلال Cerebrovascular reactivity و کاهش یا Exhaustion ذخیره عروقی در سمت مبتلا است. در بیمار با تنگی شدید کاروتید، این یافته می‌تواند نشان‌دهنده Hemodynamic compromise و افزایش خطر ایسکمی/سکته در همان قلمرو باشد. ارزیابی ذخیره عروقی باید در کنار علائم بالینی، شدت تنگی، Collateral circulation و تصویربرداری تفسیر شود.",
+      "optionExplanations": [
+        "برعکس؛ عدم پاسخ مناسب به CO₂ نشان‌دهنده ذخیره کاهش‌یافته است، نه محافظت بیشتر.",
+        "صحیح؛ اختلال Vasomotor reactivity و کاهش ذخیره عروقی با خطر بالاتر رویداد ایسکمیک در همان قلمرو ارتباط دارد.",
+        "این روش اطلاعاتی درباره Cerebrovascular reserve می‌دهد و عدم پاسخ غیرطبیعی می‌تواند از نظر پیش‌آگهی اهمیت داشته باشد.",
+        "نادرست؛ CO₂ reactivity و سایر آزمون‌های Vasomotor reserve برای ارزیابی ظرفیت اتساع عروق مغزی به‌کار می‌روند."
+      ],
+      "examTip": "در تنگی کاروتید، Exhausted cerebrovascular reserve به معنای کاهش توان جبران افت فشار پرفیوژن و خطر Hemodynamic ischemia است.",
+      "examTrap": "این یافته به‌تنهایی تعیین‌کننده مداخله نیست؛ تصمیم نهایی به علامت‌دار بودن، درجه تنگی، زمان رویداد، آناتومی و خطر درمان بستگی دارد.",
+      "source": "Reviews on cerebrovascular reactivity testing and hemodynamic risk in carotid occlusive disease; Transcranial Doppler CO₂ reactivity studies."
+    },
+    {
+      "id": "ST-157",
+      "stem": "خانم ۷۳ ساله‌ای دو هفته پس از سکته مغزی و با تشخیص تنگی بیش از ۹۰٪ پروگزیمال Right internal carotid artery تحت Carotid endarterectomy (CEA) قرار گرفته است. دو روز بعد دچار سردرد، Hemiparesis چپ و تشنج می‌شود. CT scan ادم مغزی و خونریزی‌های پراکنده را نشان می‌دهد. کدام عبارت درباره این عارضه نادرست است؟",
+      "options": [
+        "این عارضه می‌تواند طی چند روز تا چند هفته پس از CEA ظاهر شود.",
+        "شایع‌ترین تظاهر بالینی این سندرم تشنج است.",
+        "اختلال عملکرد Cerebral autoregulation و افزایش جریان خون پس از رفع تنگی در پاتوژنز آن نقش دارد.",
+        "کنترل دقیق و مناسب فشار خون بخش اساسی درمان است."
+      ],
+      "correctIndex": 1,
+      "explanation": "تابلوی بالینی به نفع Cerebral hyperperfusion syndrome پس از CEA است. پس از رفع تنگی شدید، عروق مغزی که مدت طولانی در حالت حداکثر اتساع بوده‌اند ممکن است autoregulation طبیعی را به‌سرعت بازیابی نکنند؛ در نتیجه Hyperperfusion، ادم و گاهی Petechial یا وسیع‌تر intracerebral hemorrhage رخ می‌دهد. شایع‌ترین تظاهر معمولاً سردرد شدید، اغلب هم‌طرف با مداخله، است؛ تشنج، نقص عصبی کانونی و کاهش هوشیاری از تظاهرات شدیدتر و کمتر شایع‌اند. کنترل فشار خون برای پیشگیری از پیشرفت آسیب اهمیت اساسی دارد.",
+      "optionExplanations": [
+        "درست؛ این سندرم اغلب طی روزهای نخست رخ می‌دهد، اما می‌تواند تا چند هفته پس از CEA نیز بروز کند.",
+        "صحیح؛ این گزینه نادرست است. شایع‌ترین تظاهر معمولاً سردرد شدید است؛ تشنج از تظاهرات جدی اما کمتر شایع محسوب می‌شود.",
+        "درست؛ اختلال autoregulation در زمینه هایپرتنشن مزمن و تنگی شدید طولانی‌مدت، مکانیسم کلیدی است.",
+        "درست؛ کنترل سریع و پایدار فشار خون و مراقبت عصبی نزدیک، از ارکان درمان هستند."
+      ],
+      "examTip": "پس از CEA در بیمار با تنگی بحرانی، سردرد جدید، تشنج یا نقص عصبی را نشانه احتمالی Hyperperfusion syndrome بدانید و فشار خون را فوراً ارزیابی کنید.",
+      "examTrap": "تشنج الزاماً شایع‌ترین تظاهر نیست؛ سردرد شدید معمولاً شایع‌تر است و ممکن است پیش از خونریزی یا نقص عصبی ظاهر شود.",
+      "source": "Update on Cerebral Hyperperfusion Syndrome. J Neurointerv Surg. 2020; Post-CEA hyperperfusion syndrome reviews."
+    },
+    {
+      "id": "ST-158",
+      "stem": "خانم ۳۹ ساله‌ای به‌طور گذرا دچار پارزی صورت و اندام‌های سمت چپ شده است. در آزمایش‌ها PTT طولانی و در دو نوبت Anticardiolipin antibody با تیتر بالا گزارش شده و سایر بررسی‌ها طبیعی‌اند. در مورد Antiphospholipid syndrome کدام عبارت نادرست است؟",
+      "options": [
+        "Ischemic stroke از شایع‌ترین تظاهرات CNS بیماری است.",
+        "تیتر بالای Anticardiolipin antibody با خطر بیشتر ترومبوز ارتباط دارد.",
+        "Anticardiolipin IgG در مقایسه با IgM معمولاً اختصاصیت تشخیصی بیشتری دارد.",
+        "در این بیماری گرفتاری ماده خاکستری به‌طور معمول بیش از ماده سفید است."
+      ],
+      "correctIndex": 3,
+      "explanation": "در APS، سکته ایسکمیک و TIA از تظاهرات مهم عصبی هستند و تیتر بالاتر و پایدارتر آنتی‌بادی، به‌ویژه در حضور Lupus anticoagulant یا triple positivity، با خطر ترومبوز بیشتر همراه است. Anticardiolipin IgG در تیتر متوسط تا بالا معمولاً از IgM اختصاصیت بیشتری دارد. درگیری ماده سفید، از جمله White matter hyperintensities و اختلال شناختی مرتبط، از یافته‌های شناخته‌شده است؛ بنابراین ادعای غالب بودن گرفتاری ماده خاکستری صحیح نیست.",
+      "optionExplanations": [
+        "درست؛ Stroke یکی از مهم‌ترین و در بسیاری از cohortها شایع‌ترین تظاهرات CNS در APS است.",
+        "درست؛ تیتر بالاتر و پایداری آنتی‌بادی‌ها با خطر بیشتر رویدادهای ترومبوتیک ارتباط دارند؛ خطر به نوع آنتی‌بادی و پروفایل کلی نیز وابسته است.",
+        "درست؛ IgG anticardiolipin در تیتر متوسط/بالا معمولاً از IgM اختصاصیت بیشتری دارد، هرچند تفسیر باید بر اساس معیارهای معتبر آزمایشگاهی انجام شود.",
+        "صحیح؛ این گزینه نادرست است. White matter lesions و اختلالات ماده سفید در APS گزارش شده‌اند و نمی‌توان گفت گرفتاری ماده خاکستری معمولاً غالب است."
+      ],
+      "examTip": "در APS، Lupus anticoagulant، anticardiolipin IgG/IgM و anti-β2-glycoprotein I باید با فاصله حداقل ۱۲ هفته تکرار و از نظر پایداری ارزیابی شوند.",
+      "examTrap": "تیتر بالا به‌تنهایی کافی نیست؛ تشخیص APS به رویداد بالینی و پایداری آزمایش مثبت با فاصله زمانی مناسب نیاز دارد.",
+      "source": "Neurologic Manifestations of the Antiphospholipid Syndrome: An Update. Curr Neurol Neurosci Rep. 2021; EULAR recommendations for APS management; 2023 APS CNS cohort studies."
+    },
+    {
+      "id": "ST-159",
+      "stem": "مرد ۶۵ ساله مبتلا به Diabetes mellitus با شکایت ضعف ناگهانی دست چپ مراجعه کرده است. ضعف پس از حدود ۷۰ دقیقه کاملاً برطرف شده و در حال حاضر معاینه طبیعی است. مناسب‌ترین اقدام کدام است؟",
+      "options": [
+        "انجام Non-contrast CT scan و ترخیص بیمار در صورت طبیعی بودن تصویر",
+        "ارزیابی مغزی و تصمیم‌گیری درباره بستری فقط در صورت مشاهده انفارکت در CT",
+        "انجام بررسی‌های تشخیصی و شروع درمان به‌صورت سرپایی بدون ارزیابی فوری عروق و قلب",
+        "ارزیابی فوری در مسیر Stroke/TIA، تصویربرداری مغز و عروق و بستری یا مشاهده تحت نظر در بیمارستان برای بررسی سریع علت و شروع پیشگیری ثانویه"
+      ],
+      "correctIndex": 3,
+      "explanation": "این بیمار دچار TIA با علامت حرکتی و مدت بیش از ۶۰ دقیقه شده است. با توجه به سن، Diabetes و ضعف یک‌طرفه، ABCD₂ حداقل ۶ است (حتی بدون دانستن فشار خون) و بیمار در گروه پرخطر قرار می‌گیرد. TIA یک اورژانس عروقی است؛ CT طبیعی آن را رد نمی‌کند و بیمار به ارزیابی فوری Brain imaging، Vascular imaging، ECG/monitoring و بررسی منبع قلبی نیاز دارد. در این بیمار، بستری یا مشاهده در Stroke unit برای تکمیل سریع ارزیابی و شروع پیشگیری ثانویه مناسب است. در مراکزی با TIA pathway سرپایی کاملاً سازمان‌یافته و دسترسی فوری، برخی بیماران می‌توانند بدون بستری مدیریت شوند، اما ترخیص ساده پس از CT طبیعی مناسب نیست.",
+      "optionExplanations": [
+        "CT طبیعی TIA یا infarction کوچک را رد نمی‌کند؛ ترخیص صرفاً بر اساس CT ایمن نیست.",
+        "بستری و بررسی نباید به مشاهده انفارکت در CT وابسته باشد؛ TIA می‌تواند بدون ضایعه CT رخ دهد و خطر عود زودرس وجود دارد.",
+        "درمان سرپایی فقط در یک مسیر تخصصی بسیار سریع و قابل اعتماد ممکن است؛ مدیریت معمول سرپایی بدون ارزیابی فوری مناسب نیست.",
+        "صحیح؛ بیمار دارای TIA پرخطر است و به ارزیابی سریع مغز، عروق و قلب و شروع فوری پیشگیری ثانویه نیاز دارد؛ بستری/مشاهده بیمارستانی مناسب‌ترین گزینه فهرست است."
+      ],
+      "examTip": "TIA پرخطر را بر اساس علائم حرکتی، مدت، سن، دیابت، تنگی عروق و یافته‌های تصویربرداری شناسایی کنید؛ CT طبیعی به معنی کم‌خطر بودن نیست.",
+      "examTrap": "ABCD₂ ابزار کمکی است و نباید به‌تنهایی برای رد TIA یا تعیین ترخیص استفاده شود؛ وجود تنگی کاروتید یا AF می‌تواند مستقل از امتیاز، خطر بالا ایجاد کند.",
+      "source": "AHA Scientific Statement: Diagnosis, Workup, Risk Reduction of TIA in the Emergency Department. Stroke. 2023; European Stroke Organisation TIA Guideline. 2021."
+    },
+    {
+      "id": "ST-160",
+      "stem": "خانم ۵۰ ساله‌ای با Thalamic intracerebral hemorrhage در ICU بستری است. علائم از دو ساعت قبل شروع شده و سطح هوشیاری بیمار به‌تدریج کاهش می‌یابد. فشار خون ۱۹۰/۱۲۰ mmHg است. کدام اقدام در مدیریت بیمار صحیح نیست؟",
+      "options": [
+        "شروع انفوزیون Labetalol برای کاهش نرم و پایدار فشار خون با هدف SBP حدود ۱۴۰ mmHg، در صورت مناسب بودن شدت ICH و پایش مداوم",
+        "در صورت کاهش سطح هوشیاری و شک به افزایش ICP، در نظر گرفتن ICP monitoring و حفظ Cerebral perfusion pressure در حدود ۶۰ تا ۷۰ mmHg",
+        "Hyperventilation روتین و پایدار با کاهش PaCO₂ به حدود ۳۰ mmHg برای درمان افزایش ICP",
+        "پایش و درمان تب و حفظ Normothermia، با هدف پیشگیری از تب پایدار و هیپرترمی"
+      ],
+      "correctIndex": 2,
+      "explanation": "Hyperventilation باعث کاهش PaCO₂ و Vasoconstriction مغزی می‌شود و می‌تواند ICP را به‌طور موقت کاهش دهد، اما هم‌زمان جریان خون مغزی را نیز کم می‌کند. بنابراین Hyperventilation پایدار و روتین با هدف PaCO₂ حدود ۳۰ mmHg در ICH توصیه نمی‌شود؛ فقط در شرایط حاد و موقت مانند impending herniation ممکن است به‌عنوان پل تا درمان قطعی افزایش ICP استفاده شود. در ICH با SBP بین ۱۵۰ تا ۲۲۰ و شدت خفیف تا متوسط، کاهش کنترل‌شده SBP به حدود ۱۴۰ (حفظ در محدوده ۱۳۰ تا ۱۵۰) قابل قبول است. در ICH شدید یا همراه با افزایش ICP، باید از افت CPP جلوگیری و در صورت اندیکاسیون ICP monitoring و درمان هدفمند انجام شود.",
+      "optionExplanations": [
+        "در ICH با SBP بالا، کاهش تدریجی و پایدار فشار خون با داروهایی مانند Labetalol یا Nicardipine مناسب است؛ هدف باید با شدت خونریزی و وضعیت CPP تطبیق داده شود.",
+        "در بیمار با کاهش هوشیاری، به‌ویژه در GCS پایین یا شواهد افزایش ICP، ICP monitoring قابل بررسی است؛ در صورت ICP بالا باید CPP معمولاً دست‌کم حدود ۶۰ تا ۷۰ mmHg حفظ شود.",
+        "صحیح؛ این روش به‌صورت روتین توصیه نمی‌شود، زیرا می‌تواند CBF را کاهش دهد و ایسکمی ایجاد کند؛ فقط به‌صورت موقت در وضعیت تهدیدکننده هرنیاسیون مطرح است.",
+        "پیشگیری و درمان تب و حفظ Normothermia بخشی از مراقبت حمایتی استاندارد بیمار ICH است."
+      ],
+      "examTip": "در ICH، هدف معمول کاهش SBP به حدود ۱۴۰ و حفظ پیوسته آن در محدوده ۱۳۰ تا ۱۵۰ در بیماران مناسب است؛ در ICP بالا از افت CPP به کمتر از حدود ۶۰ mmHg جلوگیری کنید.",
+      "examTrap": "کاهش ICP با Hyperventilation نباید به‌صورت روتین و طولانی انجام شود؛ این اقدام می‌تواند با کاهش CBF آسیب ایسکمیک را تشدید کند.",
+      "source": "2022 AHA/ASA Guideline for the Management of Spontaneous Intracerebral Hemorrhage; Neurocritical Care Society Emergency Neurological Life Support principles."
     }
   ]
 }
