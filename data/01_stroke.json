@@ -4620,6 +4620,636 @@
       "examTip": "در Renal FMD، Angioplasty با بالون درمان مداخله‌ای رایج است؛ Stent معمولاً برای موارد منتخب نگه داشته می‌شود.",
       "examTrap": "وجود FMD در کلیه، به‌تنهایی ثابت نمی‌کند که Stroke ناشی از همان بیماری بوده است؛ عروق گردنی و مغزی نیز باید جداگانه ارزیابی شوند.",
       "source": "Merritt’s Neurology, 14th ed.; international consensus on diagnosis and management of fibromuscular dysplasia."
+    },
+    {
+      "id": "ST-221",
+      "stem": "بیمار ۶۲ ساله با Putaminal ICH از روز قبل بستری است و به علت Mechanical prosthetic heart valve پیش از خونریزی Warfarin مصرف می‌کرده است. اکنون ریتم سینوسی دارد و در اکوکاردیوگرافی ترومبوس دیده نمی‌شود. درباره ازسرگیری Anticoagulation کدام گزینه مناسب‌تر است؟",
+      "options": [
+        "ازسرگیری Warfarin پس از پایدارشدن خونریزی، با زمان‌بندی فردی و تصمیم‌گیری مشترک نورولوژی و قلب",
+        "جایگزینی دائمی Warfarin با LMWH برای ۶ ماه",
+        "تعویض دریچه مکانیکی با دریچه بیولوژیک در همه بیماران",
+        "تعبیه IVC filter و شروع Aspirin به‌جای Anticoagulation"
+      ],
+      "correctIndex": 0,
+      "explanation": "در Mechanical valve خطر ترومبوز دریچه و آمبولی سیستمیک قابل‌توجه است؛ زمان شروع مجدد Warfarin باید بر اساس پایداری هماتوم، محل خونریزی، نوع دریچه و خطر ترومبوآمبولی تعیین شود. عدد ثابت دو هفته برای همه بیماران صحیح نیست و Bridging با Heparin نیز ممکن است خطر خونریزی مجدد را افزایش دهد.",
+      "optionExplanations": [
+        "صحیح؛ در Mechanical valve خطر ترومبوز دریچه و آمبولی سیستمیک قابل‌توجه است؛ زمان شروع مجدد Warfarin باید بر اساس پایداری هماتوم، محل خونریزی، نوع دریچه و خطر ترومبوآمبولی تعیین شود. عدد ثابت دو هفته برای همه بیماران صحیح نیست و Bridging با Heparin نیز ممکن است خطر خونریزی مجدد را افزایش دهد.",
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد.",
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد.",
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد."
+      ],
+      "examTip": "در Mechanical valve پس از ICH، تعادل خطر خونریزی مجدد و ترومبوز دریچه تعیین‌کننده زمان شروع مجدد است.",
+      "examTrap": "ریتم سینوسی و نبود ترومبوس در اکو، اندیکاسیون Anticoagulation در دریچه مکانیکی را از بین نمی‌برد.",
+      "source": "Merritt’s Neurology, 14th ed.; Continuum: Cerebrovascular Disease; relevant contemporary guidelines and reviews."
+    },
+    {
+      "id": "ST-222",
+      "stem": "خانم ۵۴ ساله ۴۵ دقیقه پس از شروع همی‌پارزی راست و Broca aphasia با NIHSS اولیه 16 مراجعه کرده است. CT بدون خونریزی است. طی ارزیابی NIHSS به 3 کاهش یافته، اما هنوز Aphasia مختل‌کننده عملکرد دارد و بیمار Aspirin و Clopidogrel مصرف می‌کند. کدام مورد به‌تنهایی منع مطلق IV thrombolysis نیست؟",
+      "options": [
+        "مصرف هم‌زمان Aspirin و Clopidogrel",
+        "NIHSS اولیه 16",
+        "بهبود سریع علائم، در صورتی که نقص باقی‌مانده همچنان disabling باشد",
+        "سابقه Coronary stenting شش ماه قبل"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dual antiplatelet therapy خطر خونریزی علامت‌دار را اندکی افزایش می‌دهد، اما به‌تنهایی منع مطلق IV thrombolysis نیست. اگر نقص باقی‌مانده مانند Aphasia ناتوان‌کننده باشد، بهبود سریع یا NIHSS پایین نباید خودکار مانع درمان شود.",
+      "optionExplanations": [
+        "صحیح؛ Dual antiplatelet therapy خطر خونریزی علامت‌دار را اندکی افزایش می‌دهد، اما به‌تنهایی منع مطلق IV thrombolysis نیست. اگر نقص باقی‌مانده مانند Aphasia ناتوان‌کننده باشد، بهبود سریع یا NIHSS پایین نباید خودکار مانع درمان شود.",
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد.",
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد.",
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد."
+      ],
+      "examTip": "در تصمیم thrombolysis، disabling بودن نقص باقی‌مانده از عدد NIHSS مهم‌تر است.",
+      "examTrap": "Rapid improvement فقط وقتی از درمان منصرف‌کننده است که علائم برطرف شده یا نقص باقی‌مانده غیرناتوان‌کننده باشد.",
+      "source": "Merritt’s Neurology, 14th ed.; Continuum: Cerebrovascular Disease; relevant contemporary guidelines and reviews."
+    },
+    {
+      "id": "ST-223",
+      "stem": "خانم ۵۱ ساله با دمانس، تشنج، ضایعات متعدد ماده سفید در MRI و سابقه خانوادگی مشابه بررسی می‌شود. کدام یافته تصویربرداری بیش از همه به نفع CADASIL است؟",
+      "options": [
+        "درگیری Anterior temporal poles و External capsules در MRI",
+        "جهش COL4A1 به‌عنوان یافته اختصاصی CADASIL",
+        "Eosinophilic inclusions در بیوپسی پوست",
+        "نمای Puff of smoke در Cerebral angiography"
+      ],
+      "correctIndex": 0,
+      "explanation": "در CADASIL ناشی از جهش NOTCH3، درگیری ماده سفید در Anterior temporal poles و External capsules از سرنخ‌های تصویربرداری مهم است. تشخیص مولکولی با بررسی NOTCH3 انجام می‌شود؛ COL4A1 و نمای Puff of smoke به بیماری‌های دیگری مربوط‌اند.",
+      "optionExplanations": [
+        "صحیح؛ در CADASIL ناشی از جهش NOTCH3، درگیری ماده سفید در Anterior temporal poles و External capsules از سرنخ‌های تصویربرداری مهم است. تشخیص مولکولی با بررسی NOTCH3 انجام می‌شود؛ COL4A1 و نمای Puff of smoke به بیماری‌های دیگری مربوط‌اند.",
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد.",
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد.",
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد."
+      ],
+      "examTip": "در بیمار جوان با میگرن، سکته‌های مکرر و سابقه خانوادگی، Anterior temporal pole و External capsule را در MRI بررسی کنید.",
+      "examTrap": "CADASIL ناشی از NOTCH3 است؛ COL4A1 را با آن یکی ندانید.",
+      "source": "Merritt’s Neurology, 14th ed.; Continuum: Cerebrovascular Disease; relevant contemporary guidelines and reviews."
+    },
+    {
+      "id": "ST-224",
+      "stem": "مرد ۶۵ ساله راست‌دست، حمله گذرای ضعف اندام فوقانی راست و اختلال تعادل داشته است. CTA تنگی ۶۰٪ کاروتید راست و ۸۰٪ شریان MCA چپ را نشان می‌دهد. کدام رویکرد مناسب‌تر است؟",
+      "options": [
+        "Aspirin به‌تنهایی و بدون بررسی بیشتر",
+        "درمان طبی تهاجمی شامل DAPT کوتاه‌مدت در صورت مناسب‌بودن، High-intensity statin و کنترل عوامل خطر؛ ارزیابی تنگی علامت‌دار MCA",
+        "Intracranial stenting به‌عنوان درمان خط اول",
+        "Warfarin بدون وجود AF یا اندیکاسیون دیگر"
+      ],
+      "correctIndex": 1,
+      "explanation": "ضعف سمت راست با ضایعه نیمکره چپ سازگار است؛ بنابراین MCA چپ می‌تواند ضایعه علامت‌دار باشد. در تنگی شدید علامت‌دار داخل‌جمجمه‌ای، درمان طبی تهاجمی و در بیماران منتخب DAPT محدودمدت همراه با کنترل عوامل خطر، درمان اولیه است؛ stenting درمان خط اول روتین نیست.",
+      "optionExplanations": [
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد.",
+        "صحیح؛ ضعف سمت راست با ضایعه نیمکره چپ سازگار است؛ بنابراین MCA چپ می‌تواند ضایعه علامت‌دار باشد. در تنگی شدید علامت‌دار داخل‌جمجمه‌ای، درمان طبی تهاجمی و در بیماران منتخب DAPT محدودمدت همراه با کنترل عوامل خطر، درمان اولیه است؛ stenting درمان خط اول روتین نیست.",
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد.",
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد."
+      ],
+      "examTip": "در تنگی شدید علامت‌دار MCA، ابتدا aggressive medical management؛ نه stenting روتین.",
+      "examTrap": "هر تنگی کاروتید گزارش‌شده الزاماً علامت‌دار نیست؛ سمت علائم را با سمت ضایعه تطبیق دهید.",
+      "source": "Merritt’s Neurology, 14th ed.; Continuum: Cerebrovascular Disease; relevant contemporary guidelines and reviews."
+    },
+    {
+      "id": "ST-225",
+      "stem": "مرد ۲۰ ساله سه روز پس از شکستگی Hip دچار Acute respiratory distress، ارتشاح دوطرفه ریه و Delirium شده است. MRI مغز نقاط کوچک متعدد ایسکمیک را نشان می‌دهد. محتمل‌ترین تشخیص چیست؟",
+      "options": [
+        "Fat embolism syndrome",
+        "Pulmonary thromboembolism منفرد",
+        "Pneumonia",
+        "Cardiogenic pulmonary edema"
+      ],
+      "correctIndex": 0,
+      "explanation": "Fat embolism syndrome معمولاً پس از شکستگی استخوان‌های بلند یا لگن رخ می‌دهد و می‌تواند با اختلال تنفسی و تغییر وضعیت ذهنی همراه باشد. MRI مغز ممکن است الگوی متعدد نقطه‌ای DWI به‌شکل Starfield نشان دهد.",
+      "optionExplanations": [
+        "صحیح؛ Fat embolism syndrome معمولاً پس از شکستگی استخوان‌های بلند یا لگن رخ می‌دهد و می‌تواند با اختلال تنفسی و تغییر وضعیت ذهنی همراه باشد. MRI مغز ممکن است الگوی متعدد نقطه‌ای DWI به‌شکل Starfield نشان دهد.",
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد.",
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد.",
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد."
+      ],
+      "examTip": "پس از شکستگی استخوان بلند، تابلوی تنفسی + نورولوژیک را به یاد Fat embolism بیندازید.",
+      "examTrap": "وجود ضایعات متعدد DWI در این زمینه الزاماً به معنی آمبولی ترومبوتیک قلبی نیست.",
+      "source": "Merritt’s Neurology, 14th ed.; Continuum: Cerebrovascular Disease; relevant contemporary guidelines and reviews."
+    },
+    {
+      "id": "ST-226",
+      "stem": "مصرف هم‌زمان کدام دارو احتمال Orolingual angioedema پس از IV alteplase را افزایش می‌دهد؟",
+      "options": [
+        "Beta-blocker",
+        "Diuretic",
+        "Calcium-channel blocker",
+        "ACE inhibitor"
+      ],
+      "correctIndex": 3,
+      "explanation": "ACE inhibitorها با مهار تجزیه Bradykinin، زمینه افزایش خطر Orolingual angioedema پس از Alteplase را فراهم می‌کنند. این عارضه نادر است اما در صورت درگیری راه هوایی می‌تواند خطرناک باشد.",
+      "optionExplanations": [
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد.",
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد.",
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد.",
+        "صحیح؛ ACE inhibitorها با مهار تجزیه Bradykinin، زمینه افزایش خطر Orolingual angioedema پس از Alteplase را فراهم می‌کنند. این عارضه نادر است اما در صورت درگیری راه هوایی می‌تواند خطرناک باشد."
+      ],
+      "examTip": "در بیمار دریافت‌کننده Alteplase که ACE inhibitor مصرف می‌کند، مراقب تورم زبان و دهان باشید.",
+      "examTrap": "Angioedema پس از Alteplase می‌تواند حتی بدون سابقه قبلی رخ دهد.",
+      "source": "Merritt’s Neurology, 14th ed.; Continuum: Cerebrovascular Disease; relevant contemporary guidelines and reviews."
+    },
+    {
+      "id": "ST-227",
+      "stem": "مرد ۵۰ ساله در بررسی آنوریسم Basilar artery با قطر حدود ۲۰ میلی‌متر (giant aneurysm) تشخیص داده شده است. مناسب‌ترین رویکرد کدام است؟",
+      "options": [
+        "ارزیابی فوری در تیم چندتخصصی Neurovascular برای انتخاب درمان متناسب با آناتومی؛ روش‌های Endovascular از جمله Flow diversion یا تکنیک‌های ترکیبی مطرح‌اند",
+        "Clip کردن جراحی باز در تمام آنوریسم‌های بازیلار",
+        "عدم مداخله و پیگیری روتین یک‌ساله بدون ارزیابی تخصصی",
+        "کویلینگ ساده در همه موارد، مستقل از شکل و گردن آنوریسم"
+      ],
+      "correctIndex": 0,
+      "explanation": "آنوریسم ۲۰ میلی‌متری بازیلار Giant aneurysm است و نیازمند ارزیابی تخصصی سریع است. انتخاب بین Flow diverter، coiling، روش‌های کمکی یا جراحی به محل، گردن، شاخه‌های درگیر، ترومبوز و ریسک بیمار وابسته است؛ هیچ تکنیکی برای همه موارد بهترین نیست.",
+      "optionExplanations": [
+        "صحیح؛ آنوریسم ۲۰ میلی‌متری بازیلار Giant aneurysm است و نیازمند ارزیابی تخصصی سریع است. انتخاب بین Flow diverter، coiling، روش‌های کمکی یا جراحی به محل، گردن، شاخه‌های درگیر، ترومبوز و ریسک بیمار وابسته است؛ هیچ تکنیکی برای همه موارد بهترین نیست.",
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد.",
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد.",
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد."
+      ],
+      "examTip": "در Giant basilar aneurysm، ارزیابی سریع در تیم Neurovascular ضروری است؛ روش درمان را آناتومی تعیین می‌کند.",
+      "examTrap": "قطر ۲۰ میلی‌متر به‌تنهایی روش مداخله را تعیین نمی‌کند.",
+      "source": "Merritt’s Neurology, 14th ed.; Continuum: Cerebrovascular Disease; relevant contemporary guidelines and reviews."
+    },
+    {
+      "id": "ST-228",
+      "stem": "کدام عبارت درباره سندرم تالامیک Dejerine–Roussy نادرست است؟",
+      "options": [
+        "معمولاً پس از انفارکت هسته‌های حسی تالاموس ایجاد می‌شود",
+        "انسداد Thalamogeniculate branches از PCA می‌تواند علت آن باشد",
+        "از دست‌رفتن حس سطحی و عمقی در سمت مقابل بدن ممکن است رخ دهد",
+        "انسداد Thalamoperforating arteries علت تیپیک انفارکت هسته‌های حسی خلفی تالاموس است"
+      ],
+      "correctIndex": 3,
+      "explanation": "سندرم Dejerine–Roussy با ضایعه هسته‌های حسی تالاموس، به‌ویژه VPL/VPM، و درد مرکزی پس از سکته شناخته می‌شود. این نواحی عمدتاً از شاخه‌های Thalamogeniculate شریان PCA خون می‌گیرند؛ شاخه‌های Thalamoperforating بیشتر تالاموس پارامدیان را تغذیه می‌کنند.",
+      "optionExplanations": [
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد.",
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد.",
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد.",
+        "صحیح؛ سندرم Dejerine–Roussy با ضایعه هسته‌های حسی تالاموس، به‌ویژه VPL/VPM، و درد مرکزی پس از سکته شناخته می‌شود. این نواحی عمدتاً از شاخه‌های Thalamogeniculate شریان PCA خون می‌گیرند؛ شاخه‌های Thalamoperforating بیشتر تالاموس پارامدیان را تغذیه می‌کنند."
+      ],
+      "examTip": "VPL/VPM و Dejerine–Roussy را با Thalamogeniculate branches مرتبط کنید.",
+      "examTrap": "تمام انفارکت‌های تالاموس از یک شاخه PCA خون‌رسانی نمی‌شوند؛ قلمرو شاخه را مشخص کنید.",
+      "source": "Merritt’s Neurology, 14th ed.; Continuum: Cerebrovascular Disease; relevant contemporary guidelines and reviews."
+    },
+    {
+      "id": "ST-229",
+      "stem": "کدام یافته در انفارکت Striatocapsular کمتر تیپیک است؟",
+      "options": [
+        "همی‌پارزی در بسیاری از بیماران",
+        "Aphasia یا Hemineglect در بخشی از بیماران",
+        "Aphasia از نوع Wernicke به‌عنوان تظاهر شایع و شاخص",
+        "Homonymous hemianopia ممکن است در ضایعات گسترده‌تر همراه باشد"
+      ],
+      "correctIndex": 2,
+      "explanation": "Striatocapsular infarcts معمولاً به‌علت درگیری شاخه‌های Lenticulostriate یا انسداد موقت تنه MCA ایجاد می‌شوند. همی‌پارزی شایع است و در ضایعات بزرگ‌تر علائم قشری ممکن است دیده شود؛ Wernicke aphasia تظاهر شاخص و شایع این انفارکت نیست.",
+      "optionExplanations": [
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد.",
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد.",
+        "صحیح؛ Striatocapsular infarcts معمولاً به‌علت درگیری شاخه‌های Lenticulostriate یا انسداد موقت تنه MCA ایجاد می‌شوند. همی‌پارزی شایع است و در ضایعات بزرگ‌تر علائم قشری ممکن است دیده شود؛ Wernicke aphasia تظاهر شاخص و شایع این انفارکت نیست.",
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد."
+      ],
+      "examTip": "Striatocapsular infarct را با همی‌پارزی برجسته و احتمال علائم قشری در ضایعات بزرگ به خاطر بسپارید.",
+      "examTrap": "وجود Aphasia به‌تنهایی محل دقیق ضایعه را مشخص نمی‌کند؛ نوع زبان و تصویربرداری را تطبیق دهید.",
+      "source": "Merritt’s Neurology, 14th ed.; Continuum: Cerebrovascular Disease; relevant contemporary guidelines and reviews."
+    },
+    {
+      "id": "ST-230",
+      "stem": "مرد ۷۰ ساله با Putaminal ICH و Hypertension مزمن در ICU بستری است. برای کنترل فشار خون در فاز حاد ICH، کدام دارو مناسب نیست؟",
+      "options": [
+        "IV nicardipine",
+        "IV labetalol",
+        "IV clevidipine",
+        "Sublingual immediate-release nifedipine"
+      ],
+      "correctIndex": 3,
+      "explanation": "برای کنترل فشار خون در ICH حاد، داروهای وریدی قابل‌تیتر مانند Nicardipine، Clevidipine و Labetalol استفاده می‌شوند. Nifedipine زیرزبانی یا فوری‌الاثر می‌تواند افت فشار غیرقابل‌پیش‌بینی ایجاد کند. عبارت مبهم «ACA Blocker» در متن اولیه قابل تفسیر مطمئن نبود و با گزینه مشخص جایگزین شد.",
+      "optionExplanations": [
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد.",
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد.",
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد.",
+        "صحیح؛ برای کنترل فشار خون در ICH حاد، داروهای وریدی قابل‌تیتر مانند Nicardipine، Clevidipine و Labetalol استفاده می‌شوند. Nifedipine زیرزبانی یا فوری‌الاثر می‌تواند افت فشار غیرقابل‌پیش‌بینی ایجاد کند. عبارت مبهم «ACA Blocker» در متن اولیه قابل تفسیر مطمئن نبود و با گزینه مشخص جایگزین شد."
+      ],
+      "examTip": "در ICH حاد از داروهای IV قابل‌تیتر استفاده کنید؛ از افت فشار ناگهانی با nifedipine زیرزبانی پرهیز کنید.",
+      "examTrap": "داروهای خوراکی یا زیرزبانی با اثر غیرقابل‌پیش‌بینی جایگزین انفوزیون قابل‌تیتر نیستند.",
+      "source": "Merritt’s Neurology, 14th ed.; Continuum: Cerebrovascular Disease; relevant contemporary guidelines and reviews."
+    },
+    {
+      "id": "ST-231",
+      "stem": "مرد ۶۰ ساله با کاهش ناگهانی سطح هوشیاری از ۶ ساعت قبل مراجعه کرده است. MRI انسداد شریان Basilar را نشان می‌دهد. در صورت تأیید انسداد قابل‌دسترسی و نبود منع درمان، اقدام مناسب‌تر چیست؟",
+      "options": [
+        "IV alteplase به‌تنهایی، بدون ارزیابی درمان اندوواسکولار",
+        "Aspirin 325 mg به‌عنوان تنها درمان",
+        "Heparin وریدی به‌عنوان درمان بازکننده رگ",
+        "Mechanical thrombectomy در بیمار منتخب، با ارزیابی فوری تیم اندوواسکولار"
+      ],
+      "correctIndex": 3,
+      "explanation": "Basilar artery occlusion می‌تواند به کمای ناگهانی و پیامد شدید منجر شود. در بیمار منتخب با انسداد تأییدشده و شرایط بالینی/تصویربرداری مناسب، Mechanical thrombectomy تا ۲۴ ساعت در راهنماهای جدید قابل‌بررسی است. زمان ۶ ساعت به‌تنهایی مانع درمان اندوواسکولار نیست.",
+      "optionExplanations": [
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد.",
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد.",
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد.",
+        "صحیح؛ Basilar artery occlusion می‌تواند به کمای ناگهانی و پیامد شدید منجر شود. در بیمار منتخب با انسداد تأییدشده و شرایط بالینی/تصویربرداری مناسب، Mechanical thrombectomy تا ۲۴ ساعت در راهنماهای جدید قابل‌بررسی است. زمان ۶ ساعت به‌تنهایی مانع درمان اندوواسکولار نیست."
+      ],
+      "examTip": "در Basilar artery occlusion، پنجره درمان اندوواسکولار می‌تواند تا ۲۴ ساعت در بیماران منتخب امتداد یابد.",
+      "examTrap": "کمای عمیق یا NIHSS بالا نباید بدون بررسی تصویربرداری و معیارهای انتخاب، باعث کنارگذاشتن thrombectomy شود.",
+      "source": "Merritt’s Neurology, 14th ed.; Continuum: Cerebrovascular Disease; relevant contemporary guidelines and reviews."
+    },
+    {
+      "id": "ST-232",
+      "stem": "خانم ۳۵ ساله با Migraine with aura در MRI یک Unruptured anterior communicating artery aneurysm به قطر ۵ میلی‌متر دارد. دقیق‌ترین عبارت درباره احتمال پارگی آن چیست؟",
+      "options": [
+        "برای همه بیماران دقیقاً ۰٫۱٪ در سال است",
+        "برای همه بیماران دقیقاً ۰٫۵٪ در سال است",
+        "تا ۱۰٪ در سال و مستقل از ویژگی‌های بیمار است",
+        "بدون اطلاعاتی مانند فشار خون، سابقه خانوادگی، محل و شکل آنوریسم نمی‌توان خطر فردی را دقیق برآورد کرد"
+      ],
+      "correctIndex": 3,
+      "explanation": "خطر پارگی به اندازه، محل، شکل و رشد آنوریسم، سابقه SAH، فشار خون، سیگار، سن و عوامل خانوادگی وابسته است. ارائه یک درصد ثابت برای هر فرد صحیح نیست؛ ابزارهایی مانند PHASES به برآورد خطر کمک می‌کنند، ولی جایگزین تصمیم‌گیری فردی نیستند.",
+      "optionExplanations": [
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد.",
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد.",
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد.",
+        "صحیح؛ خطر پارگی به اندازه، محل، شکل و رشد آنوریسم، سابقه SAH، فشار خون، سیگار، سن و عوامل خانوادگی وابسته است. ارائه یک درصد ثابت برای هر فرد صحیح نیست؛ ابزارهایی مانند PHASES به برآورد خطر کمک می‌کنند، ولی جایگزین تصمیم‌گیری فردی نیستند."
+      ],
+      "examTip": "در آنوریسم کوچک، محل ACom، شکل نامنظم، رشد و عوامل فردی را در کنار اندازه ارزیابی کنید.",
+      "examTrap": "اندازه ۵ میلی‌متر به‌تنهایی معادل خطر پارگی صفر یا یک درصد ثابت نیست.",
+      "source": "Merritt’s Neurology, 14th ed.; Continuum: Cerebrovascular Disease; relevant contemporary guidelines and reviews."
+    },
+    {
+      "id": "ST-233",
+      "stem": "مرد ۷۰ ساله با چند TIA شامل ضعف دست راست و اکنون سکته ایسکمیک کوچک در قلمرو چپ MCA/ACA مراجعه کرده است. CTA گردن تنگی ۹۰٪ بولب کاروتید چپ را نشان می‌دهد. پس از پایدارشدن وضعیت ورد منع جراحی، بهترین راهبرد چیست؟",
+      "options": [
+        "Antiplatelet therapy، کنترل عوامل خطر و ارزیابی زودهنگام برای Carotid endarterectomy، معمولاً در دو هفته نخست",
+        "Anticoagulation حداقل به مدت ۶ ماه در همه بیماران",
+        "فقط درمان دارویی و به‌تعویق‌انداختن Endarterectomy به مدت دو ماه در همه بیماران",
+        "Carotid angioplasty به‌عنوان روش ترجیحی در تمام بیماران طی دو هفته"
+      ],
+      "correctIndex": 0,
+      "explanation": "تنگی ۹۰٪ کاروتید چپ با علائم نیمکره چپ، تنگی علامت‌دار شدید محسوب می‌شود. در بیمار مناسب با سکته غیرناتوان‌کننده و بدون انفارکت وسیع یا خونریزی، Carotid endarterectomy ترجیحاً زودهنگام و معمولاً طی ۱۴ روز توصیه می‌شود. زمان دقیق به اندازه انفارکت، پایداری نورولوژیک و خطر جراحی وابسته است.",
+      "optionExplanations": [
+        "صحیح؛ تنگی ۹۰٪ کاروتید چپ با علائم نیمکره چپ، تنگی علامت‌دار شدید محسوب می‌شود. در بیمار مناسب با سکته غیرناتوان‌کننده و بدون انفارکت وسیع یا خونریزی، Carotid endarterectomy ترجیحاً زودهنگام و معمولاً طی ۱۴ روز توصیه می‌شود. زمان دقیق به اندازه انفارکت، پایداری نورولوژیک و خطر جراحی وابسته است.",
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد.",
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد.",
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد."
+      ],
+      "examTip": "در symptomatic 70–99% carotid stenosis، CEA را در بیمار مناسب زودهنگام بررسی کنید.",
+      "examTrap": "در سکته بزرگ، ناپایدار یا همراه با خونریزی، زمان مداخله باید جداگانه تعیین شود.",
+      "source": "Merritt’s Neurology, 14th ed.; Continuum: Cerebrovascular Disease; relevant contemporary guidelines and reviews."
+    },
+    {
+      "id": "ST-234",
+      "stem": "خانم ۳۲ ساله با سردرد، تهوع و همی‌پارزی مراجعه کرده است. CT نشان‌دهنده ICH فرونتوپاریتال و یک ضایعه هیپودنس قدیمی در قلمرو MCA است. با توجه به سن پایین و احتمال ضایعه عروقی یا تشنج، کدام آزمون کمترین نقش روتین را در بررسی اولیه دارد؟",
+      "options": [
+        "Vascular imaging با CTA/MRA",
+        "Brain MRI",
+        "EEG در صورت شک بالینی به تشنج",
+        "Magnetic resonance spectroscopy (MRS) به‌عنوان بررسی روتین علت ICH"
+      ],
+      "correctIndex": 3,
+      "explanation": "در بیمار جوان با ICH و ضایعه ایسکمیک قدیمی، بررسی علت عروقی با CTA/MRA و MRI اهمیت دارد. EEG در صورت شرح‌حال یا تظاهرات مشکوک به تشنج درخواست می‌شود. MRS آزمون روتین برای یافتن علت ICH نیست.",
+      "optionExplanations": [
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد.",
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد.",
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد.",
+        "صحیح؛ در بیمار جوان با ICH و ضایعه ایسکمیک قدیمی، بررسی علت عروقی با CTA/MRA و MRI اهمیت دارد. EEG در صورت شرح‌حال یا تظاهرات مشکوک به تشنج درخواست می‌شود. MRS آزمون روتین برای یافتن علت ICH نیست."
+      ],
+      "examTip": "در ICH جوان، ابتدا علت ساختاری/عروقی را با تصویربرداری مناسب بررسی کنید.",
+      "examTrap": "هر آزمون پیشرفته MRI لزوماً در بررسی اولیه خونریزی مغزی اندیکاسیون ندارد.",
+      "source": "Merritt’s Neurology, 14th ed.; Continuum: Cerebrovascular Disease; relevant contemporary guidelines and reviews."
+    },
+    {
+      "id": "ST-235",
+      "stem": "در بیمار جوان با Stroke، داپلر عروق گردن کاهش قطر و جریان در هر دو Internal carotid artery را بدون پلاک آترواسکلروتیک واضح در Bulb نشان می‌دهد. کدام تشخیص باید جدی‌تر بررسی شود؟",
+      "options": [
+        "Cerebral amyloid angiopathy",
+        "Moyamoya disease",
+        "Carotid dissection یک‌طرفه",
+        "Mitochondrial disease"
+      ],
+      "correctIndex": 1,
+      "explanation": "در بیمار جوان با تنگی‌های دوطرفه بدون پلاک آترواسکلروتیک واضح، Moyamoya disease یکی از تشخیص‌های مهم است. تشخیص با CTA/MRA و در موارد لازم DSA انجام می‌شود؛ یافته داپلر به‌تنهایی قطعی نیست.",
+      "optionExplanations": [
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد.",
+        "صحیح؛ در بیمار جوان با تنگی‌های دوطرفه بدون پلاک آترواسکلروتیک واضح، Moyamoya disease یکی از تشخیص‌های مهم است. تشخیص با CTA/MRA و در موارد لازم DSA انجام می‌شود؛ یافته داپلر به‌تنهایی قطعی نیست.",
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد.",
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد."
+      ],
+      "examTip": "در تنگی دوطرفه عروق بزرگ بدون پلاک در فرد جوان، Moyamoya را در نظر بگیرید.",
+      "examTrap": "داپلر به‌تنهایی برای تأیید Moyamoya کافی نیست.",
+      "source": "Merritt’s Neurology, 14th ed.; Continuum: Cerebrovascular Disease; relevant contemporary guidelines and reviews."
+    },
+    {
+      "id": "ST-236",
+      "stem": "در آنژیوگرافی، با تزریق ماده حاجب در Subclavian راست، شریان Vertebral راست در V0/V1 دیده نمی‌شود و بخش دیستال V2 با تأخیر از طریق Collateralها پر می‌شود؛ جریان رتروگراد واضح در Vertebral ثبت نشده است. محتمل‌ترین تشخیص چیست؟",
+      "options": [
+        "Subclavian steal syndrome قطعی",
+        "Distal right vertebral dissection",
+        "Proximal occlusion of right vertebral artery with distal collateral reconstitution",
+        "Brachiocephalic artery occlusion"
+      ],
+      "correctIndex": 2,
+      "explanation": "عدم مشاهده V0/V1 همراه با پرشدن تأخیری بخش دیستال از Collateralها با انسداد پروگزیمال شریان ورتبرال و Reconstitution دیستال سازگار است. تشخیص Subclavian steal به اثبات جریان معکوس در Vertebral و معمولاً ارتباط همودینامیک با تنگی Subclavian نیاز دارد.",
+      "optionExplanations": [
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد.",
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد.",
+        "صحیح؛ عدم مشاهده V0/V1 همراه با پرشدن تأخیری بخش دیستال از Collateralها با انسداد پروگزیمال شریان ورتبرال و Reconstitution دیستال سازگار است. تشخیص Subclavian steal به اثبات جریان معکوس در Vertebral و معمولاً ارتباط همودینامیک با تنگی Subclavian نیاز دارد.",
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد."
+      ],
+      "examTip": "برای تشخیص Subclavian steal، جهت جریان Vertebral را مشخص کنید؛ تأخیر پرشدن به‌تنهایی کافی نیست.",
+      "examTrap": "عدم رؤیت V0/V1 با انسداد مبدأ Vertebral سازگار است، اما برای تعیین مکانیسم باید تصاویر کامل بررسی شوند.",
+      "source": "Merritt’s Neurology, 14th ed.; Continuum: Cerebrovascular Disease; relevant contemporary guidelines and reviews."
+    },
+    {
+      "id": "ST-237",
+      "stem": "خانم ۲۴ ساله با TIA بررسی می‌شود. ضخامت Intima-media در Common carotid arteries دو طرف به‌شدت افزایش یافته است. اگر علت زمینه‌ای Vasculitis عروق بزرگ مانند Takayasu arteritis باشد، کدام یافته معاینه محتمل‌تر است؟",
+      "options": [
+        "Orthostatic hypotension به‌عنوان یافته اختصاصی",
+        "کاهش یا عدم تقارن نبض Radial",
+        "Atrial fibrillation",
+        "Tenderness شریان Superficial temporal"
+      ],
+      "correctIndex": 1,
+      "explanation": "Takayasu arteritis در زنان جوان می‌تواند آئورت و شاخه‌های بزرگ آن را درگیر کند و با کاهش یا عدم تقارن نبض اندام فوقانی، اختلاف فشار خون دو دست و Bruit تظاهر کند. افزایش ضخامت دیواره کاروتید به‌تنهایی تشخیص قطعی نیست.",
+      "optionExplanations": [
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد.",
+        "صحیح؛ Takayasu arteritis در زنان جوان می‌تواند آئورت و شاخه‌های بزرگ آن را درگیر کند و با کاهش یا عدم تقارن نبض اندام فوقانی، اختلاف فشار خون دو دست و Bruit تظاهر کند. افزایش ضخامت دیواره کاروتید به‌تنهایی تشخیص قطعی نیست.",
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد.",
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد."
+      ],
+      "examTip": "در زن جوان با درگیری عروق بزرگ، نبض‌های اندام فوقانی و اختلاف فشار دو دست را بررسی کنید.",
+      "examTrap": "افزایش IMT کاروتید به‌تنهایی معادل تشخیص Takayasu نیست.",
+      "source": "Merritt’s Neurology, 14th ed.; Continuum: Cerebrovascular Disease; relevant contemporary guidelines and reviews."
+    },
+    {
+      "id": "ST-238",
+      "stem": "مرد ۷۰ ساله با Broca aphasia مراجعه کرده است. MRI انفارکت تحت‌حاد Occipital pole را نشان می‌دهد، اما Carotid duplex و Transthoracic echocardiography طبیعی‌اند. برای یافتن Paroxysmal atrial fibrillation کدام بررسی مناسب‌تر است؟",
+      "options": [
+        "CT با تزریق به‌صورت روتین",
+        "Prolonged ambulatory cardiac rhythm monitoring",
+        "CTA عروق مغز و گردن به‌عنوان تنها آزمون لازم",
+        "چهاررگ DSA در همه بیماران"
+      ],
+      "correctIndex": 1,
+      "explanation": "پس از سکته با علت نامشخص، پایش طولانی‌تر ریتم قلب می‌تواند Paroxysmal AF را که در ECG یا مانیتورینگ کوتاه‌مدت دیده نشده است شناسایی کند. تناقض میان Broca aphasia و انفارکت Occipital باید با بازبینی بالینی و تصویربرداری حل شود.",
+      "optionExplanations": [
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد.",
+        "صحیح؛ پس از سکته با علت نامشخص، پایش طولانی‌تر ریتم قلب می‌تواند Paroxysmal AF را که در ECG یا مانیتورینگ کوتاه‌مدت دیده نشده است شناسایی کند. تناقض میان Broca aphasia و انفارکت Occipital باید با بازبینی بالینی و تصویربرداری حل شود.",
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد.",
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد."
+      ],
+      "examTip": "در Cryptogenic stroke، prolonged rhythm monitoring را برای کشف AF حمله‌ای در نظر بگیرید.",
+      "examTrap": "محل انفارکت Occipital به‌تنهایی Broca aphasia را توضیح نمی‌دهد؛ تناقض لوکالیزاسیون را بازبینی کنید.",
+      "source": "Merritt’s Neurology, 14th ed.; Continuum: Cerebrovascular Disease; relevant contemporary guidelines and reviews."
+    },
+    {
+      "id": "ST-239",
+      "stem": "مرد ۶۷ ساله با سابقه Stroke، در Holter دوره‌های Atrial fibrillation به مدت ۱۰ دقیقه دارد. در صورت نبود منع مصرف، کدام دارو در پیشگیری از سکته ناشی از AF نسبت به سایر گزینه‌ها اثربخشی کمتری دارد؟",
+      "options": [
+        "Dabigatran",
+        "Rivaroxaban",
+        "Warfarin با INR درمانی",
+        "Clopidogrel"
+      ],
+      "correctIndex": 3,
+      "explanation": "در بیمار مبتلا به AF و سابقه سکته، Oral anticoagulation معمولاً برای پیشگیری از سکته مؤثرتر از Antiplatelet therapy است. Clopidogrel به‌تنهایی جایگزین Warfarin یا Direct oral anticoagulants برای پیشگیری از Stroke مرتبط با AF نیست.",
+      "optionExplanations": [
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد.",
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد.",
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد.",
+        "صحیح؛ در بیمار مبتلا به AF و سابقه سکته، Oral anticoagulation معمولاً برای پیشگیری از سکته مؤثرتر از Antiplatelet therapy است. Clopidogrel به‌تنهایی جایگزین Warfarin یا Direct oral anticoagulants برای پیشگیری از Stroke مرتبط با AF نیست."
+      ],
+      "examTip": "AF همراه با سابقه Stroke معمولاً اندیکاسیون Anticoagulation دارد، نه Clopidogrel تنها.",
+      "examTrap": "مدت کوتاه AF باید در بستر مستندات ECG، بار آریتمی و خطر ترومبوآمبولی تفسیر شود.",
+      "source": "Merritt’s Neurology, 14th ed.; Continuum: Cerebrovascular Disease; relevant contemporary guidelines and reviews."
+    },
+    {
+      "id": "ST-240",
+      "stem": "خانم ۳۷ ساله پس از Traumatic brain injury و جراحی مغز، دچار Hyponatremia با Na=125 mEq/L شده است. برای افتراق SIADH از Cerebral/renal salt wasting کدام اقدام کمک‌کننده‌تر است؟",
+      "options": [
+        "رد SIADH صرفاً به‌دلیل نبود ادم محیطی",
+        "رد SIADH بدون بررسی Osmolality",
+        "فرض‌کردن اینکه Salt wasting کلیوی در آسیب مغزی رخ نمی‌دهد",
+        "ارزیابی حجم داخل عروقی همراه با Urine sodium و Urine osmolality"
+      ],
+      "correctIndex": 3,
+      "explanation": "در Hyponatremia پس از آسیب مغزی، SIADH و Cerebral salt wasting هر دو مطرح‌اند. بررسی وضعیت حجم داخل عروقی، Urine sodium، Urine osmolality و روند تراز مایعات کمک‌کننده است. تشخیص این دو اهمیت درمانی دارد؛ Fluid restriction در Salt wasting می‌تواند وضعیت را بدتر کند.",
+      "optionExplanations": [
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد.",
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد.",
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد.",
+        "صحیح؛ در Hyponatremia پس از آسیب مغزی، SIADH و Cerebral salt wasting هر دو مطرح‌اند. بررسی وضعیت حجم داخل عروقی، Urine sodium، Urine osmolality و روند تراز مایعات کمک‌کننده است. تشخیص این دو اهمیت درمانی دارد؛ Fluid restriction در Salt wasting می‌تواند وضعیت را بدتر کند."
+      ],
+      "examTip": "در Hyponatremia پس از CNS injury، SIADH و Cerebral salt wasting را با ارزیابی حجم و آزمایش ادرار افتراق دهید.",
+      "examTrap": "Urine sodium بالا به‌تنهایی افتراق قطعی ایجاد نمی‌کند؛ وضعیت حجم و سایر داده‌ها نیز لازم‌اند.",
+      "source": "Merritt’s Neurology, 14th ed.; Continuum: Cerebrovascular Disease; relevant contemporary guidelines and reviews."
+    },
+    {
+      "id": "ST-241",
+      "stem": "کدام عبارت درباره Susac syndrome نادرست است؟",
+      "options": [
+        "Leptomeningeal enhancement ممکن است در برخی بیماران دیده شود",
+        "آنژیوگرافی عروق بزرگ مغز می‌تواند طبیعی باشد",
+        "وجود ضایعات Enhancing پارانشیم مغز، تشخیص Susac را به‌طور قطعی رد می‌کند",
+        "در Corpus callosum ممکن است ضایعات مرکزی و در مراحل مزمن punched-out T1 lesions دیده شوند"
+      ],
+      "correctIndex": 2,
+      "explanation": "Susac syndrome یک Microangiopathy است و درگیری عروق کوچک ممکن است با آنژیوگرافی عروق بزرگ طبیعی همراه باشد. ضایعات MRI می‌توانند Enhancement داشته باشند؛ بنابراین وجود ضایعات Enhancing پارانشیم به‌تنهایی تشخیص را رد نمی‌کند.",
+      "optionExplanations": [
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد.",
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد.",
+        "صحیح؛ Susac syndrome یک Microangiopathy است و درگیری عروق کوچک ممکن است با آنژیوگرافی عروق بزرگ طبیعی همراه باشد. ضایعات MRI می‌توانند Enhancement داشته باشند؛ بنابراین وجود ضایعات Enhancing پارانشیم به‌تنهایی تشخیص را رد نمی‌کند.",
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد."
+      ],
+      "examTip": "در Susac، MRI جسم پینه‌ای و ارزیابی شبکیه و شنوایی را در کنار هم تفسیر کنید.",
+      "examTrap": "Enhancement در MRI الزاماً تشخیص Susac را رد نمی‌کند.",
+      "source": "Merritt’s Neurology, 14th ed.; Continuum: Cerebrovascular Disease; relevant contemporary guidelines and reviews."
+    },
+    {
+      "id": "ST-242",
+      "stem": "بیمار ۶۰ ساله ۹۰ دقیقه پس از شروع علائم سکته ایسکمیک مراجعه کرده است. کدام مورد در معیارهای کلاسیک IV alteplase به‌عنوان منع مطلق شناخته نمی‌شود و نیازمند ارزیابی فردی است؟",
+      "options": [
+        "Warfarin با INR بالاتر از محدوده مجاز درمان",
+        "سابقه قبلی Intracranial hemorrhage",
+        "Severe head trauma در سه ماه اخیر",
+        "سابقه Myocardial infarction در سه ماه اخیر"
+      ],
+      "correctIndex": 3,
+      "explanation": "در معیارهای کلاسیک، سابقه خونریزی داخل جمجمه و Severe head trauma اخیر از موارد منع مهم محسوب می‌شوند و Warfarin با INR بالاتر از 1.7 مانع IV thrombolysis است. سابقه MI در سه ماه اخیر بسته به نوع MI، زمان و عوارض نیازمند ارزیابی فردی است و به‌طور یکسان منع مطلق همه بیماران نیست.",
+      "optionExplanations": [
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد.",
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد.",
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد.",
+        "صحیح؛ در معیارهای کلاسیک، سابقه خونریزی داخل جمجمه و Severe head trauma اخیر از موارد منع مهم محسوب می‌شوند و Warfarin با INR بالاتر از 1.7 مانع IV thrombolysis است. سابقه MI در سه ماه اخیر بسته به نوع MI، زمان و عوارض نیازمند ارزیابی فردی است و به‌طور یکسان منع مطلق همه بیماران نیست."
+      ],
+      "examTip": "برای thrombolysis از معیارهای جاری استفاده کنید؛ سابقه MI را بر اساس نوع و عوارض آن بسنجید.",
+      "examTrap": "PT>15 به‌تنهایی معیار دقیق و جهانی نیست؛ در بیمار Warfarin، INR معیار کلیدی است.",
+      "source": "Merritt’s Neurology, 14th ed.; Continuum: Cerebrovascular Disease; relevant contemporary guidelines and reviews."
+    },
+    {
+      "id": "ST-243",
+      "stem": "مرد ۶۵ ساله مبتلا به Diabetes mellitus، حمله همی‌پارزی یک‌طرفه به مدت حدود دو ساعت داشته که کاملاً برطرف شده است. فشار خون مراجعه 130/85 mmHg است. امتیاز ABCD2 و خطر تقریبی سکته طی هفته نخست کدام است؟",
+      "options": [
+        "ABCD2=2 و خطر کمتر از ۱٪",
+        "ABCD2=6 و خطر حدود ۸ تا ۱۰٪",
+        "ABCD2=3 و خطر ۲ تا ۳٪",
+        "ABCD2=7 و خطر بیش از ۵۰٪"
+      ],
+      "correctIndex": 1,
+      "explanation": "ABCD2: سن ۶۰ سال یا بیشتر=۱، فشار خون بالا در زمان مراجعه=۰، ضعف یک‌طرفه=۲، مدت علائم حداقل ۶۰ دقیقه=۲، دیابت=۱؛ مجموع ۶ است. در مطالعات اولیه، خطر سکته هفت‌روزه برای امتیاز ۶ تا ۷ حدود ۸٪ گزارش شده است؛ خطر فردی و ارزش امتیاز باید با احتیاط تفسیر شود.",
+      "optionExplanations": [
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد.",
+        "صحیح؛ ABCD2: سن ۶۰ سال یا بیشتر=۱، فشار خون بالا در زمان مراجعه=۰، ضعف یک‌طرفه=۲، مدت علائم حداقل ۶۰ دقیقه=۲، دیابت=۱؛ مجموع ۶ است. در مطالعات اولیه، خطر سکته هفت‌روزه برای امتیاز ۶ تا ۷ حدود ۸٪ گزارش شده است؛ خطر فردی و ارزش امتیاز باید با احتیاط تفسیر شود.",
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد.",
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد."
+      ],
+      "examTip": "ABCD2 را جزءبه‌جزء محاسبه کنید: Age 1 + BP 0 + Clinical 2 + Duration 2 + Diabetes 1 = 6.",
+      "examTrap": "ABCD2 جایگزین ارزیابی فوری TIA، تصویربرداری عروقی و شروع پیشگیری ثانویه نیست.",
+      "source": "Merritt’s Neurology, 14th ed.; Continuum: Cerebrovascular Disease; relevant contemporary guidelines and reviews."
+    },
+    {
+      "id": "ST-244",
+      "stem": "خانم جوانی با کاهش دید، گیجی، سابقه کاهش شنوایی پیشرونده، Microinfarcts مغزی و Branch retinal artery occlusions بررسی می‌شود. در Susac syndrome کدام بخش Corpus callosum بیشتر درگیر می‌شود؟",
+      "options": [
+        "بخش مرکزی Corpus callosum",
+        "بخش خلفی به‌طور انحصاری",
+        "بخش قدامی به‌طور انحصاری",
+        "فقط سطح جانبی Corpus callosum"
+      ],
+      "correctIndex": 0,
+      "explanation": "در Susac syndrome ضایعات مرکزی Corpus callosum به‌شکل Snowball lesions از یافته‌های شاخص‌اند. این الگو در کنار Encephalopathy، Branch retinal artery occlusions و Sensorineural hearing loss به تشخیص کمک می‌کند.",
+      "optionExplanations": [
+        "صحیح؛ در Susac syndrome ضایعات مرکزی Corpus callosum به‌شکل Snowball lesions از یافته‌های شاخص‌اند. این الگو در کنار Encephalopathy، Branch retinal artery occlusions و Sensorineural hearing loss به تشخیص کمک می‌کند.",
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد.",
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد.",
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد."
+      ],
+      "examTip": "در MRI Susac به Central callosal snowballs توجه کنید.",
+      "examTrap": "ضایعات مرکزی جسم پینه‌ای را با الگوی Dawson fingers در MS اشتباه نگیرید.",
+      "source": "Merritt’s Neurology, 14th ed.; Continuum: Cerebrovascular Disease; relevant contemporary guidelines and reviews."
+    },
+    {
+      "id": "ST-245",
+      "stem": "بیماری پس از دریافت IV alteplase دچار Orolingual angioedema شده است. مصرف هم‌زمان کدام دارو محتمل‌ترین عامل افزایش‌دهنده خطر است؟",
+      "options": [
+        "Glibenclamide",
+        "Captopril",
+        "Nitroglycerin",
+        "Atenolol"
+      ],
+      "correctIndex": 1,
+      "explanation": "Captopril یک ACE inhibitor است و با مهار تجزیه Bradykinin می‌تواند خطر Angioedema مرتبط با Alteplase را افزایش دهد.",
+      "optionExplanations": [
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد.",
+        "صحیح؛ Captopril یک ACE inhibitor است و با مهار تجزیه Bradykinin می‌تواند خطر Angioedema مرتبط با Alteplase را افزایش دهد.",
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد.",
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد."
+      ],
+      "examTip": "در بیمار مصرف‌کننده ACE inhibitor، خطر Angioedema پس از Alteplase را در نظر داشته باشید.",
+      "examTrap": "Angioedema ممکن است پس از Alteplase در بیمار بدون سابقه قبلی نیز رخ دهد.",
+      "source": "Merritt’s Neurology, 14th ed.; Continuum: Cerebrovascular Disease; relevant contemporary guidelines and reviews."
+    },
+    {
+      "id": "ST-246",
+      "stem": "مرد ۳۰ ساله با Hemiparesis، سابقه Migraine-like headache و Seizures، اختلال شناختی، Hemianopia، Sensorineural hearing loss، کوتاهی قد و Diabetes mellitus بررسی می‌شود. MRI ضایعات منتشر ماده سفید را نشان می‌دهد. بیوپسی کدام بافت بیشترین کمک را برای تشخیص بیماری زمینه‌ای می‌کند؟",
+      "options": [
+        "Muscle",
+        "Skin",
+        "Peripheral nerve",
+        "Gingiva"
+      ],
+      "correctIndex": 0,
+      "explanation": "ترکیب دیابت، کوتاهی قد، کاهش شنوایی حسی‌عصبی، تشنج، سردرد و اپیزودهای شبه‌سکته با MELAS و سایر Mitochondrial cytopathies سازگار است. Muscle biopsy ممکن است Ragged-red fibers و COX-negative fibers نشان دهد؛ بررسی ژنتیک میتوکندری نیز اهمیت محوری دارد.",
+      "optionExplanations": [
+        "صحیح؛ ترکیب دیابت، کوتاهی قد، کاهش شنوایی حسی‌عصبی، تشنج، سردرد و اپیزودهای شبه‌سکته با MELAS و سایر Mitochondrial cytopathies سازگار است. Muscle biopsy ممکن است Ragged-red fibers و COX-negative fibers نشان دهد؛ بررسی ژنتیک میتوکندری نیز اهمیت محوری دارد.",
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد.",
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد.",
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد."
+      ],
+      "examTip": "در MELAS، Muscle biopsy می‌تواند Ragged-red fibers نشان دهد؛ آزمایش ژنتیک نیز ضروری است.",
+      "examTrap": "تظاهر Stroke-like در MELAS الزاماً از قلمرو شریانی مشخص پیروی نمی‌کند.",
+      "source": "Merritt’s Neurology, 14th ed.; Continuum: Cerebrovascular Disease; relevant contemporary guidelines and reviews."
+    },
+    {
+      "id": "ST-247",
+      "stem": "بیمار ۶۰ ساله پس از یک رویداد عروقی دچار Ipsilateral oculomotor palsy همراه با Ataxia، Tremor و علائم Corticospinal در سمت مقابل شده است. محل ضایعه کجاست؟",
+      "options": [
+        "Tectum of midbrain",
+        "Tegmentum of pons",
+        "Dorsal midbrain فقط در سطح Superior colliculus",
+        "Tegmentum of midbrain"
+      ],
+      "correctIndex": 3,
+      "explanation": "ترکیب فلج عصب سوم در سمت ضایعه با آتاکسی/ترمور و علائم راه هرمی در سمت مقابل، ضایعه Midbrain tegmentum را مطرح می‌کند؛ درگیری Red nucleus، Superior cerebellar peduncle و Cerebral peduncle می‌تواند سندرم‌های متقاطع ایجاد کند.",
+      "optionExplanations": [
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد.",
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد.",
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد.",
+        "صحیح؛ ترکیب فلج عصب سوم در سمت ضایعه با آتاکسی/ترمور و علائم راه هرمی در سمت مقابل، ضایعه Midbrain tegmentum را مطرح می‌کند؛ درگیری Red nucleus، Superior cerebellar peduncle و Cerebral peduncle می‌تواند سندرم‌های متقاطع ایجاد کند."
+      ],
+      "examTip": "CN III palsy همان‌طرف همراه با علائم مخچه‌ای/هرمی مقابل، ضایعه میان‌مغز را مطرح می‌کند.",
+      "examTrap": "برای نام‌گذاری Claude یا Benedikt باید الگوی دقیق ساختارهای درگیر مشخص شود.",
+      "source": "Merritt’s Neurology, 14th ed.; Continuum: Cerebrovascular Disease; relevant contemporary guidelines and reviews."
+    },
+    {
+      "id": "ST-248",
+      "stem": "مرد ۶۵ ساله مبتلا به Hypertension دچار همی‌پلژی راست، همی‌هیپوستزی و Homonymous sectorial hemianopia شده است؛ Aphasia واضح ندارد و Cognition طبیعی است. کدام شریان محتمل‌تر است؟",
+      "options": [
+        "Recurrent artery of Heubner",
+        "Left anterior choroidal artery",
+        "Left middle cerebral artery",
+        "Left anterior cerebral artery"
+      ],
+      "correctIndex": 1,
+      "explanation": "ترکیب ضعف، اختلال حسی و نقص میدان بینایی هم‌نام، به‌ویژه با حفظ زبان و شناخت، با انفارکت Anterior choroidal artery سازگار است. این شریان می‌تواند Posterior limb of internal capsule و بخش‌هایی از مسیر بینایی را خون‌رسانی کند.",
+      "optionExplanations": [
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد.",
+        "صحیح؛ ترکیب ضعف، اختلال حسی و نقص میدان بینایی هم‌نام، به‌ویژه با حفظ زبان و شناخت، با انفارکت Anterior choroidal artery سازگار است. این شریان می‌تواند Posterior limb of internal capsule و بخش‌هایی از مسیر بینایی را خون‌رسانی کند.",
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد.",
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد."
+      ],
+      "examTip": "سه‌گانه Hemiparesis + hemisensory loss + homonymous visual field defect را با AChA به خاطر بسپارید.",
+      "examTrap": "Sectorial visual field defect می‌تواند با درگیری متغیر مسیر بینایی در قلمرو AChA دیده شود.",
+      "source": "Merritt’s Neurology, 14th ed.; Continuum: Cerebrovascular Disease; relevant contemporary guidelines and reviews."
+    },
+    {
+      "id": "ST-249",
+      "stem": "در انفارکت ناحیه Medial superior pons، در صورت درگیری Medial longitudinal fasciculus کدام علامت چشمی محتمل‌تر است؟",
+      "options": [
+        "Vertical nystagmus به‌عنوان یافته اصلی",
+        "Internuclear ophthalmoplegia",
+        "فلج کامل صورت در سمت مقابل",
+        "ضعف Ipsilateral jaw به‌عنوان یافته اصلی"
+      ],
+      "correctIndex": 1,
+      "explanation": "Medial longitudinal fasciculus (MLF) ارتباط هسته‌های حرکتی چشم را برقرار می‌کند. ضایعه آن باعث Internuclear ophthalmoplegia می‌شود؛ یعنی اختلال Adduction چشم سمت ضایعه همراه با Abducting nystagmus در چشم مقابل.",
+      "optionExplanations": [
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد.",
+        "صحیح؛ Medial longitudinal fasciculus (MLF) ارتباط هسته‌های حرکتی چشم را برقرار می‌کند. ضایعه آن باعث Internuclear ophthalmoplegia می‌شود؛ یعنی اختلال Adduction چشم سمت ضایعه همراه با Abducting nystagmus در چشم مقابل.",
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد.",
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد."
+      ],
+      "examTip": "MLF lesion را با INO مرتبط کنید.",
+      "examTrap": "INO را از gaze palsy تفکیک کنید؛ در INO نقص Adduction و Abducting nystagmus دیده می‌شود.",
+      "source": "Merritt’s Neurology, 14th ed.; Continuum: Cerebrovascular Disease; relevant contemporary guidelines and reviews."
+    },
+    {
+      "id": "ST-250",
+      "stem": "مرد ۶۵ ساله با Hyperlipidemia دچار ضعف گذرای سمت چپ به مدت ۱۵ تا ۲۰ دقیقه شده است. برای محاسبه ABCD2 score کدام اطلاعات اضافی ضروری است؟",
+      "options": [
+        "فقط سطح LDL",
+        "فشار خون هنگام مراجعه",
+        "نتیجه EEG",
+        "سطح Troponin"
+      ],
+      "correctIndex": 1,
+      "explanation": "در ABCD2، سن، فشار خون هنگام مراجعه، ویژگی بالینی، مدت علائم و دیابت لحاظ می‌شوند. در این شرح فشار خون ارائه نشده است، بنابراین امتیاز دقیق قابل محاسبه نیست. Hyperlipidemia جزو اجزای امتیاز نیست.",
+      "optionExplanations": [
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد.",
+        "صحیح؛ در ABCD2، سن، فشار خون هنگام مراجعه، ویژگی بالینی، مدت علائم و دیابت لحاظ می‌شوند. در این شرح فشار خون ارائه نشده است، بنابراین امتیاز دقیق قابل محاسبه نیست. Hyperlipidemia جزو اجزای امتیاز نیست.",
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد.",
+        "این گزینه با الگوی بالینی/اصول درمانی سؤال تطابق کمتری دارد."
+      ],
+      "examTip": "ABCD2 شامل Age، Blood pressure، Clinical features، Duration و Diabetes است.",
+      "examTrap": "Hyperlipidemia عامل خطر عروقی است اما در محاسبه ABCD2 امتیاز مستقلی ندارد.",
+      "source": "Merritt’s Neurology, 14th ed.; Continuum: Cerebrovascular Disease; relevant contemporary guidelines and reviews."
     }
   ]
 }
