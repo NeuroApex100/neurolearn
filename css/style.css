@@ -494,3 +494,12 @@ th {
     column-gap: 6px;
   }
 }
+
+
+/* نشان‌دار کردن و مرور سؤالات مهم */
+.bookmark-action-row { display:flex; justify-content:flex-start; margin:8px 0 10px; }
+.bookmark-button { color:#765400; background:#fff4c2; border:1px solid #e6c85b; font-weight:700; }
+.bookmark-button:hover { background:#ffec9c; }
+.bookmark-button.is-bookmarked { color:#684800; background:#ffe28a; border-color:#d7ad27; }
+#reviewBookmarksBtn { background:#69509a; }
+#reviewBookmarksBtn:hover { background:#503a7d; }
