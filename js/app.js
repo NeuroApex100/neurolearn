@@ -1,3 +1,4 @@
+
 "use strict";
 
 const DATA_PATH = "data/";
@@ -53,9 +54,16 @@ const toggleBookmarkBtn = $("toggleBookmarkBtn");
 
 let currentSession = null;
 let currentQuestions = [];
+let currentQuestionIndexes = [];
+let totalChapterQuestionCount = 0;
 let currentChapter = null;
 let currentQuestionIndex = 0;
 let savedData = loadSavedData();
+
+let questionSelectionMode = "all";
+let questionOrderMode = "asc";
+let questionSelectionPreview = null;
+let isBookmarkReviewMode = false;
 
 // Google Analytics: فقط رویدادهای کلی و بدون متن سؤال یا پاسخ ارسال می‌شوند.
 const ANALYTICS_CONSENT_KEY = "neurolearn_analytics_consent";
@@ -162,9 +170,18 @@ function loadSavedData() {
     }
 
     const parsed = JSON.parse(raw);
+    const oldHistory = Array.isArray(parsed.history) ? parsed.history : [];
+    const historyByChapter = {};
+    oldHistory.forEach((record) => {
+      const chapterKey = record && record.chapterFile ? record.chapterFile : "__legacy_unknown_chapter__";
+      if (!historyByChapter[chapterKey]) historyByChapter[chapterKey] = [];
+      historyByChapter[chapterKey].push(record);
+    });
+    const retainedHistory = Object.values(historyByChapter)
+      .flatMap((records) => records.slice(-5));
     return {
       sessions: parsed.sessions || {},
-      history: Array.isArray(parsed.history) ? parsed.history : [],
+      history: retainedHistory,
       bookmarks: parsed.bookmarks && typeof parsed.bookmarks === "object" ? parsed.bookmarks : {}
     };
   } catch (error) {
@@ -237,7 +254,7 @@ function getCorrectIndex(question) {
 }
 
 function getExplanation(question) {
-    return question.explanation ||
+  return question.explanation ||
     question.rationale ||
     question.answerExplanation ||
     "";
@@ -266,6 +283,181 @@ function getExamTip(question) {
   return question.examTip || question.examTrap || "";
 }
 
+function getSelectionModeLabel(mode) {
+  if (mode === "odd") return "سؤالات فرد";
+  if (mode === "even") return "سؤالات زوج";
+  return "تمام سؤالات";
+}
+
+function getOrderModeLabel(mode) {
+  return mode === "desc" ? "از آخر به اول" : "از اول به آخر";
+}
+
+function getSelectedQuizConfig() {
+  const selectionControl = $("questionSelectionMode");
+  const orderControl = $("questionOrderMode");
+
+  return {
+    selectionMode: selectionControl ? selectionControl.value : questionSelectionMode,
+    orderMode: orderControl ? orderControl.value : questionOrderMode
+  };
+}
+
+function buildQuestionIndexes(total, selectionMode, orderMode) {
+  const indexes = [];
+
+  for (let index = 0; index < total; index += 1) {
+    const questionNumber = index + 1;
+    const isSelected =
+      selectionMode === "all" ||
+      (selectionMode === "odd" && questionNumber % 2 === 1) ||
+      (selectionMode === "even" && questionNumber % 2 === 0);
+
+    if (isSelected) indexes.push(index);
+  }
+
+  if (orderMode === "desc") indexes.reverse();
+  return indexes;
+}
+
+function getSavedQuestionIndexes(session, total) {
+  // نشست‌های نسخه‌های قبلی questionIndexes نداشتند؛ آن‌ها همه سؤال‌ها
+  // را با ترتیب اصلی اجرا می‌کردند و باید بدون از دست رفتن پیشرفت بازیابی شوند.
+  if (!Array.isArray(session.questionIndexes)) {
+    return Array.from({ length: total }, (_, index) => index);
+  }
+
+  const seen = new Set();
+  const validIndexes = session.questionIndexes
+    .map((value) => Number(value))
+    .filter((index) => {
+      if (!Number.isInteger(index) || index < 0 || index >= total || seen.has(index)) {
+        return false;
+      }
+      seen.add(index);
+      return true;
+    });
+
+  return validIndexes.length
+    ? validIndexes
+    : Array.from({ length: total }, (_, index) => index);
+}
+
+function createQuestionSelectionControls() {
+  if ($("questionSelectionPanel")) return;
+
+  const panel = document.createElement("section");
+  panel.id = "questionSelectionPanel";
+  panel.className = "question-selection-panel";
+  panel.setAttribute("aria-label", "تنظیمات آزمون");
+
+  const heading = document.createElement("h3");
+  heading.textContent = "تنظیمات آزمون";
+
+  const grid = document.createElement("div");
+  grid.className = "question-selection-grid";
+
+  const selectionField = document.createElement("div");
+  selectionField.className = "question-selection-field";
+  const selectionLabel = document.createElement("label");
+  selectionLabel.htmlFor = "questionSelectionMode";
+  selectionLabel.textContent = "انتخاب سؤالات";
+  const selectionSelect = document.createElement("select");
+  selectionSelect.id = "questionSelectionMode";
+  selectionSelect.setAttribute("aria-label", "انتخاب سؤالات برای آزمون");
+  [
+    ["all", "تمام سؤالات"],
+    ["odd", "فقط سؤالات فرد (۱، ۳، ۵، ...)"],
+    ["even", "فقط سؤالات زوج (۲، ۴، ۶، ...)" ]
+  ].forEach(([value, label]) => {
+    const option = document.createElement("option");
+    option.value = value;
+    option.textContent = label;
+    selectionSelect.appendChild(option);
+  });
+  selectionSelect.value = questionSelectionMode;
+  selectionSelect.addEventListener("change", () => {
+    questionSelectionMode = selectionSelect.value;
+    updateQuestionSelectionPreview();
+  });
+  selectionField.append(selectionLabel, selectionSelect);
+
+  const orderField = document.createElement("div");
+  orderField.className = "question-selection-field";
+  const orderLabel = document.createElement("label");
+  orderLabel.htmlFor = "questionOrderMode";
+  orderLabel.textContent = "ترتیب نمایش";
+  const orderSelect = document.createElement("select");
+  orderSelect.id = "questionOrderMode";
+  orderSelect.setAttribute("aria-label", "ترتیب نمایش سؤالات");
+  [
+    ["asc", "از سؤال ۱ به سمت آخر"],
+    ["desc", "از آخرین سؤال به سمت سؤال ۱"]
+  ].forEach(([value, label]) => {
+    const option = document.createElement("option");
+    option.value = value;
+    option.textContent = label;
+    orderSelect.appendChild(option);
+  });
+  orderSelect.value = questionOrderMode;
+  orderSelect.addEventListener("change", () => {
+    questionOrderMode = orderSelect.value;
+    updateQuestionSelectionPreview();
+  });
+  orderField.append(orderLabel, orderSelect);
+
+  grid.append(selectionField, orderField);
+
+  const help = document.createElement("p");
+  help.className = "question-selection-help";
+  help.textContent =
+    "شماره فرد و زوج بر اساس شماره اصلی سؤال در بانک همان فصل محاسبه می‌شود. برای ادامه آزمون نیمه‌تمام، تنظیمات ذخیره‌شده همان آزمون بازیابی خواهد شد.";
+
+  const preview = document.createElement("p");
+  preview.id = "questionSelectionPreview";
+  preview.className = "question-selection-preview";
+  questionSelectionPreview = preview;
+
+  panel.append(heading, grid, help, preview);
+
+  const controls = chapterSelect.closest(".chapter-controls");
+  if (controls && controls.parentElement) {
+    controls.insertAdjacentElement("afterend", panel);
+  } else if (statusMessage && statusMessage.parentElement) {
+    statusMessage.insertAdjacentElement("beforebegin", panel);
+  } else {
+    document.body.insertBefore(panel, document.body.firstChild);
+  }
+
+  updateQuestionSelectionPreview();
+}
+
+function updateQuestionSelectionPreview(totalQuestions = null) {
+  if (!questionSelectionPreview) return;
+
+  const config = getSelectedQuizConfig();
+  questionSelectionMode = config.selectionMode;
+  questionOrderMode = config.orderMode;
+
+  const selectedChapter = chapters.find((item) => item.file === chapterSelect.value);
+  const chapterName = selectedChapter ? selectedChapter.title : "فصل انتخاب‌شده";
+
+  if (Number.isInteger(totalQuestions) && totalQuestions > 0) {
+    const count = buildQuestionIndexes(
+      totalQuestions,
+      config.selectionMode,
+      config.orderMode
+    ).length;
+    questionSelectionPreview.textContent =
+      `${chapterName}: ${count} سؤال از ${totalQuestions} سؤال برای این آزمون انتخاب می‌شود.`;
+  } else {
+    const modeText = getSelectionModeLabel(config.selectionMode);
+    const orderText = getOrderModeLabel(config.orderMode);
+    questionSelectionPreview.textContent =
+      `انتخاب فعلی: ${modeText}، ${orderText}.`;
+  }
+}
+
 
 function getQuestionIdentity(question) {
   const explicitId = question.id ?? question.questionId ?? question.qid ?? question.uid;
@@ -279,21 +471,28 @@ function makeBookmarkKey(chapterFile, question) {
   return String(chapterFile) + "::" + getQuestionIdentity(question);
 }
 
-function updateBookmarkButton() {
-  if (!toggleBookmarkBtn || !currentQuestions.length) return;
-  const question = currentQuestions[currentQuestionIndex];
-  const chapterFile = question._bookmarkChapterFile || (currentChapter ? currentChapter.file : "");
-  const marked = Boolean(savedData.bookmarks[makeBookmarkKey(chapterFile, question)]);
-  toggleBookmarkBtn.textContent = marked ? "★ این سؤال نشان‌دار است" : "☆ نشان‌دار کردن سؤال";
-  toggleBookmarkBtn.classList.toggle("is-bookmarked", marked);
-  toggleBookmarkBtn.setAttribute("aria-pressed", marked ? "true" : "false");
+function countBookmarksForChapter(chapterFile) {
+  if (!chapterFile) return 0;
+  const prefix = String(chapterFile) + "::";
+  return Object.keys(savedData.bookmarks || {}).filter((key) => key.startsWith(prefix)).length;
 }
 
 function updateBookmarkReviewButton() {
   if (!reviewBookmarksBtn) return;
-  const count = Object.keys(savedData.bookmarks || {}).length;
-  reviewBookmarksBtn.textContent = "مرور سؤالات نشان‌دار (" + count + ")";
-  reviewBookmarksBtn.disabled = count === 0;
+  const chapterFile = chapterSelect ? chapterSelect.value : "";
+  const count = countBookmarksForChapter(chapterFile);
+  reviewBookmarksBtn.textContent = "مرور سؤالات نشان‌دار این فصل (" + count + ")";
+  reviewBookmarksBtn.disabled = !chapterFile || count === 0;
+}
+
+function updateBookmarkButton() {
+  if (!toggleBookmarkBtn || !currentQuestions.length || !currentChapter) return;
+  const question = currentQuestions[currentQuestionIndex];
+  const chapterFile = question._bookmarkChapterFile || currentChapter.file;
+  const marked = Boolean(savedData.bookmarks[makeBookmarkKey(chapterFile, question)]);
+  toggleBookmarkBtn.textContent = marked ? "★ این سؤال نشان‌دار است" : "☆ نشان‌دار کردن سؤال";
+  toggleBookmarkBtn.classList.toggle("is-bookmarked", marked);
+  toggleBookmarkBtn.setAttribute("aria-pressed", marked ? "true" : "false");
 }
 
 function toggleCurrentBookmark() {
@@ -301,21 +500,24 @@ function toggleCurrentBookmark() {
   const question = currentQuestions[currentQuestionIndex];
   const chapterFile = question._bookmarkChapterFile || currentChapter.file;
   const chapterTitle = question._bookmarkChapterTitle || currentChapter.title;
-  const sourceIndex = Number.isInteger(question._bookmarkSourceIndex) ? question._bookmarkSourceIndex : currentQuestionIndex;
+  const originalIndex = Number.isInteger(question._bookmarkSourceIndex)
+    ? question._bookmarkSourceIndex
+    : (currentQuestionIndexes[currentQuestionIndex] ?? currentQuestionIndex);
   const key = makeBookmarkKey(chapterFile, question);
 
   if (savedData.bookmarks[key]) {
     delete savedData.bookmarks[key];
-    setStatus("نشان این سؤال برداشته شد.");
+    setStatus("نشان این سؤال از فهرست همین فصل برداشته شد.");
   } else {
     savedData.bookmarks[key] = {
-      chapterFile, chapterTitle,
+      chapterFile,
+      chapterTitle,
       questionIdentity: getQuestionIdentity(question),
-      questionIndex: sourceIndex,
+      questionIndex: originalIndex,
       stem: getQuestionText(question),
       markedAt: new Date().toISOString()
     };
-    setStatus("سؤال به فهرست سؤالات نشان‌دار اضافه شد.");
+    setStatus("سؤال به فهرست نشان‌دارهای همین فصل اضافه شد.");
   }
   saveData();
   updateBookmarkButton();
@@ -323,54 +525,71 @@ function toggleCurrentBookmark() {
 }
 
 async function startBookmarkedReview() {
-  if (!Object.keys(savedData.bookmarks || {}).length) {
-    setStatus("هنوز سؤالی نشان‌دار نشده است.");
+  const chapterFile = chapterSelect.value;
+  const chapter = chapters.find((item) => item.file === chapterFile);
+  if (!chapter) {
+    setStatus("ابتدا فصل موردنظر را انتخاب کنید.");
     return;
   }
+
+  const bookmarkCount = countBookmarksForChapter(chapter.file);
+  if (!bookmarkCount) {
+    setStatus("برای این فصل هنوز سؤالی نشان‌دار نشده است.");
+    return;
+  }
+
   reviewBookmarksBtn.disabled = true;
-  setStatus("در حال گردآوری سؤالات نشان‌دار از فصل‌ها...");
+  setStatus("در حال بارگذاری سؤالات نشان‌دار فصل انتخاب‌شده...");
   try {
-    const collected = [];
-    for (const chapter of chapters) {
-      try {
-        const response = await fetch(DATA_PATH + chapter.file, { cache: "no-store" });
-        if (!response.ok) continue;
-        const questions = getQuestionList(await response.json());
-        questions.forEach((question, index) => {
-          if (!savedData.bookmarks[makeBookmarkKey(chapter.file, question)]) return;
-          collected.push({
-            ...question,
-            _bookmarkChapterFile: chapter.file,
-            _bookmarkChapterTitle: chapter.title,
-            _bookmarkSourceIndex: index
-          });
-        });
-      } catch (_) {
-        // فصل‌های بارگذاری‌نشده در این نسخه نادیده گرفته می‌شوند.
-      }
-    }
-    if (!collected.length) {
-      setStatus("سؤالات نشان‌دار در فایل‌های فعلی پیدا نشدند؛ فایل فصل‌ها را بررسی کنید.");
+    const response = await fetch(DATA_PATH + chapter.file, { cache: "no-store" });
+    if (!response.ok) throw new Error("HTTP " + response.status);
+    const data = await response.json();
+    const allQuestions = getQuestionList(data);
+    const indexes = [];
+    const markedQuestions = [];
+
+    allQuestions.forEach((question, index) => {
+      if (!savedData.bookmarks[makeBookmarkKey(chapter.file, question)]) return;
+      indexes.push(index);
+      markedQuestions.push({
+        ...question,
+        _bookmarkChapterFile: chapter.file,
+        _bookmarkChapterTitle: chapter.title,
+        _bookmarkSourceIndex: index
+      });
+    });
+
+    if (!markedQuestions.length) {
+      setStatus("نشان‌های ذخیره‌شده با سؤالات فعلی این فصل تطابق ندارند.");
       return;
     }
-    currentChapter = { file: "__bookmarked_review__", title: "مرور سؤالات نشان‌دار" };
-    currentQuestions = collected;
+
+    currentChapter = chapter;
+    currentQuestionIndexes = indexes;
+    totalChapterQuestionCount = allQuestions.length;
+    currentQuestions = markedQuestions;
     currentQuestionIndex = 0;
+    isBookmarkReviewMode = true;
     currentSession = {
-      chapterFile: currentChapter.file,
-      chapterTitle: currentChapter.title,
+      chapterFile: chapter.file,
+      chapterTitle: chapter.title + " — مرور نشان‌دارها",
       startedAt: new Date().toISOString(),
       currentIndex: 0,
       answers: {},
-      completed: false
+      completed: false,
+      isBookmarkReview: true,
+      questionIndexes: indexes.slice(),
+      totalChapterQuestions: allQuestions.length
     };
+
+    chapterTitle.textContent = chapter.title + " — مرور سؤالات نشان‌دار";
     sessionSummary.hidden = true;
     quizSection.hidden = false;
     renderQuestion();
-    setStatus(collected.length + " سؤال نشان‌دار برای مرور آماده شد.");
+    setStatus(markedQuestions.length + " سؤال نشان‌دار از فصل «" + chapter.title + "» برای مرور آماده شد.");
   } catch (error) {
     console.error(error);
-    setStatus("بارگذاری سؤالات نشان‌دار ناموفق بود. اتصال یا فایل‌های فصل را بررسی کنید.");
+    setStatus("بارگذاری سؤالات نشان‌دار ناموفق بود. فایل فصل را بررسی کنید.");
   } finally {
     updateBookmarkReviewButton();
   }
@@ -380,7 +599,7 @@ function makeSessionKey(chapter) {
   return chapter.file;
 }
 
-function startNewSession(chapter, questions) {
+function startNewSession(chapter, questions, config = getSelectedQuizConfig()) {
   const key = makeSessionKey(chapter);
   const oldSession = savedData.sessions[key];
 
@@ -389,7 +608,7 @@ function startNewSession(chapter, questions) {
     const continueOld = window.confirm(
       "برای این فصل یک نشست نیمه‌تمام وجود دارد.\n" +
       "برای ادامه همان نشست، گزینه «ادامه آخرین نشست» را بزنید.\n\n" +
-      "آیا می‌خواهید نشست جدیدی از ابتدا شروع کنید؟"
+      "آیا می‌خواهید نشست جدیدی با تنظیمات انتخاب‌شده شروع کنید؟"
     );
 
     if (!continueOld) {
@@ -398,8 +617,22 @@ function startNewSession(chapter, questions) {
     }
   }
 
+  const questionIndexes = buildQuestionIndexes(
+    questions.length,
+    config.selectionMode,
+    config.orderMode
+  );
+
+  if (!questionIndexes.length) {
+    setStatus("با تنظیمات انتخاب‌شده سؤالی برای آزمون وجود ندارد.");
+    return;
+  }
+
+  isBookmarkReviewMode = false;
   currentChapter = chapter;
-  currentQuestions = questions;
+  totalChapterQuestionCount = questions.length;
+  currentQuestionIndexes = questionIndexes;
+  currentQuestions = questionIndexes.map((index) => questions[index]);
   currentQuestionIndex = 0;
 
   currentSession = {
@@ -408,19 +641,31 @@ function startNewSession(chapter, questions) {
     startedAt: new Date().toISOString(),
     currentIndex: 0,
     answers: {},
-    completed: false
+    completed: false,
+    selectionMode: config.selectionMode,
+    orderMode: config.orderMode,
+    questionIndexes: questionIndexes.slice(),
+    totalChapterQuestions: questions.length
   };
+
+  chapterTitle.textContent =
+    `${chapter.title} — ${getSelectionModeLabel(config.selectionMode)} — ${getOrderModeLabel(config.orderMode)}`;
 
   savedData.sessions[key] = currentSession;
   saveData();
   trackEvent("chapter_start", {
     chapter_file: chapter.file,
-    chapter_title: chapter.title
+    chapter_title: chapter.title,
+    selection_mode: config.selectionMode,
+    question_order: config.orderMode,
+    selected_question_count: currentQuestions.length
   });
   sessionSummary.hidden = true;
   quizSection.hidden = false;
   renderQuestion();
-  setStatus("نشست جدید آغاز شد. پیشرفت شما به‌صورت خودکار ذخیره می‌شود.");
+  setStatus(
+    `نشست جدید آغاز شد: ${currentQuestions.length} سؤال انتخاب شده است. پیشرفت شما به‌صورت خودکار ذخیره می‌شود.`
+  );
 }
 
 function resumeSession(chapter, questions) {
@@ -432,23 +677,50 @@ function resumeSession(chapter, questions) {
     return;
   }
 
+  isBookmarkReviewMode = false;
   currentChapter = chapter;
-  currentQuestions = questions;
+  totalChapterQuestionCount = questions.length;
+  currentQuestionIndexes = getSavedQuestionIndexes(session, questions.length);
+  currentQuestions = currentQuestionIndexes.map((index) => questions[index]);
   currentSession = session;
+
+  // برای نشست‌های قدیمی، تنظیمات پیش‌فرض همه سؤال‌ها و ترتیب صعودی است.
+  currentSession.selectionMode =
+    ["all", "odd", "even"].includes(currentSession.selectionMode)
+      ? currentSession.selectionMode
+      : "all";
+  currentSession.orderMode = currentSession.orderMode === "desc" ? "desc" : "asc";
+  currentSession.questionIndexes = currentQuestionIndexes.slice();
+  currentSession.totalChapterQuestions = questions.length;
+
+  // تنظیمات انتخاب‌گر نیز با نشست بازیابی‌شده هماهنگ می‌شوند.
+  const selectionControl = $("questionSelectionMode");
+  const orderControl = $("questionOrderMode");
+  if (selectionControl) selectionControl.value = currentSession.selectionMode;
+  if (orderControl) orderControl.value = currentSession.orderMode;
+  questionSelectionMode = currentSession.selectionMode;
+  questionOrderMode = currentSession.orderMode;
+  updateQuestionSelectionPreview(questions.length);
 
   currentQuestionIndex = Math.min(
     Math.max(Number(session.currentIndex) || 0, 0),
-    Math.max(questions.length - 1, 0)
+    Math.max(currentQuestions.length - 1, 0)
   );
+
+  chapterTitle.textContent =
+    `${chapter.title} — ${getSelectionModeLabel(currentSession.selectionMode)} — ${getOrderModeLabel(currentSession.orderMode)}`;
+
   trackEvent("chapter_resume", {
     chapter_file: chapter.file,
-    chapter_title: chapter.title
+    chapter_title: chapter.title,
+    selection_mode: currentSession.selectionMode,
+    question_order: currentSession.orderMode
   });
 
   sessionSummary.hidden = true;
   quizSection.hidden = false;
   renderQuestion();
-  setStatus("نشست قبلی بازیابی شد؛ می‌توانید از همان‌جا ادامه دهید.");
+  setStatus("نشست قبلی با همان انتخاب و ترتیب ذخیره‌شده بازیابی شد.");
 }
 
 async function loadChapter(mode) {
@@ -477,9 +749,10 @@ async function loadChapter(mode) {
     const questions = getQuestionList(data);
 
     if (!questions.length) {
-            throw new Error("فایل فصل فاقد فهرست سؤال معتبر است.");
+      throw new Error("فایل فصل فاقد فهرست سؤال معتبر است.");
     }
 
+    updateQuestionSelectionPreview(questions.length);
     const unfinished = savedData.sessions[chapter.file];
 
     if (mode === "resume") {
@@ -489,7 +762,7 @@ async function loadChapter(mode) {
         setStatus("نشست نیمه‌تمامی برای این فصل پیدا نشد.");
       }
     } else {
-      startNewSession(chapter, questions);
+      startNewSession(chapter, questions, getSelectedQuizConfig());
     }
   } catch (error) {
     console.error(error);
@@ -509,10 +782,10 @@ function renderQuestion() {
   const options = getOptions(question);
   const savedAnswer = currentSession.answers[currentQuestionIndex];
   const correctIndex = getCorrectIndex(question);
+  const originalQuestionNumber = (currentQuestionIndexes[currentQuestionIndex] ?? currentQuestionIndex) + 1;
 
-  chapterTitle.textContent = currentChapter ? currentChapter.title : "مرور سؤالات";
   questionCounter.textContent =
-    `سؤال ${currentQuestionIndex + 1} از ${currentQuestions.length}`;
+    `سؤال ${originalQuestionNumber} از ${totalChapterQuestionCount} — تمرین ${currentQuestionIndex + 1} از ${currentQuestions.length}`;
 
   const answeredCount = Object.keys(currentSession.answers).length;
   progressBar.style.width =
@@ -620,7 +893,7 @@ function showFeedback(question, savedAnswer) {
     const item = document.createElement("div");
     item.className = "option-explanation";
 
-    // برچسب گزینه در ستون مستقل قرار می‌گیرد تا با جهت متن توضیح تداخل نداشته باشد.
+    // برچسب گزینه در ستون مستقل قرار می‌گیرد.
     const strong = document.createElement("strong");
     strong.className = "option-explanation-label";
     strong.dir = "ltr";
@@ -628,7 +901,10 @@ function showFeedback(question, savedAnswer) {
 
     const text = document.createElement("span");
     text.className = "option-explanation-text";
-    text.dir = "auto";
+
+    // جهت پایه متن فارسی است؛ واژه‌های انگلیسی درون جمله
+    // به‌وسیله الگوریتم دوجهته مرورگر نمایش داده می‌شوند.
+    text.dir = "rtl";
     text.textContent = explanation;
 
     item.append(strong, text);
@@ -665,6 +941,16 @@ function finishSession() {
   if (!currentSession || !currentChapter) return;
 
   const stats = calculateStats(currentSession);
+  if (isBookmarkReviewMode) {
+    summaryAnswered.textContent = stats.answered;
+    summaryCorrect.textContent = stats.correct;
+    summaryPercent.textContent = stats.percent + "٪";
+    quizSection.hidden = true;
+    sessionSummary.hidden = false;
+    setStatus("مرور سؤالات نشان‌دار پایان یافت؛ این مرور در آمار نشست‌های آزمون ثبت نمی‌شود.");
+    return;
+  }
+
   const key = makeSessionKey(currentChapter);
 
   currentSession.completed = true;
@@ -688,37 +974,77 @@ function finishSession() {
     answered: stats.answered,
     correct: stats.correct,
     percent: stats.percent,
-    totalQuestions: currentQuestions.length
+    totalQuestions: currentQuestions.length,
+    chapterTotalQuestions: totalChapterQuestionCount,
+    selectionMode: currentSession.selectionMode || "all",
+    orderMode: currentSession.orderMode || "asc"
   });
 
-  // نشست‌های تکمیل‌شده را در تاریخچه نگه می‌داریم؛ نمودار فقط پنج مورد آخر را نشان می‌دهد.
+  // فقط پنج نشست آخر هر فصل نگهداری می‌شود؛ تاریخچه فصل‌های دیگر مستقل است.
+  const thisChapterHistory = savedData.history
+    .filter((record) => record.chapterFile === currentChapter.file)
+    .slice(-5);
+  savedData.history = savedData.history.filter(
+    (record) => record.chapterFile !== currentChapter.file
+  ).concat(thisChapterHistory);
+
   saveData();
 
   summaryAnswered.textContent = stats.answered;
   summaryCorrect.textContent = stats.correct;
   summaryPercent.textContent = stats.percent + "٪";
-    quizSection.hidden = true;
+
+  quizSection.hidden = true;
   sessionSummary.hidden = false;
   renderHistory();
-  setStatus("نشست پایان یافت و آمار آن ذخیره شد.");
+  setStatus(
+    `نشست پایان یافت: ${currentQuestions.length} سؤال در این آزمون در نظر گرفته شد و آمار آن ذخیره شد.`
+  );
+}
+
+function formatHistoryTitle(record) {
+  const title = record.chapterTitle || record.chapterFile || "";
+  if (!title) return "";
+
+  const hasSettings = record.selectionMode || record.orderMode;
+  if (!hasSettings) return title;
+
+  return `${title} (${getSelectionModeLabel(record.selectionMode || "all")}، ${getOrderModeLabel(record.orderMode || "asc")})`;
 }
 
 function renderHistory() {
-  const recent = savedData.history.slice(-5).reverse();
+  const selectedFile = chapterSelect ? chapterSelect.value : "";
+  const selectedChapter = chapters.find((chapter) => chapter.file === selectedFile);
+  const recent = selectedFile
+    ? savedData.history.filter((record) => record.chapterFile === selectedFile).slice(-5).reverse()
+    : [];
 
   sessionChart.replaceChildren();
   sessionTableBody.replaceChildren();
 
-  if (!recent.length) {
+  if (!selectedChapter) {
     const empty = document.createElement("p");
     empty.className = "chart-empty";
-    empty.textContent = "پس از تکمیل اولین نشست، نمودار اینجا نمایش داده می‌شود.";
+    empty.textContent = "برای مشاهده آمار، ابتدا یک فصل را از فهرست بالا انتخاب کنید.";
     sessionChart.appendChild(empty);
-
     const row = document.createElement("tr");
     const cell = document.createElement("td");
     cell.colSpan = 6;
-    cell.textContent = "هنوز نشستی ثبت نشده است.";
+    cell.textContent = "فصلی انتخاب نشده است.";
+    row.appendChild(cell);
+    sessionTableBody.appendChild(row);
+    return;
+  }
+
+  if (!recent.length) {
+    const empty = document.createElement("p");
+    empty.className = "chart-empty";
+    empty.textContent = "هنوز نشست تکمیل‌شده‌ای برای این فصل ثبت نشده است.";
+    sessionChart.appendChild(empty);
+    const row = document.createElement("tr");
+    const cell = document.createElement("td");
+    cell.colSpan = 6;
+    cell.textContent = "برای این فصل هنوز آماری وجود ندارد.";
     row.appendChild(cell);
     sessionTableBody.appendChild(row);
     return;
@@ -727,25 +1053,22 @@ function renderHistory() {
   recent.slice().reverse().forEach((record, index) => {
     const item = document.createElement("div");
     item.className = "chart-item";
-
     const percent = document.createElement("div");
     percent.className = "chart-percent";
     percent.textContent = record.percent + "٪";
-
     const barArea = document.createElement("div");
     barArea.className = "chart-bar-area";
-
     const bar = document.createElement("div");
     bar.className = "chart-bar";
     bar.style.height = Math.max(2, record.percent) + "%";
-    bar.title = `${record.chapterTitle}: ${record.percent} درصد`;
-
+    bar.title = `${selectedChapter.title}: ${record.percent} درصد`;
     barArea.appendChild(bar);
-
     const label = document.createElement("div");
     label.className = "chart-label";
-    label.textContent = record.chapterTitle || `نشست ${index + 1}`;
-
+    const dateLabel = record.finishedAt
+      ? new Date(record.finishedAt).toLocaleDateString("fa-IR")
+      : `نشست ${index + 1}`;
+    label.textContent = dateLabel;
     item.append(percent, barArea, label);
     sessionChart.appendChild(item);
   });
@@ -755,10 +1078,11 @@ function renderHistory() {
     const date = record.finishedAt
       ? new Date(record.finishedAt).toLocaleDateString("fa-IR")
       : "—";
-
+    const selectionLabel = getSelectionModeLabel(record.selectionMode || "all");
+    const orderLabel = getOrderModeLabel(record.orderMode || "asc");
     [
       recent.length - index,
-      record.chapterTitle || record.chapterFile || "—",
+      `${selectionLabel}، ${orderLabel}`,
       date,
       record.answered,
       record.correct,
@@ -768,7 +1092,6 @@ function renderHistory() {
       cell.textContent = String(value);
       row.appendChild(cell);
     });
-
     sessionTableBody.appendChild(row);
   });
 }
@@ -786,6 +1109,8 @@ function resumeLatestSession() {
   }
 
   chapterSelect.value = unfinished.chapterFile;
+  updateBookmarkReviewButton();
+  renderHistory();
   loadChapter("resume");
 }
 
@@ -807,6 +1132,18 @@ function downloadBackup() {
 
 function initialize() {
   setupAnalyticsConsent();
+  createQuestionSelectionControls();
+
+  const historyPanel = sessionChart ? sessionChart.closest(".panel") : null;
+  if (historyPanel) {
+    const historyHeading = historyPanel.querySelector("h2");
+    if (historyHeading) historyHeading.textContent = "آمار پنج نشست آخر فصل انتخاب‌شده";
+  }
+  const historyTable = sessionTableBody ? sessionTableBody.closest("table") : null;
+  if (historyTable) {
+    const secondHeader = historyTable.querySelector("thead th:nth-child(2)");
+    if (secondHeader) secondHeader.textContent = "تنظیمات آزمون";
+  }
 
   chapters.forEach((chapter) => {
     const option = document.createElement("option");
@@ -817,6 +1154,11 @@ function initialize() {
 
   loadChapterBtn.addEventListener("click", () => loadChapter("new"));
   resumeBtn.addEventListener("click", resumeLatestSession);
+  chapterSelect.addEventListener("change", () => {
+    updateQuestionSelectionPreview();
+    updateBookmarkReviewButton();
+    renderHistory();
+  });
 
   previousBtn.addEventListener("click", () => {
     goToQuestion(currentQuestionIndex - 1);
@@ -847,8 +1189,9 @@ function initialize() {
   if (toggleBookmarkBtn) toggleBookmarkBtn.addEventListener("click", toggleCurrentBookmark);
   if (reviewBookmarksBtn) reviewBookmarksBtn.addEventListener("click", startBookmarkedReview);
 
-  renderHistory();
+  updateQuestionSelectionPreview();
   updateBookmarkReviewButton();
+  renderHistory();
 }
 
 initialize();
