@@ -1,104 +1,128 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fa" dir="rtl">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <title>NeuroLearn | آزمون نورولوژی</title>
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f7fb">
+  <meta name="description" content="بانک سؤالات نورولوژی برای آمادگی آزمون ارتقا و بورد">
+  <title>NeuroLearn | بانک سؤالات نورولوژی</title>
   <link rel="stylesheet" href="css/style.css">
 
-  <!-- Google Analytics 4 -->
+  <!-- Google Analytics 4: NeuroLearn -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    (function () {
+      var savedConsent = null;
+      try { savedConsent = localStorage.getItem('neurolearn_ga_consent'); } catch (e) {}
+      gtag('consent', 'default', {
+        analytics_storage: savedConsent === 'granted' ? 'granted' : 'denied',
+        ad_storage: 'denied',
+        ad_user_data: 'denied',
+        ad_personalization: 'denied',
+        wait_for_update: 500
+      });
+    })();
+  </script>
+
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-JL752XLNTH"></script>
 
   <script>
-    window.dataLayer = window.dataLayer || [];
-
-    function gtag() {
-      dataLayer.push(arguments);
-    }
-
-    // Default consent: denied
-    gtag('consent', 'default', {
-      analytics_storage: 'denied',
-      ad_storage: 'denied',
-      ad_user_data: 'denied',
-      ad_personalization: 'denied'
-    });
-
     gtag('js', new Date());
-
-    gtag('config', 'G-JL752XLNTH', {
-      send_page_view: false
-    });
+    gtag('config', 'G-JL752XLNTH', { send_page_view: false });
+    try {
+      if (localStorage.getItem('neurolearn_ga_consent') === 'granted') {
+        gtag('event', 'page_view');
+      }
+    } catch (e) {}
   </script>
-
-  <script src="js/app.js" defer></script>
 </head>
 
 <body>
 
   <header class="app-header">
-    <h1>NeuroLearn</h1>
-    <p>سامانه تمرین و مرور سؤالات نورولوژی</p>
+    <p>NEUROLEARN</p>
+    <h1>بانک سؤالات نورولوژی</h1>
+    <p>آمادگی آزمون ارتقا و بورد دستیاری</p>
   </header>
 
   <main class="container">
 
-    <section class="chapter-section">
-      <h2>انتخاب مبحث</h2>
+    <section class="panel">
+      <h2>انتخاب فصل</h2>
+
+      <p class="muted">
+        فصل موردنظر را انتخاب کنید. فصل‌های بازیابی‌شده در این نسخه فعال هستند.
+      </p>
 
       <div class="chapter-controls">
-        <select id="chapterSelect">
-          <option value="">انتخاب فصل</option>
+
+        <select id="chapterSelect" aria-label="انتخاب فصل">
+          <option value="">انتخاب فصل...</option>
         </select>
 
         <button id="loadChapterBtn" type="button">
-          شروع آزمون
+          شروع نشست جدید
         </button>
 
-        <button id="resumeBtn" type="button">
-          ادامه آزمون قبلی
+        <button id="resumeBtn" class="secondary" type="button">
+          ادامه آخرین نشست
         </button>
+
+        <button id="reviewBookmarksBtn" class="secondary" type="button">
+          مرور سؤالات نشان‌دار (۰)
+        </button>
+
+        <button id="backupBtn" class="secondary" type="button">
+          دریافت نسخه پشتیبان
+        </button>
+
       </div>
 
-      <div id="statusMessage"></div>
+      <p id="statusMessage" role="status" aria-live="polite">
+        آماده بارگذاری فصل‌ها
+      </p>
     </section>
 
-    <!-- Quiz Section -->
-    <section id="quizSection" hidden>
 
-      <div class="quiz-header">
-        <h2 id="chapterTitle"></h2>
+    <section id="quizSection" class="panel" hidden>
 
-        <div class="progress-info">
-          <span id="questionCounter"></span>
-
-          <div class="progress-track">
-            <div id="progressBar"></div>
-          </div>
-        </div>
+      <div class="quiz-heading">
+        <h2 id="chapterTitle">عنوان فصل</h2>
+        <span id="questionCounter" class="counter">سؤال</span>
       </div>
 
-      <div class="question-card">
-
-        <div id="questionStem" class="question-stem"></div>
-
-        <div id="optionsContainer"></div>
-
-        <!-- Answer Feedback -->
-        <div id="feedbackBox" hidden>
-          <div id="answerFeedback"></div>
-          <div id="optionExplanations"></div>
-          <div id="examTip"></div>
-        </div>
-
+      <div class="progress-track">
+        <div id="progressBar" class="progress-bar"></div>
       </div>
 
-      <div class="quiz-navigation">
+      <div id="bookmarkActionRow" class="bookmark-action-row">
+        <button
+          id="toggleBookmarkBtn"
+          class="bookmark-button"
+          type="button"
+          aria-pressed="false">
+          ☆ نشان‌دار کردن سؤال
+        </button>
+      </div>
 
-        <button id="previousBtn" type="button">
+      <div id="questionStem" class="question-stem"></div>
+
+      <div id="optionsContainer" class="options-container"></div>
+
+      <section id="feedbackBox" class="feedback-box" hidden>
+
+        <div id="answerFeedback"></div>
+
+        <div id="optionExplanations"></div>
+
+        <div id="examTip" class="exam-tip" hidden></div>
+
+      </section>
+
+      <div class="quiz-actions">
+
+        <button id="previousBtn" class="secondary" type="button">
           سؤال قبلی
         </button>
 
@@ -106,88 +130,166 @@
           سؤال بعدی
         </button>
 
-        <button id="finishBtn" type="button">
-          پایان آزمون
+        <button id="finishBtn" class="finish-button" type="button">
+          پایان نشست
         </button>
 
       </div>
-
     </section>
 
-    <!-- Session Summary -->
-    <section id="sessionSummary" hidden>
 
-      <h2>نتیجه آزمون</h2>
+    <section id="sessionSummary" class="panel" hidden>
 
-      <div class="summary-items">
+      <h2>گزارش نشست</h2>
 
-        <p>
-          تعداد پاسخ داده‌شده:
-          <strong id="summaryAnswered"></strong>
-        </p>
+      <div class="stats-grid">
 
-        <p>
-          تعداد پاسخ صحیح:
-          <strong id="summaryCorrect"></strong>
-        </p>
+        <div class="stat-card">
+          <span>تعداد پاسخ‌داده‌شده</span>
+          <strong id="summaryAnswered">۰</strong>
+        </div>
 
-        <p>
-          درصد پاسخ صحیح:
-          <strong id="summaryPercent"></strong>
-        </p>
+        <div class="stat-card">
+          <span>پاسخ صحیح</span>
+          <strong id="summaryCorrect">۰</strong>
+        </div>
+
+        <div class="stat-card">
+          <span>درصد پاسخ صحیح</span>
+          <strong id="summaryPercent">۰٪</strong>
+        </div>
 
       </div>
 
       <button id="backToQuizBtn" type="button">
-        بازگشت به آزمون
+        بازگشت به سؤال‌ها
       </button>
 
     </section>
 
-    <!-- Statistics -->
-    <section class="statistics-section">
 
-      <h2>آمار عملکرد</h2>
+    <section class="panel">
 
-      <div class="chart-container">
-        <div id="sessionChart" class="chart"></div>
+      <h2>گزارش نشست‌های اخیر</h2>
+
+      <div id="sessionChart" class="chart">
+        <p class="chart-empty">
+          پس از تکمیل اولین نشست، نمودار نمایش داده می‌شود.
+        </p>
       </div>
 
-      <h3>نتایج پنج جلسه اخیر</h3>
-
-      <div class="table-container">
+      <div class="table-wrapper">
 
         <table>
+
           <thead>
             <tr>
-              <th>جلسه</th>
-              <th>تعداد پاسخ</th>
-              <th>پاسخ صحیح</th>
-              <th>درصد موفقیت</th>
+              <th>نشست</th>
+              <th>فصل</th>
+              <th>تاریخ</th>
+              <th>پاسخ‌داده‌شده</th>
+              <th>صحیح</th>
+              <th>درصد</th>
             </tr>
           </thead>
 
           <tbody id="sessionTableBody"></tbody>
+
         </table>
 
       </div>
-
-    </section>
-
-    <!-- Backup -->
-    <section class="backup-section">
-
-      <button id="backupBtn" type="button">
-        تهیه نسخه پشتیبان
-      </button>
-
     </section>
 
   </main>
 
-  <footer>
-    <p>NeuroLearn</p>
+
+  <footer class="app-footer">
+    محتوای آموزشی برای مرور و آمادگی آزمون است؛ تصمیم‌گیری بالینی باید بر اساس منابع معتبر و پروتکل محل کار انجام شود.
   </footer>
+
+
+  <div
+    id="gaConsentNotice"
+    role="dialog"
+    aria-live="polite"
+    aria-label="تنظیمات حریم خصوصی"
+    style="display:none;position:fixed;z-index:9999;bottom:14px;left:14px;right:14px;max-width:720px;margin:auto;background:#fff;border:1px solid #d7dee8;border-radius:12px;padding:14px 16px;box-shadow:0 6px 24px rgba(0,0,0,.16);font-family:Tahoma,Arial,sans-serif;color:#263445;line-height:1.8;">
+
+    <div style="font-weight:700;margin-bottom:5px;">
+      تنظیمات حریم خصوصی
+    </div>
+
+    <div style="font-size:13px;margin-bottom:10px;">
+      برای کمک به بهبود NeuroLearn، می‌توانیم آمار کلی بازدید و استفاده از سایت را با Google Analytics اندازه‌گیری کنیم. با انتخاب «موافقم»، ذخیره‌سازی تحلیل‌ها فعال می‌شود. در صورت عدم موافقت، این نوع اندازه‌گیری غیرفعال می‌ماند.
+    </div>
+
+    <div style="display:flex;gap:8px;flex-wrap:wrap;">
+
+      <button
+        id="gaAcceptBtn"
+        type="button"
+        style="border:0;border-radius:7px;padding:8px 14px;background:#2457a6;color:#fff;cursor:pointer;">
+        موافقم
+      </button>
+
+      <button
+        id="gaDeclineBtn"
+        type="button"
+        style="border:1px solid #aab6c5;border-radius:7px;padding:8px 14px;background:#f5f7fa;color:#263445;cursor:pointer;">
+        عدم موافقت
+      </button>
+
+    </div>
+  </div>
+
+
+  <script>
+    (function () {
+
+      var notice = document.getElementById('gaConsentNotice');
+      var choice = null;
+
+      try {
+        choice = localStorage.getItem('neurolearn_ga_consent');
+      } catch (e) {}
+
+      if (!choice) {
+        notice.style.display = 'block';
+      }
+
+      document.getElementById('gaAcceptBtn').addEventListener('click', function () {
+
+        try {
+          localStorage.setItem('neurolearn_ga_consent', 'granted');
+        } catch (e) {}
+
+        gtag('consent', 'update', {
+          analytics_storage: 'granted'
+        });
+
+        gtag('event', 'page_view');
+
+        notice.style.display = 'none';
+      });
+
+      document.getElementById('gaDeclineBtn').addEventListener('click', function () {
+
+        try {
+          localStorage.setItem('neurolearn_ga_consent', 'denied');
+        } catch (e) {}
+
+        gtag('consent', 'update', {
+          analytics_storage: 'denied'
+        });
+
+        notice.style.display = 'none';
+      });
+
+    })();
+  </script>
+
+
+  <script src="js/app.js"></script>
 
 </body>
 </html>
