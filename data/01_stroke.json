@@ -5850,6 +5850,406 @@
       ],
       "examTip": "AF خطر ischemic stroke را تقریباً پنج برابر افزایش می‌دهد؛ تصمیم anticoagulation بر اساس CHA₂DS₂-VASc و شرایط بیمار است.",
       "source": "2023 ACC/AHA/ACCP/HRS Guideline for Atrial Fibrillation; AHA/ASA stroke prevention references."
+    },
+    {
+      "id": "ST-281",
+      "stem": "بیمار ۵۰ ساله‌ای به علت تب و کاهش هوشیاری مراجعه کرده است. در معاینه، ضایعات خونریزی‌دهنده پوستی و در آزمایش‌ها thrombocytopenia و افزایش creatinine دیده می‌شود. با توجه به تشخیص محتمل، کدام عبارت صحیح‌تر است؟",
+      "options": [
+        "Mononeuritis multiplex از تظاهرات شایع و شاخص این بیماری است.",
+        "اختلال در فعالیت ADAMTS13 باعث تجمع multimers بزرگ von Willebrand factor (VWF) می‌شود.",
+        "پاتولوژی اصلی بیماری، التهاب لایه media عروق است.",
+        "CSF در اغلب بیماران به‌طور مشخص غیرطبیعی است."
+      ],
+      "correctIndex": 1,
+      "explanation": "ترکیب تب، اختلال عصبی، thrombocytopenia و آسیب کلیوی می‌تواند در TTP دیده شود؛ البته تشخیص با اثبات microangiopathic hemolytic anemia و بررسی فعالیت ADAMTS13 پشتیبانی می‌شود. در immune-mediated TTP، مهار یا کمبود شدید ADAMTS13 موجب تجمع ultra-large VWF multimers و platelet-rich microthrombi می‌شود. درمان اورژانسی نباید تا آماده‌شدن نتیجه ADAMTS13 به تأخیر بیفتد.",
+      "optionExplanations": [
+        "Mononeuritis multiplex بیشتر در برخی vasculitisهای سیستمیک دیده می‌شود و تظاهر شاخص TTP نیست.",
+        "صحیح؛ کاهش شدید فعالیت ADAMTS13، اغلب به‌علت autoantibody، موجب تجمع multimers بزرگ VWF و microthrombosis می‌شود.",
+        "TTP یک thrombotic microangiopathy است و بیماری اولیه مدیای عروق محسوب نمی‌شود.",
+        "CSF تست تشخیصی معمول TTP نیست؛ یافته‌های عصبی ناشی از microvascular thrombosis هستند."
+      ],
+      "examTip": "در TTP به thrombocytopenia همراه با MAHA توجه کنید؛ pentad کلاسیک در بسیاری از بیماران کامل نیست. نمونه ADAMTS13 را بگیرید، اما درمان فوری را به تأخیر نیندازید.",
+      "source": "2025 ISTH focused update on TTP; standard hematology references."
+    },
+    {
+      "id": "ST-282",
+      "stem": "Persistent primitive trigeminal artery باعث ارتباط کدام عروق می‌شود؟",
+      "options": [
+        "Internal carotid artery با Basilar artery",
+        "Internal carotid artery با External carotid artery",
+        "Vertebral artery با Middle cerebral artery",
+        "Vertebral artery با Anterior cerebral artery"
+      ],
+      "correctIndex": 0,
+      "explanation": "Persistent primitive trigeminal artery شایع‌ترین persistent embryonic carotid–basilar anastomosis است و معمولاً از cavernous segment شریان Internal carotid منشأ گرفته و به Basilar artery متصل می‌شود.",
+      "optionExplanations": [
+        "صحیح؛ این شریان ارتباط جنینی بین سیستم carotid و vertebrobasilar ایجاد می‌کند.",
+        "این ارتباط تعریف‌کننده persistent trigeminal artery نیست.",
+        "ارتباط مستقیم Vertebral به MCA مشخصه این واریانت نیست.",
+        "ارتباط Vertebral به ACA نیز تعریف‌کننده این شریان جنینی نیست."
+      ],
+      "examTip": "Persistent trigeminal artery = اتصال Internal carotid به Basilar artery.",
+      "source": "Neurovascular anatomy references; persistent carotid–basilar anastomoses."
+    },
+    {
+      "id": "ST-283",
+      "stem": "کدام گزینه درباره ارتباط تشنج با بیماری‌های cerebrovascular صحیح‌تر است؟",
+      "options": [
+        "تمام بیماران مبتلا به lobar ICH حجیم باید بدون توجه به وضعیت بالینی، prophylactic antiseizure medication دریافت کنند.",
+        "تشنج در فاز حاد فقط در infarctهای ترومبوتیک کورتیکال رخ می‌دهد.",
+        "اگر در فاز حاد infarction تشنج رخ ندهد، خطر تشنج دیررس کاملاً از بین می‌رود.",
+        "Cortical venous infarction به‌علت درگیری قشر مغز با خطر قابل‌توجه تشنج حاد همراه است."
+      ],
+      "correctIndex": 3,
+      "explanation": "درگیری قشر مغز، به‌ویژه در cortical venous thrombosis و venous infarction، زمینه‌ساز تشنج حاد است. پس از ICH یا ischemic stroke نیز تشنج ممکن است رخ دهد، اما تجویز روتین داروی ضدتشنج برای همه بیماران بدون شواهد تشنج توصیه نمی‌شود.",
+      "optionExplanations": [
+        "حجم یا محل lobar به‌تنهایی اندیکاسیون قطعی prophylaxis همگانی نیست؛ در ICH بدون تشنج، prophylactic antiseizure medication به‌طور روتین توصیه نمی‌شود.",
+        "تشنج می‌تواند در infarctهای cortical با مکانیسم‌های مختلف و نیز در hemorrhage رخ دهد.",
+        "نبود تشنج حاد خطر تشنج دیررس را صفر نمی‌کند؛ عوامل خطر دیگری نیز مؤثرند.",
+        "صحیح؛ cortical venous infarcts به‌علت تحریک و آسیب مستقیم قشر، مستعد تشنج‌اند."
+      ],
+      "examTip": "در ICH بدون تشنج بالینی یا الکتروگرافیک، داروی ضدتشنج را به‌صورت روتین شروع نکنید؛ در تغییر سطح هوشیاری ناموجه، EEG را در نظر بگیرید.",
+      "source": "2022 AHA/ASA Guideline for Spontaneous Intracerebral Hemorrhage."
+    },
+    {
+      "id": "ST-284",
+      "stem": "مرد ۷۰ ساله‌ای از سه ساعت قبل دچار left hemiparesis شده است. پس از تزریق alteplase دچار تورم ناگهانی لب‌ها، کف دست‌ها و پاها و تا حدی اندام‌ها می‌شود. بیمار داروهای متعددی برای فشار خون و دیابت مصرف می‌کند. کدام دارو بیشترین ارتباط را با این عارضه دارد؟",
+      "options": [
+        "Metformin",
+        "Captopril",
+        "Amlodipine",
+        "Gliclazide"
+      ],
+      "correctIndex": 1,
+      "explanation": "Angioedema مرتبط با alteplase می‌تواند به‌صورت تورم زبان، لب‌ها و oropharynx بروز کند. مصرف هم‌زمان ACE inhibitorها مانند captopril خطر این عارضه را افزایش می‌دهد. در صورت بروز، راه هوایی باید فوراً ارزیابی و درمان مناسب آغاز شود.",
+      "optionExplanations": [
+        "Metformin عامل شناخته‌شده افزایش خطر alteplase-associated angioedema نیست.",
+        "صحیح؛ ACE inhibitorها با مهار تجزیه bradykinin می‌توانند خطر angioedema پس از alteplase را افزایش دهند.",
+        "Amlodipine می‌تواند ادم محیطی ایجاد کند، اما علت تیپیک angioedema حاد پس از alteplase نیست.",
+        "Gliclazide ارتباط شناخته‌شده‌ای با این عارضه ندارد."
+      ],
+      "examTip": "در angioedema پس از alteplase، ACE inhibitor مصرفی را بررسی و airway را در اولویت قرار دهید.",
+      "source": "AHA/ASA acute ischemic stroke guidance; alteplase-associated orolingual angioedema literature."
+    },
+    {
+      "id": "ST-285",
+      "stem": "انفارکت نواحی anteromedial و inferior thalamus و نیز mediodorsal thalamus به‌ترتیب بیشتر با کدام اختلال‌ها همراه‌اند؟",
+      "options": [
+        "اختلال حرکتی extrapyramidal ـ اختلال بینایی",
+        "اختلال سطح هوشیاری ـ اختلال حافظه و رفتار",
+        "اختلال بینایی ـ اختلال حرکتی محیطی",
+        "Aphasia ـ اختلال شنوایی"
+      ],
+      "correctIndex": 1,
+      "explanation": "انفارکت‌های paramedian/anteromedial thalamus، به‌ویژه در قلمرو شریان‌های thalamoperforating، می‌توانند با کاهش سطح هوشیاری و اختلالات توجه همراه شوند. درگیری mediodorsal nucleus می‌تواند اختلال حافظه، رفتار و عملکرد اجرایی ایجاد کند. تظاهرات دقیق به هسته‌ها و اتصالات درگیر بستگی دارد.",
+      "optionExplanations": [
+        "این ترکیب، الگوی کلاسیک هسته‌های ذکرشده نیست.",
+        "صحیح‌ترین تطابق است: درگیری paramedian/anteromedial با اختلال هوشیاری و درگیری mediodorsal با اختلال شناختی و حافظه همراه است.",
+        "اختلال بینایی بیشتر با درگیری lateral geniculate یا مسیرهای بینایی مرتبط است.",
+        "این ترکیب، تظاهر شاخص infarctهای thalamic مورد سؤال نیست."
+      ],
+      "examTip": "Thalamic infarction: paramedian territory → altered consciousness; mediodorsal nucleus → memory/behavioral dysfunction.",
+      "source": "Continuum: Cerebrovascular Disease; thalamic vascular anatomy references."
+    },
+    {
+      "id": "ST-286",
+      "stem": "مرد ۶۰ ساله‌ای یک هفته قبل به‌علت transient hemiparesis و بیش از ۷۰٪ stenosis در left ICA تحت carotid endarterectomy قرار گرفته است. اکنون با سردرد شدید یک‌طرفه، تهوع، استفراغ و یک نوبت تشنج مراجعه می‌کند. فشار خون ۱۶۰/۹۰ mmHg است و MRI ادم مغزی نشان می‌دهد. محتمل‌ترین تشخیص و درمان دارویی منطقی‌تر کدام است؟",
+      "options": [
+        "Cerebral venous thrombosis ـ Heparin",
+        "Recurrent ischemic stroke ـ Acetazolamide",
+        "Cerebral hyperperfusion syndrome ـ Labetalol",
+        "Autoimmune vasculitis ـ Corticosteroid"
+      ],
+      "correctIndex": 2,
+      "explanation": "سردرد ipsilateral، تهوع، تشنج، hypertension و vasogenic edema طی روزها تا هفته‌های پس از CEA به‌شدت مطرح‌کننده cerebral hyperperfusion syndrome است. کنترل فوری و دقیق فشار خون با دارویی مانند IV labetalol و کنترل تشنج ضروری است؛ CT/MRI برای رد hemorrhage نیز لازم است.",
+      "optionExplanations": [
+        "Heparin بدون شواهد CVT اندیکاسیون ندارد و در صورت hemorrhage می‌تواند زیان‌بار باشد.",
+        "Acetazolamide درمان استاندارد hyperperfusion syndrome نیست.",
+        "صحیح؛ کنترل فوری فشار خون، معمولاً با IV labetalol، اقدام محوری است؛ هم‌زمان باید خونریزی و سایر علل بررسی شوند.",
+        "Corticosteroid درمان روتین این سندرم نیست."
+      ],
+      "examTip": "پس از CEA، سردرد شدید + hypertension + seizure را تا خلافش ثابت نشده cerebral hyperperfusion syndrome بدانید؛ BP را فوراً کنترل کنید.",
+      "source": "ESVS 2023 Carotid and Vertebral Artery Disease Guideline; post-CEA hyperperfusion literature."
+    },
+    {
+      "id": "ST-287",
+      "stem": "در بیماری با putaminal intracerebral hemorrhage، کدام عامل از اجزای امتیاز ICH Score نیست و در این بیمار با حجم خونریزی ۲۵ mL به‌تنهایی امتیاز را افزایش نمی‌دهد؟",
+      "options": [
+        "GCS برابر ۱۲",
+        "وجود intraventricular hemorrhage",
+        "سن ۸۰ سال",
+        "حجم خونریزی ۲۵ mL"
+      ],
+      "correctIndex": 3,
+      "explanation": "در ICH Score، GCS برابر ۵ تا ۱۲ یک امتیاز، سن حداقل ۸۰ سال یک امتیاز، وجود IVH یک امتیاز و حجم hematoma حداقل ۳۰ mL یک امتیاز دارد. بنابراین حجم ۲۵ mL از آستانه ۳۰ mL پایین‌تر است و امتیازی اضافه نمی‌کند.",
+      "optionExplanations": [
+        "GCS بین ۵ تا ۱۲ یک امتیاز محسوب می‌شود.",
+        "وجود IVH یک امتیاز به ICH Score اضافه می‌کند.",
+        "سن ≥۸۰ سال یک امتیاز محسوب می‌شود.",
+        "صحیح؛ آستانه حجم در ICH Score برابر ≥۳۰ mL است؛ ۲۵ mL امتیازی ندارد."
+      ],
+      "examTip": "ICH Score: GCS 5–12، age ≥80، IVH، infratentorial origin و volume ≥30 mL را به خاطر بسپارید.",
+      "source": "Hemphill et al., ICH Score; 2022 AHA/ASA ICH Guideline."
+    },
+    {
+      "id": "ST-288",
+      "stem": "مرد ۴۰ ساله‌ای با ضعف اندام فوقانی راست مراجعه کرده و پس از بستری دچار focal clonic seizure می‌شود. سایر معاینات عصبی طبیعی است. تصویربرداری چند کانون hemorrhagic infarction در left parietal lobe نشان می‌دهد؛ ECG و echocardiography طبیعی‌اند. ترومبوز کدام ساختار محتمل‌تر است؟",
+      "options": [
+        "Left transverse (lateral) sinus",
+        "Vein of Trolard",
+        "Vein of Labbé",
+        "Superior sagittal sinus"
+      ],
+      "correctIndex": 1,
+      "explanation": "درگیری محدود به ناحیه parietal و چند کانون hemorrhagic infarction کورتیکال می‌تواند ناشی از ترومبوز وریدهای سطحی مغز باشد. Vein of Trolard (superior anastomotic vein) ورید سطحی مهمی است که نواحی فوقانی و پاریتال را به superior sagittal sinus تخلیه می‌کند. محل ضایعات و وریدهای درگیر در تصویربرداری MRV/CTV باید با هم تطبیق داده شوند.",
+      "optionExplanations": [
+        "ترومبوز transverse sinus بیشتر با درگیری نواحی temporal/inferior و مسیرهای تخلیه مربوط همراه است.",
+        "صحیح‌ترین گزینه با الگوی پاریتال، Vein of Trolard است؛ این ورید سطحی پاریتال را به SSS متصل می‌کند.",
+        "Vein of Labbé عمدتاً سطح لترال لوب temporal را به transverse sinus تخلیه می‌کند.",
+        "SSS thrombosis معمولاً می‌تواند infarctهای parasagittal و گاه دوطرفه ایجاد کند؛ اما در این سؤال الگوی ورید سطحی پاریتال، Trolard را مطرح می‌کند."
+      ],
+      "examTip": "Vein of Trolard = superior anastomotic vein (parietal ↔ SSS); vein of Labbé = inferior anastomotic vein (temporal ↔ transverse sinus).",
+      "source": "Cerebral venous anatomy and cerebral venous thrombosis references."
+    },
+    {
+      "id": "ST-289",
+      "stem": "خانم ۸۰ ساله‌ای با diabetes، chronic hypertension، atrial fibrillation و hyperlipidemia به‌علت left hemiparesis مراجعه کرده است. EF برابر ۴۰٪ دارد و CT infarction در basal ganglia راست نشان می‌دهد. با فرض نبود سابقه قبلی Stroke/TIA، امتیاز CHA₂DS₂-VASc او چند است؟",
+      "options": [
+        "۴",
+        "۶",
+        "۸",
+        "۹"
+      ],
+      "correctIndex": 2,
+      "explanation": "در این بیمار Congestive heart failure/LV dysfunction (EF 40%) = 1، Hypertension = 1، Age ≥75 = 2، Diabetes = 1 و female sex = 1؛ بنابراین امتیاز پیش از احتساب رویداد فعلی ۶ است. اما اگر infarction فعلی به‌عنوان Stroke در محاسبه امتیاز لحاظ شود، دو امتیاز دیگر اضافه می‌شود و امتیاز برابر ۸ خواهد بود. با توجه به سؤال و وجود Stroke فعلی، پاسخ ۸ است.",
+      "optionExplanations": [
+        "۴ با احتساب عوامل خطر داده‌شده و Stroke فعلی سازگار نیست.",
+        "۶ امتیاز عوامل زمینه‌ای پیش از افزودن Stroke است.",
+        "صحیح؛ با احتساب Stroke فعلی (۲ امتیاز)، مجموع ۸ می‌شود.",
+        "۹ از جمع عوامل ذکرشده به دست نمی‌آید."
+      ],
+      "examTip": "CHA₂DS₂-VASc: prior stroke/TIA/systemic embolism = 2 points؛ سن ≥75 = 2؛ HF، HTN، DM و female sex هرکدام 1. در محاسبه، مشخص کنید رویداد فعلی منظور شده یا خیر.",
+      "source": "2023 ACC/AHA/ACCP/HRS Guideline for Atrial Fibrillation."
+    },
+    {
+      "id": "ST-290",
+      "stem": "خانم ۳۰ ساله‌ای با سابقه migraine و hemiparesis گذرای ۳۰ دقیقه‌ای سمت چپ مراجعه کرده است. در echocardiography، EF=40% و در carotid Doppler تنگی کمتر از ۵۰٪ در right ICA دیده می‌شود. آزمایش‌ها: platelet=100,000، PTT=60 ثانیه، Lupus anticoagulant مثبت؛ سایر یافته‌ها از جمله ANA و ESR تشخیصی نیستند. محتمل‌ترین تشخیص چیست؟",
+      "options": [
+        "Hemiplegic migraine",
+        "TIA ناشی از carotid stenosis",
+        "Antiphospholipid antibody syndrome",
+        "Sneddon syndrome"
+      ],
+      "correctIndex": 2,
+      "explanation": "ترکیب رویداد شریانی مشکوک به TIA، thrombocytopenia و طولانی‌شدن PTT همراه با lupus anticoagulant مثبت، APS را مطرح می‌کند. برای تشخیص قطعی APS باید معیار بالینی مناسب و مثبت‌بودن پایدار آنتی‌بادی‌های معیار (در دو نوبت با فاصله حداقل ۱۲ هفته) وجود داشته باشد. یک نتیجه منفرد به‌تنهایی برای تشخیص قطعی کافی نیست.",
+      "optionExplanations": [
+        "سابقه خانوادگی migraine به‌تنهایی و وجود ضعف گذرا، بدون شواهد حمایتی دیگر، برای hemiplegic migraine کافی نیست.",
+        "تنگی کمتر از ۵۰٪ به‌تنهایی علت قطعی این رویداد نیست؛ یافته‌های آزمایشگاهی APS مهم‌اند.",
+        "صحیح‌ترین تشخیص احتمالی APS است؛ اما برای تأیید، تکرار lupus anticoagulant و سایر معیارهای آزمایشگاهی پس از ≥۱۲ هفته لازم است.",
+        "Sneddon syndrome معمولاً با livedo racemosa/reticularis همراه است که در شرح حال ذکر نشده است."
+      ],
+      "examTip": "APS: thrombosis یا pregnancy morbidity + persistent lupus anticoagulant/anticardiolipin/anti-β2GPI در دو آزمایش با فاصله ≥۱۲ هفته. یک تست مثبت منفرد تشخیص قطعی نیست.",
+      "source": "2023 ACR/EULAR APS Classification Criteria; APS clinical reviews."
+    },
+    {
+      "id": "ST-291",
+      "stem": "بیمار ۶۵ ساله‌ای دو روز پس از left carotid endarterectomy دچار سردرد شدید سمت چپ و generalized seizure شده است. فشار خون ۱۸۰/۹۰ mmHg است و right hemiparesis کمی تشدید یافته است. در ارزیابی و درمان cerebral hyperperfusion syndrome، کدام اقدام نسبت به سایر موارد کمتر اختصاصی و کمتر اولویت‌دار است؟",
+      "options": [
+        "کنترل و کاهش دقیق فشار خون",
+        "انجام فوری Brain CT scan",
+        "تجویز داروی ضدتشنج پس از تشنج",
+        "تجویز مسکن به‌عنوان اقدام اصلی درمانی"
+      ],
+      "correctIndex": 3,
+      "explanation": "این تابلوی بالینی تا خلافش ثابت نشده cerebral hyperperfusion syndrome پس از CEA است. باید فوراً خونریزی داخل جمجمه با CT بررسی، فشار خون کنترل و تشنج درمان شود. مسکن می‌تواند برای کنترل علامتی سردرد داده شود، اما جایگزین کنترل فشار خون و بررسی فوری علت نیست و به‌عنوان اقدام اصلی درمانی اولویت ندارد.",
+      "optionExplanations": [
+        "کنترل سریع اما کنترل‌شده فشار خون، اقدام حیاتی در hyperperfusion syndrome است.",
+        "CT فوری برای رد intracerebral hemorrhage یا سایر عوارض ضروری است.",
+        "پس از وقوع seizure، درمان ضدتشنج لازم است.",
+        "صحیح؛ analgesia صرفاً حمایتی است و نباید جایگزین اقدامات اصلی شود."
+      ],
+      "examTip": "Post-CEA severe headache + seizure + hypertension = emergency؛ CT، BP control و seizure management را به تأخیر نیندازید.",
+      "source": "ESVS 2023 guideline; post-carotid endarterectomy hyperperfusion syndrome literature."
+    },
+    {
+      "id": "ST-292",
+      "stem": "در بیمار مبتلا به aneurysmal subarachnoid hemorrhage، کدام عبارت درباره زمان انجام درمان قطعی aneurysm صحیح‌تر است؟",
+      "options": [
+        "در بیمار با سردرد و neck stiffness بدون deficit، درمان قطعی لازم نیست.",
+        "در بیمار خواب‌آلود با focal deficit، پس از تثبیت اولیه باید aneurysm در اولین فرصت ایمن secure شود.",
+        "در بیمار با semicoma و decerebrate rigidity، درمان قطعی همیشه ممنوع است.",
+        "در بیمار با deep coma، درمان قطعی در همه شرایط بی‌فایده است."
+      ],
+      "correctIndex": 1,
+      "explanation": "در aneurysmal SAH، هدف معمول secure کردن aneurysm به‌صورت زودهنگام، ترجیحاً در ۲۴ ساعت اول در صورت امکان، برای پیشگیری از rebleeding است. وضعیت عصبی، قابلیت برگشت، سن، comorbidities، حجم خونریزی و نظر تیم neurovascular در تصمیم دخیل‌اند. کاهش سطح هوشیاری یا poor-grade SAH به‌تنهایی منع مطلق درمان نیست؛ بنابراین عبارت‌های قطعی درباره بی‌فایده‌بودن یا ممنوعیت درمان نادرست‌اند.",
+      "optionExplanations": [
+        "حتی بیمار با وضعیت بالینی نسبتاً خوب نیز به ارزیابی و درمان زودهنگام aneurysm نیاز دارد.",
+        "صحیح‌ترین گزینه؛ پس از تثبیت اولیه، secure کردن زودهنگام aneurysm در بیمار قابل درمان توصیه می‌شود.",
+        "Poor-grade SAH منع مطلق مداخله نیست؛ تصمیم فردی و چندتخصصی است.",
+        "کمای عمیق پیش‌آگهی را بدتر می‌کند، اما به‌تنهایی در تمام بیماران درمان را بی‌فایده نمی‌سازد."
+      ],
+      "examTip": "Aneurysmal SAH: early aneurysm securing (usually within 24 h when feasible); poor clinical grade is not an automatic contraindication.",
+      "source": "2023 AHA/ASA Guideline for Aneurysmal Subarachnoid Hemorrhage; AAFP 2023 SAH review."
+    },
+    {
+      "id": "ST-293",
+      "stem": "مرد ۳۲ ساله‌ای بدون سابقه trauma از دو روز قبل دچار سردرد شده است. در CT مغز، ضایعه هلالی‌شکل hyperdense در ناحیه قدامی دیده می‌شود. آزمایش‌های انعقادی طبیعی‌اند. در angiography، shunt بین شاخه‌های External carotid artery و وریدهای تخلیه‌شونده به superior sagittal sinus دیده می‌شود. محتمل‌ترین تشخیص چیست؟",
+      "options": [
+        "Arteriovenous malformation",
+        "Dural arteriovenous fistula",
+        "Developmental venous anomaly",
+        "Capillary telangiectasia"
+      ],
+      "correctIndex": 1,
+      "explanation": "اتصال مستقیم شاخه‌های dural یا external carotid به وریدهای dural sinus، بدون nidus پارانشیمی کلاسیک، مشخصه dural arteriovenous fistula (dAVF) است. CT ممکن است به‌علت خونریزی یا congested cortical veins یافته‌های غیرطبیعی نشان دهد. DSA برای تعیین angioarchitecture و خطر venous drainage اهمیت دارد.",
+      "optionExplanations": [
+        "AVM معمولاً دارای nidus داخل پارانشیم و تغذیه شریانی و تخلیه وریدی است.",
+        "صحیح؛ shunt بین شاخه‌های dural/external carotid و dural sinus به نفع dAVF است.",
+        "DVA یک واریانت تخلیه وریدی است و شانت شریانی ندارد.",
+        "Telangiectasia یک ضایعه مویرگی کم‌جریان است و shunt مستقیم شریانی ـ وریدی ایجاد نمی‌کند."
+      ],
+      "examTip": "Dural AVF: meningeal arterial feeders (اغلب ECA) → dural sinus/cortical veins؛ cortical venous reflux خطر خونریزی را افزایش می‌دهد.",
+      "source": "Intracranial dural arteriovenous fistula reviews; neurovascular imaging references."
+    },
+    {
+      "id": "ST-294",
+      "stem": "مرد ۸۲ ساله‌ای با cerebellar hemorrhage مراجعه کرده است. خونریزی به بطن‌ها گسترش یافته، GCS برابر ۴ و حجم hematoma برابر ۳۵ mL است. بر اساس ICH Score کلاسیک، احتمال مرگ‌ومیر ۳۰ روزه در این بیمار تقریباً چقدر برآورد می‌شود؟",
+      "options": [
+        "۲۵٪",
+        "۵۰٪",
+        "۷۵٪",
+        "نزدیک به ۱۰۰٪"
+      ],
+      "correctIndex": 3,
+      "explanation": "بر اساس ICH Score کلاسیک: GCS برابر ۳ تا ۴، دو امتیاز؛ سن ≥۸۰، یک امتیاز؛ وجود IVH، یک امتیاز؛ حجم ≥۳۰ mL، یک امتیاز؛ و infratentorial origin، یک امتیاز. مجموع ۶ می‌شود. در cohort اولیه، ICH Score برابر ۶ با مرگ‌ومیر مشاهده‌شده بسیار بالا و نزدیک ۱۰۰٪ همراه بود؛ این عدد پیش‌بینی قطعی برای فرد نیست و محدودیت‌های کاربرد در تصمیم‌گیری فردی دارد.",
+      "optionExplanations": [
+        "برای ICH Score برابر ۶ بسیار پایین است.",
+        "برای امتیاز ۶ برآورد کلاسیک مناسبی نیست.",
+        "مرگ‌ومیر در امتیازهای پایین‌تر از ۶ نیز ممکن است بالا باشد، اما این گزینه با برآورد کلاسیک score 6 تطابق کمتری دارد.",
+        "صحیح‌ترین گزینه؛ در cohort اصلی، score 6 با مرگ‌ومیر ۳۰ روزه نزدیک به ۱۰۰٪ همراه بود، اما نباید به‌عنوان قطعیت فردی یا تنها مبنای محدودکردن درمان استفاده شود."
+      ],
+      "examTip": "ICH Score یک ابزار prognostic جمعیتی است، نه حکم قطعی برای فرد؛ از آن به‌تنهایی برای محدودکردن درمان استفاده نکنید.",
+      "source": "Hemphill et al., The ICH Score; 2022 AHA/ASA ICH Guideline."
+    },
+    {
+      "id": "ST-295",
+      "stem": "مرد ۳۵ ساله‌ای با سردرد شدید و استفراغ مراجعه کرده است. MRI مغز در محل temporal hemorrhage یک کلافه عروقی با Flow void در T2 نشان می‌دهد. کدام عبارت درباره ضایعه محتمل‌تر صحیح است؟",
+      "options": [
+        "Radiosurgery طی چند روز، خطر خونریزی مجدد را به‌طور قابل‌توجهی کاهش می‌دهد.",
+        "وجود associated aneurysm در angiography می‌تواند در انتخاب روش درمان مؤثر باشد.",
+        "خطر خونریزی مجدد در همه بیماران سالانه ۲۰ تا ۳۰٪ است.",
+        "CT angiography روش Gold standard برای تشخیص قطعی ضایعه است."
+      ],
+      "correctIndex": 1,
+      "explanation": "یافته‌های MRI به نفع brain arteriovenous malformation (AVM) است. DSA روش مرجع برای تعریف دقیق nidus، feeding arteries، draining veins و associated aneurysms است. وجود aneurysm داخل یا مرتبط با AVM می‌تواند خطر خونریزی و اولویت درمان را تغییر دهد. اثر radiosurgery فوری نیست و obliteration معمولاً طی چند سال رخ می‌دهد.",
+      "optionExplanations": [
+        "Radiosurgery اثر فوری ندارد؛ تا زمان obliteration کامل، خطر خونریزی باقی می‌ماند.",
+        "صحیح؛ وجود intranidal یا flow-related aneurysm در risk stratification و انتخاب درمان اهمیت دارد.",
+        "خطر خونریزی سالانه ثابت و ۲۰ تا ۳۰٪ نیست؛ معمولاً برآورد پایه حدود ۲ تا ۴٪ در سال است و با ویژگی‌های ضایعه تغییر می‌کند.",
+        "CTA ابزار مفیدی است، اما DSA برای ارزیابی دقیق angioarchitecture و برنامه‌ریزی درمان مرجع محسوب می‌شود."
+      ],
+      "examTip": "AVM: DSA برای تعریف angioarchitecture؛ radiosurgery برای obliteration به زمان نیاز دارد و خطر تا زمان بسته‌شدن ضایعه باقی است.",
+      "source": "AHA scientific statement and contemporary brain AVM management reviews."
+    },
+    {
+      "id": "ST-296",
+      "stem": "کدام یافته بیش از سایر گزینه‌ها به نفع paradoxical embolism از طریق PFO به‌عنوان مکانیسم stroke است؟",
+      "options": [
+        "وجود سابقه DVT در وریدهای اندام تحتانی یا لگن",
+        "وجود حداقل دو microbubble در TCD با کنتراست",
+        "وجود pulmonary hypertension",
+        "وجود PFO در یک فرد جوان"
+      ],
+      "correctIndex": 0,
+      "explanation": "وجود DVT یا pelvic venous thrombosis منبع بالقوه embolus را فراهم می‌کند که می‌تواند از راست به چپ و از طریق PFO عبور کند. وجود PFO به‌تنهایی شایع است و رابطه علّی با stroke را اثبات نمی‌کند؛ یافته‌های TCD نیز باید بر اساس تعداد و زمان عبور microbubble و زمینه بالینی تفسیر شوند.",
+      "optionExplanations": [
+        "صحیح؛ وجود منبع وریدی ترومبوز همراه با شانت راست به چپ، مکانیسم paradoxical embolism را تقویت می‌کند.",
+        "آستانه و تفسیر microbubbleها به پروتکل وابسته است؛ دو bubble به‌تنهایی اثبات‌کننده علت stroke نیست.",
+        "Pulmonary hypertension می‌تواند فشار راست قلب را بالا ببرد و شانت راست به چپ را تسهیل کند، اما به‌تنهایی منبع embolus را ثابت نمی‌کند.",
+        "PFO در جمعیت عمومی نسبتاً شایع است و صرف وجود آن در فرد جوان برای انتساب stroke کافی نیست."
+      ],
+      "examTip": "برای انتساب stroke به PFO، صرف یافتن PFO کافی نیست؛ سن، الگوی infarct، رد علل دیگر، شانت و شواهد venous thromboembolism را بررسی کنید.",
+      "source": "AAN Practice Advisory on PFO and secondary stroke prevention; PFO-associated stroke reviews."
+    },
+    {
+      "id": "ST-297",
+      "stem": "خانم ۳۰ ساله‌ای با sudden severe headache و drop attack به اورژانس آورده شده است. CT نشان‌دهنده subarachnoid hemorrhage است. اکنون بیمار drowsy است و در اندام فوقانی چپ drift دارد. Hunt and Hess grade کدام است؟",
+      "options": [
+        "Grade II",
+        "Grade V",
+        "Grade IV",
+        "Grade III"
+      ],
+      "correctIndex": 3,
+      "explanation": "در Hunt and Hess grade III، بیمار دچار drowsiness یا confusion و/یا mild focal neurological deficit است. Stupor و moderate-to-severe hemiparesis به grade IV و deep coma یا decerebrate rigidity به grade V تعلق دارد.",
+      "optionExplanations": [
+        "Grade II شامل سردرد متوسط تا شدید و meningismus بدون deficit عمده است.",
+        "Grade V با deep coma یا decerebrate rigidity مشخص می‌شود.",
+        "Grade IV با stupor یا moderate-to-severe hemiparesis همراه است.",
+        "صحیح؛ drowsiness همراه با mild focal deficit با grade III تطابق دارد."
+      ],
+      "examTip": "Hunt–Hess: III = drowsy/confused or mild focal deficit؛ IV = stupor/moderate-severe hemiparesis؛ V = coma.",
+      "source": "Hunt and Hess classification; AAFP 2023 nontraumatic SAH review."
+    },
+    {
+      "id": "ST-298",
+      "stem": "وجود valvular atrial fibrillation، به‌ویژه در زمینه rheumatic mitral stenosis، خطر ischemic stroke را در مقایسه با افراد بدون AF تقریباً چند برابر می‌کند؟",
+      "options": [
+        "۲ برابر",
+        "۶ برابر",
+        "۱۲ برابر",
+        "حدود ۱۸ برابر"
+      ],
+      "correctIndex": 3,
+      "explanation": "Rheumatic mitral stenosis همراه با AF با خطر بسیار بالای systemic embolism و stroke همراه است؛ در منابع کلاسیک افزایش خطر در حدود ۱۷ تا ۱۸ برابر نسبت به جمعیت مرجع گزارش شده است. این عدد تقریبی و وابسته به جمعیت مقایسه و ویژگی‌های بیمار است. در rheumatic mitral stenosis متوسط تا شدید یا mechanical valve، warfarin بر DOAC ترجیح دارد.",
+      "optionExplanations": [
+        "افزایش خطر در valvular AF ناشی از rheumatic mitral stenosis معمولاً بسیار بیشتر از این مقدار گزارش می‌شود.",
+        "این مقدار کمتر از برآورد کلاسیک خطر در rheumatic AF است.",
+        "برآورد کلاسیک در بسیاری از منابع نزدیک ۱۷ تا ۱۸ برابر است.",
+        "صحیح‌ترین گزینه در میان پاسخ‌ها؛ عدد ۱۸ تقریبی است و نباید برای همه انواع valvular AF به‌صورت ثابت تعمیم داده شود."
+      ],
+      "examTip": "Rheumatic moderate/severe mitral stenosis with AF و mechanical valve: anticoagulation با warfarin؛ DOAC جایگزین استاندارد این گروه‌ها نیست.",
+      "source": "2023 ACC/AHA/ACCP/HRS Guideline for Atrial Fibrillation; rheumatic AF stroke risk literature."
+    },
+    {
+      "id": "ST-299",
+      "stem": "کدام الکترولیت سرم در مطالعات اپیدمیولوژیک با خطر بروز stroke ارتباط گزارش‌شده دارد، هرچند رابطه آن به‌معنای علت قطعی یا کاربرد آن به‌عنوان تست غربالگری نیست؟",
+      "options": [
+        "Sodium",
+        "Potassium",
+        "Magnesium",
+        "Calcium"
+      ],
+      "correctIndex": 3,
+      "explanation": "در برخی مطالعات مشاهده‌ای، سطح serum calcium با خطر بیماری‌های عروقی و stroke ارتباط آماری نشان داده است؛ با این حال نتایج مطالعات یکسان نیستند و این ارتباط به‌تنهایی رابطه علّی را اثبات نمی‌کند. اندازه‌گیری یا اصلاح calcium به‌عنوان راهبرد مستقل پیشگیری از stroke توصیه نمی‌شود مگر برای اندیکاسیون‌های معمول پزشکی.",
+      "optionExplanations": [
+        "اختلالات sodium در بیماری حاد و پیامدهای عصبی اهمیت دارند، اما گزینه موردنظر در برخی مطالعات اپیدمیولوژیک calcium است.",
+        "Potassium برای عملکرد قلبی و عروقی مهم است، اما پاسخ موردنظر این سؤال نیست.",
+        "Hypomagnesemia در برخی مطالعات با خطر عروقی مرتبط دانسته شده، ولی ارتباط مورد سؤال معمولاً برای calcium مطرح می‌شود.",
+        "صحیح در چارچوب مطالعات مشاهده‌ای؛ association گزارش شده، اما causal relationship یا نقش screening ثابت نشده است."
+      ],
+      "examTip": "ارتباط اپیدمیولوژیک serum calcium با stroke را با علت قطعی اشتباه نگیرید؛ کنترل عوامل خطر اثبات‌شده همچنان اساس پیشگیری است.",
+      "source": "Observational epidemiologic studies of serum calcium and stroke; cardiovascular risk literature."
+    },
+    {
+      "id": "ST-300",
+      "stem": "کدام عبارت درباره مکانیسم‌ها و تظاهرات stroke صحیح‌تر است؟",
+      "options": [
+        "وقوع TIA پیش از stroke، به‌تنهایی ثابت می‌کند که مکانیسم stroke آمبولیک است.",
+        "Stroke هنگام بیدارشدن از خواب تقریباً همیشه ناشی از atherothrombosis است.",
+        "Atherosclerotic plaque در اغلب بیماران با رژیم غذایی و lipid-lowering therapy به‌طور کامل و قابل‌توجه regress می‌کند.",
+        "در جوانان باید علاوه بر atherosclerosis، عللی مانند cervical artery dissection، cardioembolism، PFO-related paradoxical embolism و علل غیرمعمول‌تر را جدی بررسی کرد."
+      ],
+      "correctIndex": 3,
+      "explanation": "در جوانان، طیف علل stroke نسبت به سالمندان متفاوت است و cervical artery dissection، cardioembolism، PFO-associated paradoxical embolism، vasculopathy، مصرف مواد و علل ژنتیکی یا التهابی اهمیت بیشتری پیدا می‌کنند. TIA پیشین مکانیسم را تعیین نمی‌کند و wake-up stroke نیز می‌تواند ناشی از مکانیسم‌های مختلف باشد. درمان کاهنده چربی ممکن است plaque burden و ویژگی‌های ناپایدار plaque را بهبود دهد، اما به معنی regression کامل و شایع نیست.",
+      "optionExplanations": [
+        "TIA می‌تواند پیش از stroke با مکانیسم‌های مختلف رخ دهد و به‌تنهایی embolic mechanism را ثابت نمی‌کند.",
+        "Wake-up stroke می‌تواند cardioembolic، lacunar، large-artery یا مکانیسم‌های دیگر داشته باشد.",
+        "Lipid-lowering therapy خطر رویداد عروقی را کاهش و گاهی حجم plaque را تا حدی کم می‌کند، اما regression کامل در اغلب بیماران ادعای درستی نیست.",
+        "صحیح؛ در young stroke باید dissection، cardioembolism، PFO و علل اختصاصی این گروه را ارزیابی کرد."
+      ],
+      "examTip": "Young stroke work-up را به carotid atherosclerosis محدود نکنید؛ dissection، cardioembolism، PFO، vasculitis و علل اختصاصی سن را در نظر بگیرید.",
+      "source": "AHA/ASA secondary stroke prevention guidance; young adult ischemic stroke reviews."
     }
   ]
 }
