@@ -1,5 +1,5 @@
-
- "topic_title": "Stroke و بیماری‌های عروقی مغز",
+{
+  "topic_title": "Stroke و بیماری‌های عروقی مغز",
   "questions": [
     {
       "id": "ST-001",
@@ -6250,6 +6250,406 @@
       ],
       "examTip": "Young stroke work-up را به carotid atherosclerosis محدود نکنید؛ dissection، cardioembolism، PFO، vasculitis و علل اختصاصی سن را در نظر بگیرید.",
       "source": "AHA/ASA secondary stroke prevention guidance; young adult ischemic stroke reviews."
+    },
+    {
+      "id": "ST-301",
+      "stem": "مرد ۶۷ ساله‌ای با شروع ناگهانی همی‌پارزی و همی‌حسی سمت راست مراجعه کرده است؛ درگیری صورت و بازو بیش از اندام تحتانی است. همونیموس همی‌آنوپی و اختلال شدید زبان نیز وجود دارد. کدام محل انسداد محتمل‌تر است؟",
+      "options": [
+        "Lenticulostriate arteries",
+        "Inferior division of MCA",
+        "MCA bifurcation فقط در شاخه تحتانی",
+        "Main stem of the dominant MCA"
+      ],
+      "correctIndex": 3,
+      "explanation": "ترکیب ضعف و اختلال حسی صورت و بازو، نقص میدان بینایی و aphasia نشان‌دهنده درگیری وسیع قلمرو نیمکره غالب MCA است. درگیری Main stem یا انسداد پروگزیمال MCA می‌تواند هم شاخه‌های عمقی و هم شاخه‌های قشری را درگیر کند و تابلوی گسترده ایجاد کند. Inferior division به‌تنهایی بیشتر با aphasia حسی یا اختلالات قشری بدون ضعف شدید همراه است.",
+      "optionExplanations": [
+        "Lenticulostriate arteries عمدتاً کپسول داخلی و عقده‌های قاعده‌ای را خون‌رسانی می‌کنند و معمولاً همی‌آنوپی و aphasia قشری را توضیح نمی‌دهند.",
+        "Inferior division غالباً نواحی تمپورال و پاریتال تحتانی را درگیر می‌کند؛ ضعف شدید صورت و بازو و علائم گسترده قشری کمتر تیپیک است.",
+        "انسداد محدود به شاخه تحتانی به‌تنهایی تمام تابلوی حرکتی و حسی و بینایی را توضیح نمی‌دهد.",
+        "صحیح؛ انسداد پروگزیمال Main stem در نیمکره غالب می‌تواند نقص حرکتی‌ـ‌حسی، همی‌آنوپی و aphasia ایجاد کند."
+      ],
+      "examTip": "MCA main-stem occlusion: ترکیب علائم قشری و عمقی وسیع؛ درگیری نیمکره غالب با aphasia همراه است.",
+      "source": "Clinical neurovascular localization; standard MCA territory anatomy."
+    },
+    {
+      "id": "ST-302",
+      "stem": "در معاینه گردن بیمار، carotid bruit در ناحیه زاویه فک (angle of mandible) واضح‌تر شنیده می‌شود. این محل سمع بیشتر با کدام ناحیه ارتباط دارد؟",
+      "options": [
+        "Internal carotid artery در بخش فوقانی گردن",
+        "Origin of external carotid artery در محل دوشاخه‌شدن",
+        "Radiated murmur از دریچه آئورت",
+        "Proximal common carotid artery در قاعده گردن"
+      ],
+      "correctIndex": 0,
+      "explanation": "Carotid bruit معمولاً در محل bifurcation و امتداد شریان کاروتید داخلی سمع می‌شود و ممکن است تا angle of mandible قابل شنیدن باشد. با این حال محل سمع به‌تنهایی نمی‌تواند شریان یا شدت stenosis را با قطعیت تعیین کند؛ داپلر یا CTA/MRA برای ارزیابی لازم است.",
+      "optionExplanations": [
+        "صحیح‌ترین گزینه؛ bruit ناشی از جریان آشفته در carotid bifurcation/ICA می‌تواند در angle of mandible بهتر شنیده شود.",
+        "External carotid نیز ممکن است bruit ایجاد کند، اما این محل سمع به‌تنهایی منشأ ECA را مشخص نمی‌کند.",
+        "Murmur قلبی ممکن است به گردن انتشار یابد، ولی بدون شواهد قلبی این محتمل‌ترین توضیح نیست.",
+        "Common carotid در قسمت پایین‌تر گردن و نزدیک SCM سمع می‌شود، نه معمولاً در زاویه فک."
+      ],
+      "examTip": "Carotid bruit در angle of mandible شایعاً در ناحیه bifurcation/ICA شنیده می‌شود؛ محل سمع جایگزین تصویربرداری عروقی نیست.",
+      "source": "Physical Examination for Surgeons: Examination of the Carotid Artery."
+    },
+    {
+      "id": "ST-303",
+      "stem": "کدام ویژگی بالینی بیشتر با ischemic stroke ناشی از large-artery thrombosis سازگار است؟",
+      "options": [
+        "TIAهای مکرر و طولانی چندساعته که همیشه پیش از سکته رخ می‌دهند",
+        "شروع علائم هنگام خواب یا در حالت استراحت",
+        "شروع ناگهانی با رسیدن فوری به حداکثر شدت و بدون نوسان",
+        "شروع تدریجی یا نوسانی و پیشرفت علائم طی دقایق تا ساعات"
+      ],
+      "correctIndex": 3,
+      "explanation": "در الگوی کلاسیک، thrombotic stroke ممکن است به‌صورت تدریجی، stuttering یا progressive آغاز شود؛ در مقابل embolic stroke اغلب ناگهانی و با بیشترین شدت از ابتدا ظاهر می‌شود. این الگوها احتمالی‌اند و به‌تنهایی مکانیسم را اثبات نمی‌کنند. Wake-up stroke نیز اختصاصی atherothrombosis نیست.",
+      "optionExplanations": [
+        "TIAهای طولانی چندساعته تعریف معمول TIA نیستند و این سابقه مکانیسم را تعیین نمی‌کند.",
+        "شروع هنگام خواب در مکانیسم‌های مختلف از جمله cardioembolism و small-vessel disease رخ می‌دهد.",
+        "شروع ناگهانی و حداکثر شدت از ابتدا بیشتر به نفع embolic event است، هرچند اختصاصی نیست.",
+        "صحیح؛ پیشرفت تدریجی یا نوسانی می‌تواند با thrombosis و گسترش انسداد/کاهش پرفیوژن سازگار باشد."
+      ],
+      "examTip": "Clinical tempo فقط سرنخ است: embolic اغلب sudden/maximal-at-onset؛ thrombotic گاهی progressive یا stuttering.",
+      "source": "Clinical patterns of ischemic stroke; standard neurology references."
+    },
+    {
+      "id": "ST-304",
+      "stem": "مرد ۷۰ ساله با همی‌پارزی راست و global aphasia از ۲ ساعت قبل مراجعه کرده است. بیمار مبتلا به atrial fibrillation و مصرف‌کننده rivaroxaban است. با فرض مصرف اخیر دارو و تأیید انسداد عروق بزرگ در CTA، مناسب‌ترین اقدام کدام است؟",
+      "options": [
+        "IV thrombolysis و سپس mechanical thrombectomy بدون بررسی بیشتر",
+        "IV thrombolysis به‌تنهایی، زیرا INR کمتر از ۱٫۷ است",
+        "Mechanical thrombectomy در صورت احراز معیارهای تصویربرداری و بالینی",
+        "اندازه‌گیری PT/INR؛ اگر INR کمتر از ۱٫۷ بود، IV thrombolysis مجاز است"
+      ],
+      "correctIndex": 2,
+      "explanation": "مصرف اخیر factor Xa inhibitor مانند rivaroxaban (معمولاً طی ۴۸ ساعت گذشته) مانع مهم IV thrombolysis است، مگر آنکه آزمایش اختصاصی و معتبر نشان دهد اثر ضدانعقادی بالینی معناداری باقی نمانده است. PT/INR طبیعی یا پایین، اثر rivaroxaban را به‌طور قابل اعتماد رد نمی‌کند. در صورت وجود large-vessel occlusion، mechanical thrombectomy ممکن است بدون IV thrombolysis و بر اساس معیارهای استاندارد انجام شود.",
+      "optionExplanations": [
+        "مصرف اخیر DOAC اجازه thrombolysis خودکار نمی‌دهد؛ تصمیم به ارزیابی اختصاصی دارو و زمان آخرین دوز نیاز دارد.",
+        "INR برای سنجش اثر rivaroxaban قابل اتکا نیست؛ آستانه INR مربوط به warfarin است.",
+        "صحیح؛ اگر CTA انسداد عروق بزرگ را نشان دهد و بیمار واجد شرایط باشد، thrombectomy گزینه مناسب است، حتی اگر IVT به علت DOAC انجام نشود.",
+        "این گزاره نادرست و خطرناک است؛ INR کمتر از ۱٫۷ ایمنی IVT را در مصرف‌کننده rivaroxaban ثابت نمی‌کند."
+      ],
+      "examTip": "در مصرف اخیر DOAC، INR طبیعی به معنی نبود اثر دارو نیست؛ از calibrated anti-Xa assay یا آزمون معتبر محلی استفاده می‌شود. EVT را در LVO واجد شرایط بررسی کنید.",
+      "source": "2026 AHA/ASA Acute Ischemic Stroke Guideline; guidance on recent DOAC exposure."
+    },
+    {
+      "id": "ST-305",
+      "stem": "خانم ۶۰ ساله با کاهش ناگهانی هوشیاری، Babinski دوطرفه، extensor posturing، skew deviation و اختلال رفلکس قرنیه مراجعه کرده است. CT علامت hyperdense basilar artery را نشان می‌دهد و بیمار در پنجره درمانی حاد است. در صورت نبود منع درمانی و تأیید انسداد بازیلار، کدام راهبرد ارجح است؟",
+      "options": [
+        "فقط IV thrombolysis و عدم بررسی درمان اندوواسکولار",
+        "IV thrombolysis در صورت واجد شرایط بودن، همراه با ارزیابی فوری برای endovascular thrombectomy",
+        "IV thrombolysis همراه با شروع همزمان anticoagulation درمانی",
+        "فقط antiplatelet therapy با aspirin و clopidogrel"
+      ],
+      "correctIndex": 1,
+      "explanation": "Basilar artery occlusion یک اورژانس تهدیدکننده حیات است. در بیمار واجد شرایط و در پنجره زمانی مناسب، IV thrombolysis نباید بی‌دلیل به تأخیر افتد و endovascular thrombectomy نیز باید فوراً ارزیابی شود. راهنمای ۲۰۲۶ AHA/ASA در بیماران منتخب با BAO، NIHSS حداقل ۱۰ و PC-ASPECTS مناسب، EVT تا ۲۴ ساعت را توصیه می‌کند.",
+      "optionExplanations": [
+        "IVT به‌تنهایی ممکن است کافی نباشد و در انسداد بازیلار باید EVT فوری ارزیابی شود.",
+        "صحیح؛ IVT در صورت eligibility و EVT برای BAO واجد شرایط، راهبرد مناسب است.",
+        "شروع همزمان anticoagulation درمانی درمان استاندارد BAO نیست و خطر خونریزی را افزایش می‌دهد.",
+        "DAPT جایگزین reperfusion therapy در انسداد حاد بازیلار با علائم شدید نیست."
+      ],
+      "examTip": "Basilar artery occlusion: تشخیص سریع با CTA/MRA و ارزیابی فوری EVT؛ در بیمار واجد شرایط، IVT را به تأخیر نیندازید.",
+      "source": "2026 AHA/ASA Guideline for Early Management of Acute Ischemic Stroke."
+    },
+    {
+      "id": "ST-306",
+      "stem": "مرد ۴۵ ساله با همی‌پلژی راست و global aphasia از ۷ ساعت قبل همراه با درد گردن و پیشانی چپ مراجعه کرده است. CT بدون کنتراست طبیعی است و MRI/MRA، string sign در ICA چپ از ناحیه cavernous تا supraclinoid نشان می‌دهد. با فرض عدم وجود large-vessel occlusion قابل درمان و عدم امکان IV thrombolysis در پنجره استاندارد، کدام درمان ضدترومبوتیک مناسب‌تر است؟",
+      "options": [
+        "IV thrombolysis بدون انتخاب بیمار بر اساس تصویربرداری پیشرفته",
+        "Angioplasty و stenting روتین برای تمام موارد dissection",
+        "Anticoagulation درمانی برای همه بیماران بدون توجه به اندازه infarct و خطر خونریزی",
+        "Antiplatelet therapy به‌عنوان یکی از گزینه‌های قابل قبول پس از ارزیابی خطر خونریزی"
+      ],
+      "correctIndex": 3,
+      "explanation": "تابلوی درد گردن و سردرد یک‌طرفه همراه با string sign به نفع carotid artery dissection است. در ischemic stroke ناشی از extracranial cervical dissection، انتخاب antiplatelet یا anticoagulation باید بر اساس ویژگی‌های تصویربرداری، اندازه infarct و خطر خونریزی فردی شود؛ برتری قطعی یکی بر دیگری ثابت نشده است. Angioplasty/stenting درمان روتین نیست و در موارد منتخب با ایسکمی پایدار یا عودکننده مطرح می‌شود. اگر بیمار در پنجره extended و با تصویربرداری مناسب باشد، IVT باید جداگانه بررسی شود.",
+      "optionExplanations": [
+        "در ۷ ساعت، IVT استاندارد خارج از پنجره است؛ در بیماران منتخب با mismatch تصویربرداری ممکن است extended-window IVT بررسی شود، اما گزینه به‌صورت مطلق صحیح نیست.",
+        "Stenting روتین توصیه نمی‌شود و معمولاً برای موارد منتخب و مقاوم به درمان طبی نگه داشته می‌شود.",
+        "Anticoagulation برای همه بیماران اجباری نیست؛ antiplatelet نیز گزینه معتبر است.",
+        "صحیح؛ antiplatelet یکی از راهبردهای پذیرفته‌شده است و انتخاب نهایی باید فردی باشد."
+      ],
+      "examTip": "Cervical artery dissection: antiplatelet یا anticoagulation برای چند ماه؛ تصمیم فردی، نه stenting روتین.",
+      "source": "AHA Scientific Statement: Treatment and Outcomes of Cervical Artery Dissection in Adults; National Clinical Guideline for Stroke."
+    },
+    {
+      "id": "ST-307",
+      "stem": "خانم ۳۰ ساله با یک اپیزود transient monocular visual loss مراجعه کرده است. در آزمایش اولیه، anticardiolipin IgM بالا گزارش شده، اما سابقه thrombosis قطعی یا pregnancy morbidity ندارد و سایر معیارهای APS هنوز بررسی نشده‌اند. مناسب‌ترین اقدام کدام است؟",
+      "options": [
+        "ارزیابی علت TIA و درمان موقت بر اساس ارزیابی عروقی؛ تکرار antiphospholipid antibodies حداقل ۱۲ هفته بعد",
+        "شروع lifelong aspirin صرفاً بر اساس یک نتیجه مثبت IgM",
+        "تشخیص قطعی APS و شروع lifelong anticoagulation بر اساس یک تست مثبت",
+        "شروع همزمان lifelong aspirin و anticoagulation بدون تأیید تشخیص"
+      ],
+      "correctIndex": 0,
+      "explanation": "یک نتیجه مثبت anticardiolipin IgM به‌تنهایی تشخیص APS را ثابت نمی‌کند. برای اثبات persistence، تست باید حداقل ۱۲ هفته بعد تکرار شود و تشخیص به معیار بالینی مناسب و ارزیابی کامل آزمایشگاهی نیاز دارد. transient monocular visual loss باید به‌عنوان احتمال retinal TIA جدی بررسی شود؛ درمان ضدپلاکتی موقت ممکن است بر اساس ارزیابی بالینی و علت احتمالی مناسب باشد، اما lifelong anticoagulation صرفاً با یک تست مثبت توجیه ندارد.",
+      "optionExplanations": [
+        "صحیح؛ بررسی فوری علت TIA و تکرار تست در فاصله حداقل ۱۲ هفته، از overdiagnosis و anticoagulation غیرضروری جلوگیری می‌کند.",
+        "یک تست مثبت منفرد، به‌ویژه IgM منفرد، مبنای درمان مادام‌العمر نیست.",
+        "APS بدون معیارهای بالینی و آزمایشگاهی پایدار تشخیص قطعی نمی‌شود.",
+        "ترکیب درمان مادام‌العمر بدون تشخیص معتبر خطر خونریزی غیرضروری دارد."
+      ],
+      "examTip": "APS laboratory persistence: دو نتیجه مثبت با فاصله حداقل ۱۲ هفته؛ یک تست مثبت منفرد تشخیص قطعی نیست.",
+      "source": "2023 ACR/EULAR APS Classification Criteria; revised Sapporo criteria."
+    },
+    {
+      "id": "ST-308",
+      "stem": "مرد ۵۰ ساله در MRI/MRA به‌طور اتفاقی دارای unruptured aneurysm به قطر ۸ میلی‌متر در شریان vertebral چپ، distal to PICA، با wide neck است. بیمار علامت مرتبط با آنوریسم ندارد. کدام رویکرد مناسب‌تر است؟",
+      "options": [
+        "تصمیم‌گیری قطعی برای clipping جراحی بدون ارزیابی بیشتر",
+        "Simple coiling در همه آنوریسم‌های wide-neck",
+        "ارجاع به تیم چندتخصصی neurovascular برای مقایسه خطر پارگی با خطر درمان؛ در صورت انتخاب درمان، روش‌های endovascular کمکی مانند stent-assisted coiling ممکن است مطرح شوند",
+        "فالوآپ سالانه در همه بیماران، بدون توجه به محل و اندازه"
+      ],
+      "correctIndex": 2,
+      "explanation": "آنوریسم ۸ میلی‌متری در گردش خلفی، به‌ویژه در vertebral artery، می‌تواند خطر پارگی بیشتری نسبت به آنوریسم کوچک در گردش قدامی داشته باشد؛ با این حال تصمیم درمانی باید با توجه به سن، سابقه خانوادگی، شکل و رشد آنوریسم، comorbidity و خطر درمان گرفته شود. Wide neck ممکن است simple coiling را دشوار کند و روش‌های کمکی مانند stent-assisted coiling یا گزینه‌های دیگر مطرح شوند؛ هیچ روش واحدی برای همه بیماران قطعی نیست.",
+      "optionExplanations": [
+        "Clipping ممکن است در برخی آنوریسم‌ها مناسب باشد، اما بدون ارزیابی anatomy و خطر درمان انتخاب قطعی نیست.",
+        "Wide neck احتمالاً نیاز به تکنیک کمکی دارد و simple coiling همیشه مناسب نیست.",
+        "صحیح؛ تصمیم باید در تیم چندتخصصی و بر اساس توازن rupture risk و treatment risk گرفته شود.",
+        "فالوآپ ممکن است مناسب باشد، اما نه به‌صورت یکسان و بدون لحاظ محل و اندازه؛ تصویربرداری سریال باید فردی شود."
+      ],
+      "examTip": "Unruptured aneurysm: posterior circulation و اندازه بزرگ‌تر، خطر پارگی را افزایش می‌دهند؛ تصمیم درمانی فردمحور و چندتخصصی است.",
+      "source": "2023 AHA/ASA Guideline for Management of Patients With Aneurysmal Subarachnoid Hemorrhage; unruptured intracranial aneurysm management literature."
+    },
+    {
+      "id": "ST-309",
+      "stem": "همه عبارات زیر درباره lacunar infarction صحیح‌اند، به‌جز کدام مورد؟",
+      "options": [
+        "معمولاً ناشی از بیماری عروق کوچک perforating با قطر کم هستند.",
+        "ارتباط قوی با chronic hypertension و lipohyalinosis دارند.",
+        "تعدد lacunar infarcts می‌تواند موجب pseudobulbar palsy شود.",
+        "ارتباط قوی و اختصاصی با مصرف مزمن سیگار دارند و از hypertension مهم‌تر است."
+      ],
+      "correctIndex": 3,
+      "explanation": "Lacunar infarcts معمولاً در اثر بیماری عروق کوچک عمقی و perforating arteries ایجاد می‌شوند؛ chronic hypertension و diabetes از عوامل خطر مهم هستند. تجمع ضایعات لاکونار و آسیب ماده سفید می‌تواند pseudobulbar palsy، اختلال راه‌رفتن و vascular cognitive impairment ایجاد کند. سیگار عامل خطر عمومی stroke است، اما ارتباط اختصاصی و قوی‌تر از hypertension برای lacunar disease ندارد.",
+      "optionExplanations": [
+        "صحیح؛ درگیری small penetrating arteries سازوکار کلاسیک lacunar infarction است.",
+        "صحیح؛ hypertension مزمن با lipohyalinosis و arteriolosclerosis ارتباط دارد.",
+        "صحیح؛ ضایعات دوطرفه و متعدد در مسیرهای corticobulbar می‌توانند pseudobulbar palsy ایجاد کنند.",
+        "نادرست؛ smoking عامل خطر عروقی است، اما عامل کلاسیک و برجسته small-vessel lacunar disease، hypertension است."
+      ],
+      "examTip": "Lacunar stroke: chronic hypertension، diabetes و small-vessel arteriopathy؛ multiple bilateral lesions می‌توانند pseudobulbar syndrome بدهند.",
+      "source": "Continuum: Cerebral Small Vessel Disease; standard stroke references."
+    },
+    {
+      "id": "ST-310",
+      "stem": "بیمار ۴۰ ساله با recurrent ischemic strokes، migraine و subcortical dementia مراجعه کرده است. MRI ضایعات white matter دوطرفه، به‌ویژه در anterior temporal poles و external capsules، نشان می‌دهد. محتمل‌ترین تشخیص کدام است؟",
+      "options": [
+        "Binswanger disease",
+        "CADASIL",
+        "CARASIL",
+        "Adrenoleukodystrophy"
+      ],
+      "correctIndex": 1,
+      "explanation": "سن نسبتاً پایین، migraine، سکته‌های مکرر و subcortical cognitive decline همراه با white-matter hyperintensities در anterior temporal poles و external capsules بسیار به نفع CADASIL است؛ بیماری اتوزومال غالب ناشی از جهش NOTCH3.",
+      "optionExplanations": [
+        "Binswanger disease معمولاً در سنین بالاتر و همراه با عوامل خطر عروقی، به‌ویژه hypertension، دیده می‌شود و الگوی temporal pole برای آن شاخص نیست.",
+        "صحیح؛ CADASIL با migraine with aura، recurrent subcortical strokes، cognitive decline و anterior temporal pole involvement شناخته می‌شود.",
+        "CARASIL بیماری نادر اتوزومال مغلوب ناشی از HTRA1 است و معمولاً با alopecia و spondylosis زودرس همراه می‌شود.",
+        "Adrenoleukodystrophy معمولاً تظاهرات متابولیک و الگوی تصویربرداری متفاوت دارد و این ترکیب کلاسیک CADASIL است."
+      ],
+      "examTip": "CADASIL: NOTCH3، anterior temporal poles، external capsules، migraine و recurrent lacunar/subcortical strokes.",
+      "source": "GeneReviews: CADASIL; Continuum: Genetic Cerebral Small Vessel Diseases."
+    },
+    {
+      "id": "ST-311",
+      "stem": "مرد ۶۰ ساله با فشار خون ۲۱۰/۱۱۰ و large spontaneous intracerebral hemorrhage در CT مراجعه کرده است. کدام عبارت درباره درمان حاد ICH نادرست است؟",
+      "options": [
+        "Hyperventilation شدید با هدف نگه‌داشتن PCO₂ در محدوده ۲۰ تا ۳۰ mmHg باید به‌طور روتین انجام شود.",
+        "Hyperosmolar therapy مانند mannitol یا hypertonic saline ممکن است در بیمار دارای افزایش حاد ICP یا علائم herniation به‌صورت هدفمند استفاده شود.",
+        "کاهش کنترل‌شده فشار خون با داروهای قابل تنظیم مانند nicardipine یا labetalol در بیماران واجد شرایط انجام می‌شود.",
+        "Recombinant factor VIIa به‌طور روتین برای بهبود پیامد همه بیماران با spontaneous ICH توصیه نمی‌شود."
+      ],
+      "correctIndex": 0,
+      "explanation": "Hyperventilation شدید و طولانی‌مدت می‌تواند با کاهش جریان خون مغزی، ایسکمی را تشدید کند و به‌عنوان درمان روتین ICH توصیه نمی‌شود؛ فقط ممکن است در شرایط خاص و به‌طور موقت به‌عنوان پل در impending herniation استفاده شود. Hyperosmolar therapy نیز برای افزایش ICP یا herniation، نه به‌صورت پروفیلاکتیک برای همه بیماران، به‌کار می‌رود. کنترل دقیق فشار خون و درمان علت زمینه‌ای اهمیت دارد. Recombinant factor VIIa درمان روتین عمومی ICH نیست.",
+      "optionExplanations": [
+        "صحیح؛ این گزینه عبارت نادرست سؤال است. hyperventilation شدید فقط در شرایط خاص و کوتاه‌مدت به‌عنوان اقدام موقت مطرح می‌شود.",
+        "در افزایش ICP یا herniation ممکن است استفاده شود؛ مصرف روتین و پیشگیرانه توصیه نمی‌شود.",
+        "در بیمار مناسب، کاهش smooth و کنترل‌شده BP با داروهای قابل تنظیم توصیه می‌شود.",
+        "صحیح؛ rFVIIa به‌طور روتین برای تمام بیماران ICH توصیه نمی‌شود و نگرانی ترومبوتیک وجود دارد."
+      ],
+      "examTip": "ICH: از prophylactic hyperventilation و osmotherapy روتین اجتناب کنید؛ hyperosmolar bolus فقط در ICP بالا/herniation و بر اساس وضعیت بیمار.",
+      "source": "2022 AHA/ASA Guideline for Management of Spontaneous Intracerebral Hemorrhage."
+    },
+    {
+      "id": "ST-312",
+      "stem": "خانم ۷۶ ساله مبتلا به hypertension با basal ganglia ICH و افزایش فشار خون شدید مراجعه کرده است. برای کنترل حاد فشار خون، کدام دارو در این شرایط نامناسب‌تر است؟",
+      "options": [
+        "Immediate-release یا sublingual nifedipine",
+        "IV labetalol با پایش مداوم فشار خون",
+        "IV nicardipine با تنظیم تدریجی دوز",
+        "داروی وریدی قابل تنظیم بر اساس پروتکل و وضعیت همودینامیک بیمار"
+      ],
+      "correctIndex": 0,
+      "explanation": "در ICH حاد، فشار خون باید به‌صورت smooth و قابل پیش‌بینی و با داروی وریدی قابل تنظیم کنترل شود. Immediate-release یا sublingual nifedipine به علت افت سریع و غیرقابل پیش‌بینی فشار خون و خطر کاهش پرفیوژن مغزی مناسب نیست. Labetalol و nicardipine از گزینه‌های رایج‌اند. Lasix درمان روتین کنترل فشار خون در ICH نیست، مگر اندیکاسیون جداگانه مانند overload حجمی وجود داشته باشد.",
+      "optionExplanations": [
+        "صحیح؛ nifedipine سریع‌الاثر یا زیرزبانی برای کاهش حاد فشار خون در stroke/ICH مناسب نیست.",
+        "Labetalol وریدی قابل تیتر است و در شرایط مناسب کاربرد دارد.",
+        "Nicardipine وریدی از داروهای رایج و قابل تنظیم در ICH است.",
+        "انتخاب داروی وریدی قابل تیتر با پایش دقیق، رویکرد مناسب است."
+      ],
+      "examTip": "Acute ICH BP control: IV nicardipine یا labetalol؛ از rapid, unpredictable BP drops با sublingual nifedipine اجتناب کنید.",
+      "source": "2022 AHA/ASA Spontaneous ICH Guideline; acute blood-pressure management recommendations."
+    },
+    {
+      "id": "ST-313",
+      "stem": "خانم ۴۰ ساله، دو هفته پس از زایمان، با سردرد و نقص عصبی فوکال حاد مراجعه کرده است. در این بازه زمانی postpartum کدام علت عروقی باید به‌طور ویژه مدنظر باشد؟",
+      "options": [
+        "Atherosclerotic arterial thrombosis به‌عنوان شایع‌ترین علت اختصاصی این دوره",
+        "Primary intracerebral hemorrhage به‌عنوان تنها تشخیص محتمل",
+        "Cerebral venous thrombosis و venous infarction",
+        "Cardioembolic stroke به‌علت atrial fibrillation پنهان، به‌عنوان تشخیص قطعی"
+      ],
+      "correctIndex": 2,
+      "explanation": "دوره بارداری و به‌ویژه postpartum با حالت hypercoagulable همراه است و خطر cerebral venous thrombosis افزایش می‌یابد. سردرد، تشنج، papilledema و نقص عصبی فوکال می‌توانند تظاهر CVT باشند. تشخیص با CTV یا MRV انجام می‌شود. سایر علل stroke نیز باید بر اساس بالین بررسی شوند؛ CVT محتمل و مهم است اما تنها تشخیص ممکن نیست.",
+      "optionExplanations": [
+        "Atherosclerosis علت اختصاصی و شایع این دوره نیست.",
+        "ICH ممکن است رخ دهد، اما تنها تشخیص محتمل نیست.",
+        "صحیح؛ postpartum یکی از دوره‌های پرخطر برای CVT است.",
+        "AF می‌تواند علت cardioembolism باشد، اما از شرح حال نمی‌توان آن را تشخیص قطعی دانست."
+      ],
+      "examTip": "Postpartum headache + focal deficit یا seizure: حتماً CVT را با MRV/CTV رد کنید.",
+      "source": "European Stroke Organization guideline for cerebral venous thrombosis; AHA scientific statements on CVT."
+    },
+    {
+      "id": "ST-314",
+      "stem": "خانم ۳۰ ساله با migraine، حملات مکرر TIA و transient monocular blindness مراجعه کرده است. در آزمایش‌ها thrombocytopenia گزارش شده است. کدام تشخیص بیش از همه مطرح است؟",
+      "options": [
+        "Sjögren syndrome",
+        "Behçet disease",
+        "Antiphospholipid syndrome",
+        "Granulomatosis with polyangiitis (Wegener)"
+      ],
+      "correctIndex": 2,
+      "explanation": "ترکیب رویدادهای شریانی/ایسکمیک، transient monocular visual loss و thrombocytopenia می‌تواند در antiphospholipid syndrome دیده شود. با این حال تشخیص APS به مستندسازی معیار بالینی و antiphospholipid antibodies پایدار در تست‌های تکراری با فاصله حداقل ۱۲ هفته نیاز دارد.",
+      "optionExplanations": [
+        "Sjögren ممکن است با vasculopathy همراه شود، اما این ترکیب بیشتر APS را مطرح می‌کند.",
+        "Behçet می‌تواند thrombosis و درگیری CNS ایجاد کند، اما نشانه‌های مخاطی‌ـ‌پوستی و چشمی اختصاصی‌تر انتظار می‌رود.",
+        "صحیح؛ APS می‌تواند با arterial thrombosis، TIA، retinal ischemia و thrombocytopenia همراه باشد.",
+        "GPA معمولاً با درگیری ENT، ریه و کلیه و شواهد vasculitis مطرح می‌شود."
+      ],
+      "examTip": "APS: arterial/venous thrombosis، pregnancy morbidity، thrombocytopenia و گاه neurologic/ocular ischemia؛ تست مثبت باید پایدار باشد.",
+      "source": "2023 ACR/EULAR APS Classification Criteria; EULAR recommendations for APS management."
+    },
+    {
+      "id": "ST-315",
+      "stem": "مرد ۴۰ ساله با درد نیمه چپ صورت و درد اطراف چشم و ناحیه فرونتال چپ مراجعه کرده است. طی بستری دچار همی‌پارزی راست شده که طی چند دقیقه پیشرفت کرده است. محتمل‌ترین علت کدام است؟",
+      "options": [
+        "Meningioma قاعده جمجمه با اثر فشاری",
+        "تومور cerebellopontine angle چپ",
+        "Glomus jugulare tumor",
+        "Left internal carotid artery dissection"
+      ],
+      "correctIndex": 3,
+      "explanation": "درد یک‌طرفه سر، صورت، چشم یا گردن می‌تواند علامت موضعی carotid dissection باشد و سپس با embolism یا کاهش پرفیوژن، ischemic stroke در نیمکره همان سمت ایجاد شود. درگیری ICA چپ می‌تواند همی‌پارزی راست بدهد. پیشرفت سریع نقص عصبی نیازمند ارزیابی فوری stroke و CTA/MRA سر و گردن است.",
+      "optionExplanations": [
+        "Meningioma معمولاً سیر آهسته‌تر و علائم فشاری پیشرونده ایجاد می‌کند.",
+        "CPA tumor بیشتر با کاهش شنوایی، vertigo و درگیری اعصاب جمجمه‌ای تظاهر می‌کند.",
+        "Glomus jugulare بیشتر با pulsatile tinnitus و lower cranial neuropathies همراه است.",
+        "صحیح؛ unilateral head/face/orbital pain همراه با ischemic deficit متعاقب، cervical ICA dissection را مطرح می‌کند."
+      ],
+      "examTip": "Carotid dissection: unilateral head/neck/orbital pain ممکن است پیش از retinal یا hemispheric ischemia رخ دهد.",
+      "source": "AHA Scientific Statement: Treatment and Outcomes of Cervical Artery Dissection in Adults."
+    },
+    {
+      "id": "ST-316",
+      "stem": "مرد جوانی پس از تزریق وریدی ماده‌ای دچار agitation، seizure و اختلال هوشیاری شده است. CT خونریزی داخل مغزی و SAH در لوب‌های اکسیپیتال را نشان می‌دهد. کدام ماده محتمل‌تر است؟",
+      "options": [
+        "Heroin",
+        "Tramadol",
+        "Cocaine hydrochloride",
+        "Pethidine (meperidine)"
+      ],
+      "correctIndex": 2,
+      "explanation": "Cocaine یک sympathomimetic قوی است و با افزایش ناگهانی فشار خون، vasoconstriction، اختلال autoregulation و افزایش خطر intracerebral hemorrhage و subarachnoid hemorrhage همراه است. مصرف cocaine می‌تواند با agitation و seizure نیز تظاهر کند.",
+      "optionExplanations": [
+        "Heroin می‌تواند با hypoxia و عوارض عروقی همراه شود، اما الگوی sympathomimetic hemorrhage کمتر تیپیک است.",
+        "Tramadol بیشتر با seizure و serotonin-related toxicity شناخته می‌شود و علت کلاسیک ICH/SAH ناشی از sympathomimetic surge نیست.",
+        "صحیح؛ cocaine با ICH، SAH، vasoconstriction و seizure ارتباط شناخته‌شده دارد.",
+        "Pethidine می‌تواند تشنج ایجاد کند، اما الگوی خونریزی عروقی مطرح‌شده بیشتر با cocaine سازگار است."
+      ],
+      "examTip": "Cocaine: sympathomimetic surge، hypertension، vasoconstriction و افزایش خطر ischemic و hemorrhagic stroke.",
+      "source": "Cocaine and Ischemic or Hemorrhagic Stroke: Systematic Review and Meta-analysis; Neurology literature."
+    },
+    {
+      "id": "ST-317",
+      "stem": "خانم ۳۰ ساله با سابقه migraine از ۱۰ سال قبل به علت seizure مراجعه کرده است. CT مغز، خونریزی lobar در ناحیه parieto-occipital راست را نشان می‌دهد. در یک بیمار جوان با خونریزی لوبار و seizure، کدام ضایعه عروقی باید به‌طور ویژه بررسی شود؟",
+      "options": [
+        "Hemorrhage داخل تومور مغزی",
+        "Arteriovenous malformation (AVM)",
+        "Cavernous malformation",
+        "Hemorrhage ناشی از سوءمصرف مواد"
+      ],
+      "correctIndex": 1,
+      "explanation": "در بیمار جوان با lobar ICH و seizure، AVM از علل مهم ثانویه است و باید با CTA/MRA و در صورت لزوم catheter angiography بررسی شود. Cavernous malformation نیز در افتراق قرار دارد و MRI با susceptibility sequences برای آن حساس است؛ اما در چارچوب این vignette، AVM پاسخ کلاسیک‌تر است. سابقه migraine به‌تنهایی علت خونریزی را تعیین نمی‌کند.",
+      "optionExplanations": [
+        "تومور خونریزی‌دهنده در افتراق است، به‌ویژه اگر توده یا enhancement دیده شود، اما در این سن AVM باید جدی بررسی شود.",
+        "صحیح؛ AVM می‌تواند با lobar hemorrhage و seizure در سنین جوانی تظاهر کند.",
+        "Cavernoma نیز امکان خونریزی و seizure دارد؛ MRI susceptibility برای افتراق کمک‌کننده است، اما پاسخ کلاسیک این سؤال AVM است.",
+        "باید درباره مواد سؤال شود، اما شرح حال حاضر شواهدی برای آن ارائه نمی‌کند."
+      ],
+      "examTip": "Young patient + lobar ICH + seizure: به علل ساختاری مانند AVM و cavernoma فکر کنید؛ صرف CT بدون کنتراست کافی نیست.",
+      "source": "AHA/ASA Guidelines for Spontaneous ICH; vascular malformation diagnostic literature."
+    },
+    {
+      "id": "ST-318",
+      "stem": "خانم ۵۵ ساله مبتلا به lupus nephritis و تحت درمان با cyclosporine با سردرد، اختلال بینایی، کاهش هوشیاری و تشنج‌های مکرر مراجعه کرده است. فشار خون ۲۲۰ mmHg است. MRI افزایش سیگنال دوطرفه در posterior white matter را نشان می‌دهد. کدام اقدام در درمان این بیمار کمترین کمک را می‌کند؟",
+      "options": [
+        "کنترل تدریجی فشار خون با IV labetalol یا nicardipine",
+        "قطع یا جایگزینی cyclosporine در صورت امکان و با هماهنگی تیم درمان",
+        "درمان تشنج با داروی ضدتشنج در صورت نیاز",
+        "تجویز dexamethasone به‌عنوان درمان اختصاصی ادم vasogenic"
+      ],
+      "correctIndex": 3,
+      "explanation": "شرح حال و MRI به نفع posterior reversible encephalopathy syndrome (PRES) است. درمان اصلی شامل کنترل تدریجی فشار خون، حذف یا اصلاح عامل محرک مانند calcineurin inhibitor و درمان تشنج است. Corticosteroids درمان اختصاصی PRES نیستند و شواهدی برای تجویز روتین dexamethasone جهت رفع vasogenic edema وجود ندارد.",
+      "optionExplanations": [
+        "صحیح و مهم؛ کنترل دقیق و تدریجی BP از اصول درمان PRES است.",
+        "صحیح؛ cyclosporine می‌تواند محرک PRES باشد و در صورت امکان باید قطع یا جایگزین شود.",
+        "صحیح؛ تشنج باید درمان شود و در موارد لازم antiseizure medication به‌کار می‌رود.",
+        "صحیح؛ این گزینه کمترین کمک را می‌کند؛ dexamethasone درمان استاندارد یا اختصاصی PRES نیست."
+      ],
+      "examTip": "PRES: BP control + removal of trigger + seizure management؛ corticosteroids درمان روتین و اختصاصی نیستند.",
+      "source": "Continuum: Posterior Reversible Encephalopathy Syndrome; PRES reviews."
+    },
+    {
+      "id": "ST-319",
+      "stem": "بیمار سالمندی ۲۰ روز پس از carotid angioplasty and stenting به علت سردرد شدید، همی‌پلژی راست و seizure مراجعه کرده است. محتمل‌ترین تشخیص cerebral hyperperfusion syndrome است. مهم‌ترین اقدام درمانی اولیه کدام است؟",
+      "options": [
+        "Angiography فوری و بازکردن مجدد استنت بدون شواهد انسداد",
+        "شروع phenytoin وریدی به‌تنهایی و بدون کنترل فشار خون",
+        "شروع nimodipine به‌عنوان درمان اصلی",
+        "کنترل دقیق و کاهش تدریجی فشار خون با پایش نزدیک عصبی"
+      ],
+      "correctIndex": 3,
+      "explanation": "Cerebral hyperperfusion syndrome می‌تواند پس از carotid endarterectomy یا carotid stenting رخ دهد و با ipsilateral headache، seizure، focal deficit و گاهی ICH همراه باشد. کنترل دقیق فشار خون، پایش عصبی و تصویربرداری فوری برای رد hemorrhage یا سایر علل، محور درمان است. داروی ضدتشنج در صورت seizure لازم است، اما به‌تنهایی درمان کافی نیست.",
+      "optionExplanations": [
+        "رفع انسداد استنت تنها در صورت اثبات thrombosis/occlusion مطرح است و درمان hyperperfusion محسوب نمی‌شود.",
+        "درمان seizure لازم است، اما کنترل BP و بررسی خونریزی نیز ضروری‌اند.",
+        "Nimodipine درمان اصلی cerebral hyperperfusion syndrome نیست.",
+        "صحیح؛ کنترل BP و پایش نزدیک، اقدام محوری برای پیشگیری از گسترش ادم و خونریزی است."
+      ],
+      "examTip": "Post-carotid revascularization headache + seizure/focal deficit: hyperperfusion syndrome را در نظر بگیرید؛ BP control فوری و تصویربرداری لازم است.",
+      "source": "Society for Vascular Surgery: Carotid/Cerebrovascular postoperative care; cerebral hyperperfusion reviews."
+    },
+    {
+      "id": "ST-320",
+      "stem": "کدام توالی MRI برای شناسایی خونریزی مغزی و محصولات خونی، به‌ویژه microbleeds، حساس‌تر است؟",
+      "options": [
+        "T2-weighted conventional imaging",
+        "T1-weighted imaging",
+        "GRE T2* (و در بسیاری پروتکل‌ها SWI)",
+        "DWI"
+      ],
+      "correctIndex": 2,
+      "explanation": "GRE T2* و به‌ویژه susceptibility-weighted imaging (SWI) به‌دلیل susceptibility effect ناشی از خون و محصولات حاوی آهن، برای شناسایی خونریزی، hemosiderin و cerebral microbleeds بسیار حساس هستند. حساسیت دقیق به مرحله خونریزی و نوع سکانس بستگی دارد.",
+      "optionExplanations": [
+        "T2 معمولی ممکن است برخی محصولات خونی را نشان دهد، اما حساسیت GRE/SWI برای susceptibility-related signal loss بیشتر است.",
+        "T1 به‌تنهایی حساس‌ترین توالی برای microbleeds نیست و ظاهر خون با زمان تغییر می‌کند.",
+        "صحیح؛ GRE T2* و SWI برای خونریزی و microbleeds حساس‌اند.",
+        "DWI عمدتاً برای acute ischemia استفاده می‌شود و بهترین توالی برای شناسایی microbleeds نیست."
+      ],
+      "examTip": "Blood products و cerebral microbleeds: GRE T2* یا SWI؛ acute ischemia: DWI.",
+      "source": "Neuroimaging of Intracerebral Hemorrhage; standard MRI susceptibility-weighted imaging references."
     }
   ]
 }
