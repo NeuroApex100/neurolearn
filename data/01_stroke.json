@@ -6650,6 +6650,406 @@
       ],
       "examTip": "Blood products و cerebral microbleeds: GRE T2* یا SWI؛ acute ischemia: DWI.",
       "source": "Neuroimaging of Intracerebral Hemorrhage; standard MRI susceptibility-weighted imaging references."
+    },
+    {
+      "id": "ST-321",
+      "stem": "کودک ۸ ساله‌ای با سابقه hypertension با شروع ناگهانی left hemiparesis مراجعه کرده است. چشم‌ها در وضعیت پایین و داخل قرار دارند؛ حرکات عمودی و افقی چشم مختل است و واکنش مردمک‌ها به نور کاهش یافته است. کدام تشخیص سازگارتر است؟",
+      "options": [
+        "خونریزی کپسولار",
+        "خونریزی تالاموس",
+        "انفارکت پونز",
+        "انفارکت هسته کودیت"
+      ],
+      "correctIndex": 1,
+      "explanation": "خونریزی تالاموسی، به‌ویژه با گسترش به نواحی مجاور rostral midbrain، می‌تواند با hemiparesis طرف مقابل و اختلال gaze عمودی و واکنش مردمکی همراه باشد.",
+      "optionExplanations": [
+        "ضایعه کپسول داخلی ضعف طرف مقابل می‌دهد، اما اختلال برجسته gaze و مردمک را توضیح نمی‌دهد.",
+        "صحیح؛ درگیری تالاموس و ساختارهای مجاور می‌تواند مسیرهای کنترل نگاه و مردمک را مختل کند.",
+        "انفارکت پونز می‌تواند اختلال حرکات افقی چشم ایجاد کند، اما این الگو بیشتر به درگیری تالاموس/rostral midbrain اشاره دارد.",
+        "انفارکت caudate این مجموعه اختلالات چشمی و مردمکی را به‌خوبی توضیح نمی‌دهد."
+      ],
+      "examTip": "همی‌پارزی همراه با اختلال gaze عمودی و مردمک: به ضایعات thalamus و rostral midbrain فکر کنید.",
+      "source": "Merritt's Neurology; neuroanatomical localization of thalamic hemorrhage and vertical gaze pathways."
+    },
+    {
+      "id": "ST-322",
+      "stem": "کدام‌یک از موارد زیر در تعیین پیش‌آگهی عملکردی بیمار مبتلا به intracerebral hemorrhage در FUNC score نقشی ندارد؟",
+      "options": [
+        "سن بیمار",
+        "حجم خونریزی",
+        "محل خونریزی",
+        "جنس بیمار"
+      ],
+      "correctIndex": 3,
+      "explanation": "FUNC score برای پیش‌بینی احتمال استقلال عملکردی در ۹۰ روز طراحی شده و متغیرهای آن شامل سن، GCS، محل و حجم ICH و اختلال شناختی پیش از خونریزی است. جنس بیمار جزو متغیرهای این امتیاز نیست.",
+      "optionExplanations": [
+        "سن یکی از متغیرهای اصلی FUNC score است.",
+        "حجم خونریزی در FUNC score لحاظ می‌شود.",
+        "محل خونریزی در امتیاز نقش دارد.",
+        "صحیح؛ جنس بیمار جزو اجزای FUNC score نیست."
+      ],
+      "examTip": "FUNC score = Age + GCS + ICH location + ICH volume + pre-ICH cognitive impairment؛ آن را با ICH score اشتباه نگیرید.",
+      "source": "Rost et al. Prediction of functional outcome in patients with primary intracerebral hemorrhage: the FUNC score. Stroke. 2008."
+    },
+    {
+      "id": "ST-323",
+      "stem": "مرد ۷۰ ساله‌ای با right hemiplegia و کاهش سطح هوشیاری مراجعه کرده است. CT مغز وجود ICH همراه با midline shift را نشان می‌دهد و SBP برابر ۳۰۰ mmHg است. برای کنترل فشار خون، کدام دارو از گزینه‌های زیر مناسب‌تر است؟",
+      "options": [
+        "Nitroglycerin وریدی",
+        "Labetalol وریدی",
+        "Nifedipine (Adalat) زیرزبانی",
+        "Captopril زیرزبانی"
+      ],
+      "correctIndex": 1,
+      "explanation": "در ICH حاد، کنترل فشار خون باید با داروی وریدی قابل تیتر و پایش نزدیک انجام شود. Labetalol وریدی از گزینه‌های مناسب است. در SBP بسیار بالا و ICH شدید، کاهش فشار باید محتاطانه و تدریجی باشد.",
+      "optionExplanations": [
+        "Nitroglycerin به‌علت venodilation و احتمال افزایش ICP معمولاً انتخاب مطلوبی نیست.",
+        "صحیح؛ Labetalol وریدی دارویی قابل تیتر برای کنترل فشار است.",
+        "Nifedipine زیرزبانی می‌تواند افت سریع و غیرقابل‌پیش‌بینی فشار ایجاد کند.",
+        "Captopril زیرزبانی برای کنترل دقیق و قابل تیتر فشار در ICH شدید مناسب نیست."
+      ],
+      "examTip": "در ICH از داروهای وریدی قابل تیتر مانند labetalol یا nicardipine استفاده کنید؛ از افت ناگهانی فشار و داروهای زیرزبانی اجتناب شود.",
+      "source": "2026 AHA/ASA Guideline for the Management of Spontaneous Intracerebral Hemorrhage."
+    },
+    {
+      "id": "ST-324",
+      "stem": "در ارزیابی خطر پارگی آینده یک unruptured intracranial aneurysm، کدام‌یک از عوامل زیر در مقایسه با سایر گزینه‌ها نقش مستقیم و شناخته‌شده کمتری دارد؟",
+      "options": [
+        "اندازه آنوریسم",
+        "محل آنوریسم",
+        "شکل و irregularity آنوریسم",
+        "سن بیمار"
+      ],
+      "correctIndex": 3,
+      "explanation": "اندازه، محل آنوریسم (به‌ویژه گردش خون خلفی و برخی محل‌های پرخطر) و شکل نامنظم یا daughter sac از عوامل مهم خطر پارگی هستند. سن در ارزیابی کلی بیمار اهمیت دارد، اما در مقایسه با سه عامل آنوریسم‌محور فوق، پیش‌بینی‌کننده مستقیم و اختصاصی‌تری نیست.",
+      "optionExplanations": [
+        "اندازه از عوامل مهم خطر پارگی است.",
+        "محل آنوریسم در خطر طبیعی پارگی مؤثر است.",
+        "شکل نامنظم و bleb می‌تواند با خطر بالاتر همراه باشد.",
+        "صحیح؛ سن به‌تنهایی نسبت به اندازه، محل و مورفولوژی نقش مستقیم کمتری دارد."
+      ],
+      "examTip": "برای unruptured aneurysm فقط قطر را در نظر نگیرید؛ محل، morphology، رشد، سابقه خانوادگی، سیگار و hypertension نیز مهم‌اند.",
+      "source": "European Stroke Organisation Guidelines on Unruptured Intracranial Aneurysms; PHASES risk model."
+    },
+    {
+      "id": "ST-325",
+      "stem": "همه موارد زیر می‌توانند در تشخیص افتراقی deficit عصبی با سیر تدریجی و شبیه slow stroke مطرح شوند، به‌جز کدام مورد؟",
+      "options": [
+        "تومور مغزی",
+        "هماتوم ساب‌دورال",
+        "آبسه مغزی",
+        "استروک ناشی از میگرن"
+      ],
+      "correctIndex": 3,
+      "explanation": "تومور مغزی، subdural hematoma و brain abscess می‌توانند با علائم کانونی پیشرونده یا نوسانی، تابلویی شبیه سکته با سیر آهسته ایجاد کنند. Migraine aura می‌تواند stroke mimic باشد، اما «stroke ناشی از میگرن» علت ساختاری slow stroke نیست.",
+      "optionExplanations": [
+        "تومور می‌تواند با علائم کانونی پیشرونده تظاهر کند.",
+        "Subdural hematoma، به‌ویژه نوع مزمن، می‌تواند deficit تدریجی ایجاد کند.",
+        "آبسه مغزی ممکن است با سیر چندروزه و علائم فوکال پیشرونده همراه باشد.",
+        "صحیح؛ migraine aura یک stroke mimic است، اما stroke ساختاری با سیر آهسته محسوب نمی‌شود."
+      ],
+      "examTip": "در deficit پیشرونده یا غیرمعمول، به تومور، subdural hematoma، abscess و سایر stroke mimics توجه کنید.",
+      "source": "Merritt's Neurology; differential diagnosis of progressive focal neurological deficits."
+    },
+    {
+      "id": "ST-326",
+      "stem": "کدام‌یک از موارد زیر ویژگی تیپیک TIA با منشأ cardioembolic محسوب نمی‌شود؟",
+      "options": [
+        "یک حمله TIA با طول مدت بیش از یک ساعت",
+        "حملات TIA مکرر با علائم کاملاً مشابه",
+        "حملات TIA مکرر با الگوهای بالینی متفاوت",
+        "بهبود کامل اما تدریجی علائم طی بیش از یک ساعت"
+      ],
+      "correctIndex": 1,
+      "explanation": "حملات مکرر با علائم کاملاً مشابه بیشتر می‌توانند ناشی از بیماری ثابت یک شریان یا مکانیسم همودینامیک باشند. در embolism قلبی، به‌علت انسداد عروق متفاوت در دفعات مختلف، الگوی بالینی ممکن است متغیر باشد. مدت به‌تنهایی منشأ cardioembolic را اثبات نمی‌کند و تعریف امروزی TIA tissue-based است.",
+      "optionExplanations": [
+        "حمله طولانی‌تر ممکن است رخ دهد، اما مدت به‌تنهایی اختصاصی نیست و باید infarction با تصویربرداری رد شود.",
+        "صحیح؛ تکرار حملات با الگوی کاملاً یکسان بیشتر به نفع منبع شریانی ثابت یا مکانیسم همودینامیک است.",
+        "تغییر الگوی علائم در حملات مختلف می‌تواند با emboli به قلمروهای عروقی متفاوت سازگار باشد.",
+        "بهبود تدریجی ممکن است رخ دهد، اما ویژگی اختصاصی cardioembolism نیست."
+      ],
+      "examTip": "TIA امروزه تعریف tissue-based دارد؛ مدت علائم به‌تنهایی برای تشخیص TIA یا تعیین مکانیسم کافی نیست.",
+      "source": "AHA statements on TIA definition and evaluation; mechanisms of cardioembolic and large-artery ischemia."
+    },
+    {
+      "id": "ST-327",
+      "stem": "کدام‌یک از موارد زیر به‌طور مشخص یک معیار منع intravenous thrombolysis در acute ischemic stroke محسوب می‌شود؟",
+      "options": [
+        "Myocardial infarction در سه ماه اخیر",
+        "خونریزی گوارشی یا ادراری در سه هفته اخیر",
+        "جراحی ماژور یا تروما در ۱۴ روز اخیر",
+        "Platelet count کمتر از 100,000/mm³"
+      ],
+      "correctIndex": 3,
+      "explanation": "Platelet count کمتر از 100,000/mm³ از معیارهای منع IV thrombolysis است. سابقه اخیر MI، خونریزی داخلی و جراحی یا تروما نیز بسته به نوع، محل، شدت و فاصله زمانی می‌توانند خطر خونریزی ایجاد کنند؛ طبقه‌بندی دقیق آنها بر اساس شرایط بیمار و راهنمای جاری انجام می‌شود.",
+      "optionExplanations": [
+        "MI اخیر نیازمند ارزیابی نوع انفارکت، عوارض و خطر خونریزی است و می‌تواند محدودیت مهمی باشد.",
+        "خونریزی داخلی اخیر خطر خونریزی را افزایش می‌دهد و مانع مهمی است.",
+        "جراحی ماژور یا تروما اخیر بسته به محل و شدت، خطر خونریزی جدی دارد.",
+        "صحیح؛ پلاکت کمتر از 100,000/mm³ یک معیار منع IV thrombolysis است."
+      ],
+      "examTip": "در IVT، platelet <100,000/mm³، خونریزی فعال و برخی جراحی‌ها/تروماهای اخیر از موارد مهم منع درمان‌اند.",
+      "source": "2026 AHA/ASA Guideline for Early Management of Acute Ischemic Stroke."
+    },
+    {
+      "id": "ST-328",
+      "stem": "ضعف و اختلال حسی در پا و ساق، با درگیری خفیف‌تر شانه و بازوی سمت مقابل، بیشتر با انفارکت در کدام قلمرو عروقی سازگار است؟",
+      "options": [
+        "شاخه فوقانی قشری MCA",
+        "شاخه تحتانی قشری MCA",
+        "شاخه‌های عمقی MCA و ACA",
+        "شاخه A2 از ACA"
+      ],
+      "correctIndex": 3,
+      "explanation": "قشر حرکتی و حسی مربوط به اندام تحتانی در سطح medial نیمکره و در قلمرو ACA قرار دارد. بنابراین ضعف و اختلال حسی غالب در پا، با درگیری کمتر بازو، الگوی کلاسیک ACA territory است.",
+      "optionExplanations": [
+        "شاخه فوقانی MCA بیشتر صورت و بازوی طرف مقابل را درگیر می‌کند.",
+        "شاخه تحتانی MCA بیشتر با اختلالات حسی، بینایی، زبان یا توجه همراه است و ضعف غالب پا تیپیک نیست.",
+        "درگیری شاخه‌های عمقی MCA معمولاً الگوی motor/sensory کپسولار ایجاد می‌کند؛ توزیع غالب پا بیشتر به ACA می‌خورد.",
+        "صحیح؛ ACA به ناحیه medial frontal و parietal شامل ناحیه اندام تحتانی خون‌رسانی می‌کند."
+      ],
+      "examTip": "ACA: leg > arm؛ MCA superior division: face/arm > leg.",
+      "source": "Merritt's Neurology; vascular territories and clinical localization of ACA infarction."
+    },
+    {
+      "id": "ST-329",
+      "stem": "در بیمار مبتلا به acute ischemic stroke، کدام مورد به‌تنهایی contraindication مطلق برای intravenous thrombolysis محسوب نمی‌شود و نیازمند ارزیابی موردی است؟",
+      "options": [
+        "تشنج در زمان شروع علائم سکته",
+        "سابقه خونریزی داخل مغزی",
+        "انفارکت وسیع با تغییرات ایسکمیک زودرس بیش از یک‌سوم قلمرو MCA در CT",
+        "خونریزی داخل جمجمه در سه ماه اخیر"
+      ],
+      "correctIndex": 0,
+      "explanation": "Seizure at onset به‌تنهایی منع مطلق IV thrombolysis نیست؛ اگر deficit پایدار ناشی از سکته ایسکمیک باشد و شواهدی به نفع postictal paralysis وجود نداشته باشد، ممکن است بیمار واجد شرایط درمان باشد. سایر گزینه‌ها در چارچوب معیارهای سنتی و ارزیابی خطر خونریزی، موارد بسیار پرخطر یا منع درمان محسوب می‌شوند و باید با guideline جاری تطبیق داده شوند.",
+      "optionExplanations": [
+        "صحیح؛ تشنج در شروع سکته به‌تنهایی منع مطلق نیست، به شرط آنکه deficit با سکته توضیح داده شود و ناشی از postictal state نباشد.",
+        "سابقه ICH نیازمند ارزیابی بسیار دقیق است و در بسیاری از پروتکل‌ها مانع درمان تلقی می‌شود.",
+        "تغییرات ایسکمیک وسیع و واضح در CT با خطر خونریزی همراه است و از معیارهای کلاسیک عدم تجویز محسوب می‌شود؛ معیارهای جدید باید با تصویربرداری و پروتکل معتبر تفسیر شوند.",
+        "خونریزی داخل جمجمه اخیر یک منع جدی برای IV thrombolysis است."
+      ],
+      "examTip": "Seizure at onset ≠ automatic exclusion from IVT؛ باید مطمئن شد deficit پایدار ناشی از ischemia است، نه postictal paralysis.",
+      "source": "2026 AHA/ASA Guideline for Early Management of Acute Ischemic Stroke."
+    },
+    {
+      "id": "ST-330",
+      "stem": "مرد ۷۵ ساله‌ای با hypertension دچار کاهش ناگهانی سطح هوشیاری شده است. GCS=6، مردمک راست fixed و mid-dilated است و CT مغز خونریزی لوبار حدود ۷۰ mL همراه با midline shift را نشان می‌دهد. کدام اقدام را به‌عنوان درمان روتین و پایدار توصیه نمی‌کنید؟",
+      "options": [
+        "حفظ PCO₂ در محدوده ۲۵ تا ۳۰ mmHg به‌صورت مداوم",
+        "در صورت شواهد افزایش ICP، استفاده هدفمند و کوتاه‌مدت از hyperosmolar therapy با پایش آزمایشگاهی",
+        "کاهش کنترل‌شده فشار خون با داروی وریدی قابل تیتر و پایش مداوم",
+        "ارزیابی فوری جراحی و امکان تخلیه هماتوم در تیم neurocritical care/neurosurgery"
+      ],
+      "correctIndex": 0,
+      "explanation": "Hyperventilation شدید و پایدار با هدف PCO₂ برابر ۲۵ تا ۳۰ mmHg به‌صورت روتین توصیه نمی‌شود؛ کاهش CO₂ با vasoconstriction مغزی می‌تواند جریان خون مغز را کم کند. در impending herniation ممکن است hyperventilation برای مدت کوتاه به‌عنوان bridge تا درمان قطعی استفاده شود. در این بیمار مشاوره فوری جراحی، کنترل دقیق فشار و درمان هدفمند ICP ضروری است.",
+      "optionExplanations": [
+        "صحیح؛ hyperventilation شدید و طولانی‌مدت درمان روتین نیست و فقط ممکن است در herniation قریب‌الوقوع موقتاً استفاده شود.",
+        "Hyperosmolar therapy می‌تواند برای کاهش موقت ICP در بیمار منتخب استفاده شود؛ هدف ثابت و همگانی برای serum osmolality نباید بدون توجه به وضعیت بیمار تحمیل شود.",
+        "کنترل فشار خون با داروی قابل تیتر و پرهیز از افت ناگهانی، جزء مراقبت حاد است؛ در SBP بسیار بالا باید کاهش محتاطانه باشد.",
+        "با توجه به حجم زیاد خونریزی لوبار، mass effect و علائم herniation، ارزیابی فوری برای مداخله جراحی لازم است؛ سود جراحی به انتخاب بیمار و شواهد بستگی دارد."
+      ],
+      "examTip": "در impending herniation، brief hyperventilation فقط bridge است؛ از نگه‌داشتن طولانی PCO₂ در 25–30 پرهیز کنید. Steroids برای ICH توصیه نمی‌شوند.",
+      "source": "2026 AHA/ASA Guideline for Spontaneous ICH; neurocritical care principles."
+    },
+    {
+      "id": "ST-331",
+      "stem": "خانم ۶۷ ساله‌ای با diabetes mellitus دچار hemiparesis، کاهش حس و homonymous hemianopia در سمت راست شده است. MRI انفارکت در posterior limb of internal capsule، بخش‌هایی از globus pallidus و نواحی مدیال temporal lobe را نشان می‌دهد. انسداد کدام شریان این الگو را بهتر توضیح می‌دهد؟",
+      "options": [
+        "Anterior choroidal artery",
+        "Recurrent artery of Heubner",
+        "Thalamostriate artery",
+        "P2 segment of posterior cerebral artery"
+      ],
+      "correctIndex": 0,
+      "explanation": "Anterior choroidal artery شاخه‌ای از ICA است و می‌تواند posterior limb of internal capsule، بخش‌هایی از globus pallidus، optic tract/lateral geniculate و نواحی medial temporal را خون‌رسانی کند. درگیری آن می‌تواند triad کلاسیک hemiparesis، hemisensory loss و homonymous hemianopia ایجاد کند.",
+      "optionExplanations": [
+        "صحیح؛ قلمرو AChA با posterior limb of internal capsule، optic pathway و بخش‌هایی از medial temporal structures هم‌پوشانی دارد.",
+        "Recurrent artery of Heubner عمدتاً سر caudate و بخش قدامی internal capsule را خون‌رسانی می‌کند.",
+        "Thalamostriate arteries بیشتر بخش‌هایی از caudate و thalamus را تغذیه می‌کنند.",
+        "P2 از PCA عمدتاً thalamus، midbrain و بخش‌های temporal/occipital را خون‌رسانی می‌کند و الگوی کلاسیک AChA را بهتر توضیح نمی‌دهد."
+      ],
+      "examTip": "Anterior choroidal artery syndrome: contralateral hemiparesis + hemisensory loss + homonymous hemianopia.",
+      "source": "Merritt's Neurology; standard cerebral arterial territory anatomy."
+    },
+    {
+      "id": "ST-332",
+      "stem": "خانم ۷۰ ساله مبتلا به diabetes mellitus و atrial fibrillation برای ارزیابی یک TIA مراجعه کرده است. فرض کنید تشخیص TIA تأیید شده باشد. EF=55%، فشار خون طبیعی و سابقه بیماری عروقی دیگر ندارد. امتیاز CHA₂DS₂-VASc و اقدام مناسب کدام است؟",
+      "options": [
+        "امتیاز ۳؛ نیازی به درمان ضدانعقادی ندارد",
+        "امتیاز ۵؛ درمان با oral anticoagulant لازم است، مگر منع وجود داشته باشد",
+        "امتیاز ۴؛ aspirin به‌تنهایی کافی است",
+        "امتیاز ۴؛ باید oral anticoagulant دریافت کند"
+      ],
+      "correctIndex": 1,
+      "explanation": "امتیاز شامل female sex=1، سن ۶۵ تا ۷۴ سال=1، diabetes=1 و TIA=2 است؛ در مجموع ۵. در بیمار مبتلا به AF با TIA تأییدشده، پیشگیری ثانویه با oral anticoagulation معمولاً لازم است، مگر contraindication وجود داشته باشد. اگر منظور صرفاً بررسی TIA و نه تشخیص تأییدشده آن باشد، دو امتیاز TIA منظور نمی‌شود و امتیاز ۳ خواهد بود.",
+      "optionExplanations": [
+        "این عدد فقط در صورتی به‌دست می‌آید که TIA تأیید نشده و امتیاز آن منظور نشود.",
+        "صحیح؛ female 1 + age 65–74 برابر 1 + diabetes برابر 1 + TIA برابر 2؛ مجموع 5 و anticoagulation در AF توصیه می‌شود.",
+        "Aspirin به‌تنهایی جایگزین مناسبی برای anticoagulation در AF با خطر بالای سکته نیست.",
+        "عدد ۴ در این شرح‌حال با احتساب TIA صحیح نیست؛ امتیاز ۵ است."
+      ],
+      "examTip": "TIA یا stroke در CHA₂DS₂-VASc دو امتیاز دارد. در mitral stenosis متوسط تا شدید یا دریچه مکانیکی، انتخاب anticoagulant متفاوت است و معمولاً VKA لازم است.",
+      "source": "CHA₂DS₂-VASc scoring; NICE AF guidance; AHA/ACC/HRS guidance on stroke prevention in AF."
+    },
+    {
+      "id": "ST-333",
+      "stem": "مرد ۵۷ ساله‌ای با left hemiplegia حاد و انحراف چشم‌ها به راست مراجعه کرده است. در روز دوم خواب‌آلودگی تشدید می‌شود. CT مغز infarction وسیع در قلمرو right MCA همراه با midline shift خفیف را نشان می‌دهد. کدام اقدام در بیمار منتخب، بیشترین اثر را در کاهش مرگ‌ومیر ناشی از malignant MCA edema دارد؟",
+      "options": [
+        "Decompressive hemicraniectomy",
+        "Hyperventilation",
+        "تجویز Mannitol به‌عنوان درمان قطعی",
+        "تجویز corticosteroid"
+      ],
+      "correctIndex": 0,
+      "explanation": "در malignant MCA infarction همراه با کاهش سطح هوشیاری ناشی از edema، decompressive hemicraniectomy در بیمار منتخب و با تصمیم‌گیری به‌موقع می‌تواند مرگ‌ومیر را کاهش دهد. Osmotherapy و hyperventilation ممکن است به‌طور موقت فشار داخل جمجمه را کاهش دهند، اما جایگزین درمان قطعی در بیمار واجد شرایط نیستند. Corticosteroids سودی ندارند.",
+      "optionExplanations": [
+        "صحیح؛ decompressive hemicraniectomy در بیمار منتخب با infarct بزرگ MCA و افت هوشیاری می‌تواند نجات‌بخش باشد.",
+        "Hyperventilation فقط اقدامی موقت در شرایط خاص است و درمان قطعی edema نیست.",
+        "Mannitol ممکن است موقتاً ICP را کاهش دهد، اما به‌تنهایی درمان قطعی malignant edema نیست.",
+        "Corticosteroids در edema ناشی از ischemic stroke توصیه نمی‌شوند و سودی نشان نداده‌اند."
+      ],
+      "examTip": "Malignant MCA infarction + declining consciousness: ارزیابی زودهنگام برای decompressive hemicraniectomy؛ steroid ندهید.",
+      "source": "AHA/ASA Guideline for Early Management of Acute Ischemic Stroke; randomized trials of decompressive hemicraniectomy."
+    },
+    {
+      "id": "ST-334",
+      "stem": "خانم ۴۵ ساله‌ای با headache، nausea، confusion و تاری دید از روز گذشته مراجعه کرده است. BP=220/120 mmHg، papilledema و focal seizures دارد. MRI مغز در T2/FLAIR ضایعات hyperintense ساب‌کورتیکال دوطرفه در نواحی parieto-occipital نشان می‌دهد. محتمل‌ترین تشخیص چیست؟",
+      "options": [
+        "Cerebral amyloid angiopathy",
+        "Posterior reversible encephalopathy syndrome",
+        "Top of the basilar infarction",
+        "Mitochondrial encephalopathy with lactic acidosis and stroke-like episodes (MELAS)"
+      ],
+      "correctIndex": 1,
+      "explanation": "ترکیب hypertension شدید، سردرد، اختلال بینایی، تشنج و encephalopathy همراه با vasogenic edema دوطرفه posterior در MRI، مشخصه PRES است. ضایعات معمولاً در parieto-occipital دیده می‌شوند و می‌توانند خارج از این نواحی نیز گسترش یابند.",
+      "optionExplanations": [
+        "CAA بیشتر با lobar hemorrhage، cortical superficial siderosis و microbleeds در سنین بالاتر مطرح می‌شود.",
+        "صحیح؛ تابلوی بالینی و الگوی posterior vasogenic edema با PRES سازگار است.",
+        "انسداد top of basilar معمولاً با علائم ساقه مغز، تالاموس و occipital ischemia با الگوی infarction همراه است.",
+        "MELAS معمولاً در سنین پایین‌تر با stroke-like lesions خارج از قلمرو عروقی و شواهد میتوکندریال مطرح می‌شود."
+      ],
+      "examTip": "PRES: acute hypertension/endothelial dysfunction + headache, seizures, visual symptoms, encephalopathy + posterior vasogenic edema.",
+      "source": "Continuum: Neuroimaging of PRES; standard clinical and MRI features."
+    },
+    {
+      "id": "ST-335",
+      "stem": "بیماری با سردرد خفیف مراجعه کرده است. CT/MRI خونریزی subarachnoid محدود به cisternهای اطراف midbrain را نشان می‌دهد. در angiography با کیفیت مناسب، aneurysm دیده نمی‌شود. کدام عبارت درباره الگوی کلاسیک perimesencephalic nonaneurysmal SAH صحیح‌تر است؟",
+      "options": [
+        "منشأ خونریزی در بسیاری از موارد احتمالاً وریدی یا مویرگی است",
+        "خطر vasospasm علامت‌دار در این بیماران بسیار زیاد است",
+        "در همه بیماران باید به‌طور روتین angiography دوم برای رد aneurysm انجام شود",
+        "سیر بالینی معمولاً پیشرونده و همراه با وخامت عصبی است"
+      ],
+      "correctIndex": 0,
+      "explanation": "در perimesencephalic nonaneurysmal SAH با الگوی کلاسیک و angiography با کیفیت منفی، منشأ وریدی/مویرگی یکی از فرضیه‌های اصلی است. سیر معمولاً خوش‌خیم‌تر از aneurysmal SAH است و خطر clinical vasospasm و rebleeding پایین‌تر است. تکرار angiography در همه بیماران الزامی نیست و به الگوی خونریزی و کیفیت بررسی اولیه بستگی دارد.",
+      "optionExplanations": [
+        "صحیح؛ شواهد از منشأ احتمالی وریدی در بخشی از این موارد حمایت می‌کنند.",
+        "vasospasm آنژیوگرافیک ممکن است رخ دهد، اما vasospasm علامت‌دار شدید شایع نیست.",
+        "در الگوی کاملاً تیپیک و angiography با کیفیت مناسب، angiography تکراری به‌طور روتین برای همه لازم نیست؛ در الگوهای atypical ممکن است لازم باشد.",
+        "سیر کلاسیک معمولاً خوش‌خیم است و وخامت پیشرونده انتظار نمی‌رود."
+      ],
+      "examTip": "Perimesencephalic SAH: angiography منفی، prognosis خوب، rebleeding و symptomatic vasospasm کم؛ نیاز به DSA دوم فردی است.",
+      "source": "Reviews of perimesencephalic nonaneurysmal SAH and indications for repeat angiography."
+    },
+    {
+      "id": "ST-336",
+      "stem": "در بیماری با انسداد تنه اصلی MCA، بررسی TCD وجود leptomeningeal (pial) collaterals مناسب را نشان می‌دهد. با وجود حفظ نسبی قشر به‌وسیله collateralها، کدام نقص عصبی ممکن است به‌دلیل درگیری شاخه‌های عمقی و ناحیه کپسول داخلی همچنان برجسته باقی بماند؟",
+      "options": [
+        "Hemiplegia",
+        "Aphasia",
+        "Agnosia",
+        "Apraxia"
+      ],
+      "correctIndex": 0,
+      "explanation": "Leptomeningeal collaterals می‌توانند تا حدی قشر MCA را از طریق اتصالات ACA/PCA پرفیوژن کنند، اما شاخه‌های lenticulostriate و قلمرو عمقی M1 عملاً collateral مؤثر محدودی دارند. بنابراین infarction در basal ganglia/internal capsule می‌تواند باعث ضعف شدید یا hemiplegia شود، حتی اگر بخشی از علائم قشری کمتر باشد.",
+      "optionExplanations": [
+        "صحیح؛ درگیری deep perforators و posterior limb of internal capsule می‌تواند hemiplegia ایجاد کند، حتی با حفظ نسبی قشر توسط pial collaterals.",
+        "Aphasia در صورت درگیری قشر dominant MCA رخ می‌دهد؛ collateral مناسب ممکن است آن را کاهش دهد.",
+        "Agnosia به درگیری نواحی قشری اختصاصی نیاز دارد و با حفظ قشر کمتر محتمل است.",
+        "Apraxia نیز عمدتاً ناشی از درگیری شبکه‌های قشری و ارتباطی است."
+      ],
+      "examTip": "M1 occlusion: leptomeningeal collaterals ممکن است cortex را حفظ کنند، اما lenticulostriate territory و internal capsule آسیب‌پذیر باقی می‌مانند.",
+      "source": "Merritt's Neurology; leptomeningeal collateral physiology and MCA vascular territories."
+    },
+    {
+      "id": "ST-337",
+      "stem": "Hypertrophy همراه با همانژیوماتوز اندام تحتانی و malformationهای عروقی/لنفاوی در کدام سندرم دیده می‌شود؟",
+      "options": [
+        "Sturge-Weber syndrome",
+        "Klippel-Trenaunay-Weber syndrome",
+        "Neurofibromatosis",
+        "Tuberous sclerosis complex"
+      ],
+      "correctIndex": 1,
+      "explanation": "Klippel-Trenaunay syndrome با capillary malformation، venous/lymphatic malformations و hypertrophy بافت نرم و استخوانی اندام درگیر شناخته می‌شود. Sturge-Weber بیشتر با port-wine stain صورت و leptomeningeal angioma همراه است.",
+      "optionExplanations": [
+        "Sturge-Weber با facial port-wine stain، leptomeningeal angioma و گاهی glaucoma مشخص می‌شود.",
+        "صحیح؛ اندام بزرگ‌شده همراه با malformationهای عروقی و لنفاوی از ویژگی‌های Klippel-Trenaunay است.",
+        "Neurofibromatosis با neurofibromas، café-au-lait macules و سایر یافته‌های اختصاصی همراه است.",
+        "Tuberous sclerosis با cortical tubers، subependymal nodules و hamartomas چندسیستمی شناخته می‌شود."
+      ],
+      "examTip": "Klippel-Trenaunay: limb overgrowth + capillary/venous/lymphatic malformations؛ Sturge-Weber: facial port-wine stain + leptomeningeal angioma.",
+      "source": "Standard neurocutaneous syndrome references; Merritt's Neurology."
+    },
+    {
+      "id": "ST-338",
+      "stem": "خانم ۵۰ ساله‌ای بدون سابقه بیماری خاص با headache پیشرونده مراجعه کرده است. در تصویربرداری، ضایعات متعدد مغزی دیده می‌شوند که در CT hyperdense، در GRE/SWI عمدتاً hypointense و در T1-weighted MRI به‌صورت hyperintense هستند. با توجه به احتمال hemorrhagic/melanotic metastases، کدام اقدام به یافتن منبع اولیه کمک بیشتری می‌کند؟",
+      "options": [
+        "CT scan قفسه سینه",
+        "معاینه کامل پوست برای یافتن melanoma",
+        "ماموگرافی",
+        "معاینه fundus و serology"
+      ],
+      "correctIndex": 1,
+      "explanation": "Melanin و محصولات خون می‌توانند در MRI به‌صورت T1 hyperintensity دیده شوند؛ melanoma از علل مهم متاستازهای متعدد hemorrhagic مغزی است. معاینه کامل پوست برای یافتن primary cutaneous melanoma اهمیت دارد؛ بررسی سیستمیک بدخیمی نیز بر اساس شرایط بیمار لازم است.",
+      "optionExplanations": [
+        "CT قفسه سینه در جست‌وجوی برخی بدخیمی‌های اولیه مفید است، اما با سرنخ melanotic lesions، معاینه پوست هدفمندتر است.",
+        "صحیح؛ melanoma می‌تواند متاستازهای متعدد با خونریزی و T1 hyperintensity ایجاد کند و معاینه پوست برای یافتن primary مهم است.",
+        "ماموگرافی در بررسی بدخیمی پستان مفید است، اما سرنخ تصویربرداری این سؤال بیشتر به melanoma اشاره دارد.",
+        "این گزینه اقدام نخست برای یافتن primary melanoma نیست."
+      ],
+      "examTip": "Multiple hemorrhagic brain metastases + T1 hyperintensity: melanoma را در differential قرار دهید؛ پوست را دقیق معاینه کنید.",
+      "source": "Neuroimaging references on melanoma brain metastases and hemorrhagic intracranial metastases."
+    },
+    {
+      "id": "ST-339",
+      "stem": "بیماری پس از severe traumatic brain injury همراه با cerebral contusion و intracranial hemorrhage، سه روز است در ICU بستری است. در CTهای پیگیری، خونریزی پایدار و بدون گسترش است. کدام دستور، در صورت نبود contraindication دیگر و پس از هماهنگی با تیم درمان، قابل قبول است؟",
+      "options": [
+        "Enoxaparin 40 mg زیرجلدی روزانه برای VTE prophylaxis",
+        "Dexamethasone 4 mg وریدی هر ۸ ساعت",
+        "NPO حداقل ۷۲ ساعت و استفاده الزامی از تغذیه وریدی",
+        "Nitroprusside برای کنترل فشار خون بدون پایش ICP"
+      ],
+      "correctIndex": 0,
+      "explanation": "در TBI، پس از اثبات پایداری خونریزی در CT تکراری و ارزیابی خطر خونریزی، شروع pharmacologic VTE prophylaxis معمولاً در بازه ۲۴ تا ۷۲ ساعت قابل بررسی است. زمان و دوز باید با پروتکل مرکز، وزن، عملکرد کلیه، نوع آسیب و نظر neurosurgery تطبیق داده شود. Enoxaparin 40 mg روزانه یکی از رژیم‌های ممکن در برخی بیماران است، هرچند در بسیاری از پروتکل‌های TBI از 30 mg هر ۱۲ ساعت استفاده می‌شود.",
+      "optionExplanations": [
+        "صحیح؛ در صورت stable repeat CT و تأیید تیم درمان، LMWH برای پیشگیری از VTE قابل شروع است؛ رژیم دوز باید فردی و مطابق پروتکل باشد.",
+        "Corticosteroids در TBI برای بهبود پیامد عصبی توصیه نمی‌شوند و می‌توانند مضر باشند.",
+        "NPO طولانی‌مدت و parenteral nutrition روتین توصیه نمی‌شود؛ تغذیه enteral زودهنگام در صورت امکان ترجیح دارد.",
+        "Nitroprusside به‌علت احتمال افزایش ICP و نیاز به پایش دقیق، انتخاب روتین مناسبی نیست."
+      ],
+      "examTip": "TBI: pharmacologic VTE prophylaxis پس از stable repeat CT (اغلب 24–72 h) و هماهنگی با neurosurgery؛ steroid ندهید.",
+      "source": "Trauma VTE prophylaxis clinical practice guidelines; Brain Trauma Foundation and institutional TBI protocols."
+    },
+    {
+      "id": "ST-340",
+      "stem": "مرد ۵۰ ساله‌ای با سابقه mitral stenosis و intravenous drug use، به‌علت right hemiparesis با شروع دو ساعت قبل مراجعه کرده است. بیمار تب‌دار است و CT مغز خونریزی نشان نمی‌دهد. با توجه به احتمال infective endocarditis و septic embolism، کدام اقدام درمانی در اولویت است؟",
+      "options": [
+        "Intravenous thrombolysis",
+        "Anticoagulation",
+        "Antiplatelet therapy",
+        "شروع آنتی‌بیوتیک وریدی پس از گرفتن blood cultures و ارزیابی فوری برای infective endocarditis"
+      ],
+      "correctIndex": 3,
+      "explanation": "تب، IV drug use، بیماری دریچه‌ای و سکته آمبولیک احتمال infective endocarditis را مطرح می‌کنند. در صورت شک بالینی، blood cultures پیش از آنتی‌بیوتیک (در صورت امکان بدون تأخیر خطرناک) گرفته شود و درمان آنتی‌بیوتیکی وریدی و echocardiography انجام گیرد. IV thrombolysis در ischemic stroke ناشی از infective endocarditis توصیه نمی‌شود، زیرا خطر intracranial hemorrhage و عوارض عروقی از جمله mycotic aneurysm بالاست.",
+      "optionExplanations": [
+        "IV thrombolysis در سکته همراه با suspected infective endocarditis نباید انجام شود؛ خطر خونریزی داخل جمجمه بالاست.",
+        "Anticoagulation درمان روتین septic embolic stroke نیست و ممکن است خطر خونریزی را افزایش دهد؛ تصمیم درباره anticoagulation قبلی بیمار جداگانه بررسی می‌شود.",
+        "Antiplatelet therapy درمان علت اصلی یعنی عفونت دریچه‌ای نیست و در فاز حاد باید بر اساس شرایط فردی تصمیم‌گیری شود.",
+        "صحیح؛ blood cultures، شروع سریع آنتی‌بیوتیک وریدی و ارزیابی infective endocarditis اولویت دارد."
+      ],
+      "examTip": "Suspected infective endocarditis + acute stroke: از IV thrombolysis اجتناب کنید؛ blood cultures، IV antibiotics و echocardiography را در اولویت قرار دهید.",
+      "source": "2026 AHA/ASA Guideline for Early Management of Acute Ischemic Stroke; infective endocarditis guidelines."
     }
   ]
 }
